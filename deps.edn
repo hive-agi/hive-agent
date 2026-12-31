@@ -23,7 +23,7 @@
         ;; portable cljc, MIT. auth.pkce, auth.token-exchanger, auth.chatgpt,
         ;; auth.kimi, runtime.kimi and llm.openrouter delegate their pure
         ;; layers to it.
-        io.github.hive-agi/hive-providers {:mvn/version "0.2.7"}
+        io.github.hive-agi/hive-providers {:mvn/version "0.2.8"}
 
         ;; hive-ttracking-trace: W3C ids and headers, OTLP/JSON encoding and the
         ;; OTLP/HTTP POST of the GenAI spans (sixth-sense.otel).
@@ -36,18 +36,18 @@
         metosin/malli {:mvn/version "0.20.4"}
 
         ;; FSM workflow engine (KG-Compression FSM between turns)
-        io.github.hive-agi/hive-events {:mvn/version "0.6.6"}
+        io.github.hive-agi/hive-events {:mvn/version "0.6.8"}
 
         ;; hive-addon — the IAddon protocol
-        io.github.hive-agi/hive-addon {:mvn/version "1.1.16"}
+        io.github.hive-agi/hive-addon {:mvn/version "1.1.19"}
 
         ;; hive-spi — memory store ports and the spawn-route port
         ;; (hive-spi.agent.spawn-route); 1.6.1 is the lowest release carrying it.
-        io.github.hive-agi/hive-spi {:mvn/version "1.6.2"}
+        io.github.hive-agi/hive-spi {:mvn/version "1.6.4"}
 
         ;; hive-contracts — IAgenticLoop, ISidechainTranscript, the
         ;; AgentSessionState ADT. This repo is the counterparty of that seam.
-        io.github.hive-agi/hive-contracts {:mvn/version "0.3.1"}
+        io.github.hive-agi/hive-contracts {:mvn/version "0.3.2"}
 
         ;; jnats — swarm.wave-latch builds JetStream stream/consumer configs
         ;; itself, so io.nats.client.* are types THIS code names. It used to
@@ -78,30 +78,30 @@
         ;; frame against.
         ;; 0.1.5 adds propolis.skills.frontmatter/spec: the skill-pack primer
         ;; source (context.primer) reads SKILL.md through them.
-        io.github.hive-agi/propolis {:mvn/version "0.1.6"}
+        io.github.hive-agi/propolis {:mvn/version "0.1.10"}
 
         ;; Named pattern registry for legacy KG ids and RPC redaction; 0.4.8 is
         ;; the lowest release with the :k8s-job host provider of the :k8s sandbox.
-        io.github.hive-agi/hive-system {:mvn/version "0.4.8"}
+        io.github.hive-agi/hive-system {:mvn/version "0.4.9"}
 
         ;; hive-qdrant — loop.transcript.qdrant-store NAMES hive-qdrant.store
         ;; in a load-time :require, so it is a compile dependency by the same
         ;; rule as jnats above: a direct use deserves a direct dependency. It
         ;; was absent, which no test caught (nothing else requires that ns) and
         ;; `jar-aot` did, because AOT loads every namespace in the tree.
-        io.github.hive-agi/hive-qdrant {:mvn/version "0.2.8"}
+        io.github.hive-agi/hive-qdrant {:mvn/version "0.2.11"}
 
         ;; Config DI — typed, ADT-backed config resolution + manifest-driven addon loader
-        io.github.hive-agi/hive-di {:mvn/version "0.5.4"}
+        io.github.hive-agi/hive-di {:mvn/version "0.5.7"}
 
         ;; DSL — shared by hive-di (local) and hive-mcp (git); local wins
-        io.github.hive-agi/hive-dsl {:mvn/version "0.8.4"}
+        io.github.hive-agi/hive-dsl {:mvn/version "0.8.6"}
 
         ;; hive-weave — bounded IO pool + safe-future for credential-store
-        io.github.hive-agi/hive-weave {:mvn/version "0.4.10"}
+        io.github.hive-agi/hive-weave {:mvn/version "0.5.2"}
 
         ;; basic-tools-mcp — Edit/Todo/Web tool surface (ITodoStore + IWebSearchEmitter)
-        io.github.hive-agi/basic-tools-mcp {:mvn/version "0.4.5"}
+        io.github.hive-agi/basic-tools-mcp {:mvn/version "0.4.7"}
         org.clojure/core.logic {:mvn/version "1.1.1"}
         datascript/datascript {:mvn/version "1.8.1"}
         ;; hive-datascript: swarm/datalevin/schema.clj NAMES hive-datascript.swarm.schema
@@ -109,12 +109,12 @@
         ;; jnats and hive-qdrant above. While it was absent a bare `clojure -M:test`
         ;; could not load ANY test, and the error named whichever test namespace the
         ;; require chain reached first rather than this one.
-        io.github.hive-agi/hive-datascript {:mvn/version "0.2.5"}
+        io.github.hive-agi/hive-datascript {:mvn/version "0.2.7"}
 
         ;; hive-logic: rules as data and a monotone fixpoint with provenance.
         ;; swarm.claim.reason states claim conflicts and the wait-for graph as
         ;; its rules, so a refusal can say which rule fired on which facts.
-        io.github.hive-agi/hive-logic {:mvn/version "0.2.1"}
+        io.github.hive-agi/hive-logic {:mvn/version "0.2.2"}
 
         ;; replikativ CRDTs (CDVCS / ORMap / LWWR / SimpleGSet) — T7 substrate.
         ;; Wrappers in hive-agent.crdts.* are STUBS until T7 ships impl.
@@ -143,11 +143,11 @@
                       ;; clj-kondo. Production resolves it through carto at call
                       ;; time; only the test names it.
                       clj-kondo/clj-kondo {:mvn/version "2025.10.23"}
-                      io.github.hive-agi/hive-test {:mvn/version "0.6.3"}
+                      io.github.hive-agi/hive-test {:mvn/version "0.6.4"}
                       ;; the complexity ratchet (hive-test.ratchet.complexity)
                       ;; reads src/ with rewrite-clj
                       rewrite-clj/rewrite-clj {:mvn/version "1.3.59"}
-                      io.github.hive-agi/hive-schemas {:mvn/version "0.2.6"}
+                      io.github.hive-agi/hive-schemas {:mvn/version "0.2.8"}
                       ;; The HOST, for host-integration tests only (headless
                       ;; nats/collect, transcript handlers). Production code
                       ;; must never need this — see the note in :deps.
@@ -161,11 +161,11 @@
                       ;; Keep this moving with the host's Clojars release, or a
                       ;; cross-repo assertion written here silently grades a
                       ;; version nobody runs.
-                      io.github.hive-agi/hive-mcp {:mvn/version "1.21.3"}
+                      io.github.hive-agi/hive-mcp {:mvn/version "1.21.8"}
                       ;; Rides with hive-mcp, not with the product: nothing in
                       ;; src names hive-milvus. The pin exists only to override
                       ;; the broken v0.1.1 :local/root that hive-mcp drags in.
-                      io.github.hive-agi/hive-milvus {:mvn/version "0.6.6"}
+                      io.github.hive-agi/hive-milvus {:mvn/version "0.6.8"}
                       org.replikativ/datahike {:mvn/version "0.8.2051"}
                       ;; Same PSS pin: lockstep with datahike 0.8.1948.
                       org.replikativ/persistent-sorted-set {:mvn/version "0.5.155"}
@@ -186,7 +186,7 @@
   ;; complexity ratchet (hive-test.ratchet.complexity): `clojure -M:ratchet`
   ;; lowers the baseline rows, `clojure -M:ratchet --init` writes every live
   ;; row (first run only)
-  :ratchet {:extra-deps {io.github.hive-agi/hive-test {:mvn/version "0.6.3"}
+  :ratchet {:extra-deps {io.github.hive-agi/hive-test {:mvn/version "0.6.4"}
                          rewrite-clj/rewrite-clj {:mvn/version "1.3.59"}}
             :main-opts ["-m" "hive-test.ratchet.complexity"
                         "--baseline" "test/resources/hive_ratchet/complexity_baseline.edn"
