@@ -1,0 +1,4 @@
+{:alternating ["kimi-code/k3" "kimi-code/k3" "kimi-code/k3"],
+ :kill-through-the-other-door ["kimi-code/k3"],
+ :same-door ["kimi-code/k3" "kimi-code/k3"],
+ :spawn-door-1-dispatch-door-2 ["kimi-code/k3" "kimi-code/k3"]}

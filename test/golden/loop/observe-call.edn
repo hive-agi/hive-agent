@@ -1,0 +1,58 @@
+{"cached"
+ {:agent-id "assay-one",
+  :model-requested "requested",
+  :model-served "served",
+  :latency-ms 12,
+  :usage-raw
+  {:prompt_tokens 15,
+   :completion_tokens 4,
+   :cache_creation_input_tokens 3,
+   :cache_read_input_tokens 5,
+   :completion_tokens_details {:reasoning_tokens 2}},
+  :turn 2,
+  :usage
+  {:input 15, :output 4, :cache-read 5, :cache-write 3, :reasoning 2},
+  :error? false,
+  :provider :anthropic,
+  :attempt 1,
+  :run-id "r1"},
+ "large"
+ {:agent-id "assay-one",
+  :model-requested "requested",
+  :model-served "served",
+  :latency-ms 12,
+  :usage-raw
+  {:prompt_tokens 1000,
+   :completion_tokens 4,
+   :cache_creation_input_tokens 3,
+   :cache_read_input_tokens 5,
+   :completion_tokens_details {:reasoning_tokens 2}},
+  :turn 2,
+  :usage
+  {:input 1000,
+   :output 4,
+   :cache-read 5,
+   :cache-write 3,
+   :reasoning 2},
+  :error? false,
+  :provider :anthropic,
+  :attempt 1,
+  :run-id "r1"},
+ "zero"
+ {:agent-id "assay-one",
+  :model-requested "requested",
+  :model-served "served",
+  :latency-ms 12,
+  :usage-raw
+  {:prompt_tokens 0,
+   :completion_tokens 4,
+   :cache_creation_input_tokens 3,
+   :cache_read_input_tokens 5,
+   :completion_tokens_details {:reasoning_tokens 2}},
+  :turn 2,
+  :usage
+  {:input 0, :output 4, :cache-read 5, :cache-write 3, :reasoning 2},
+  :error? false,
+  :provider :anthropic,
+  :attempt 1,
+  :run-id "r1"}}

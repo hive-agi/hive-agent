@@ -1,0 +1,6 @@
+{:cold-run-seen-idle-host 48000
+ :loaded-worse 60000
+ :nothing-measured 15000
+ :warm-run 15000
+ :zero-baseline 15000
+ :wedged-cold-run 120000}

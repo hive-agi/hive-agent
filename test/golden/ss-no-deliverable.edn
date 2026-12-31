@@ -1,0 +1,9 @@
+{:json-completed {:suspect :no-deliverable},
+ :kanban-clean-zero {:suspect :no-deliverable},
+ :kanban-committed nil,
+ :kanban-dirty nil,
+ :no-kanban nil,
+ :truncated nil,
+ :unknown-evidence nil
+ :worktrees-clean {:suspect :no-deliverable}
+ :worktrees-committed nil}

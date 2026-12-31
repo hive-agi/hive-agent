@@ -1,0 +1,11 @@
+{:case-0 {:out #:error{:type :unknown}, :in {:body ""}},
+ :case-1
+ {:out #:error{:type :unknown},
+  :in {:status nil, :body "", :message "nothing to see"}},
+ :case-2 {:out #:error{:type :unknown}, :in {:body nil, :message nil}},
+ :case-3 {:out #:error{:type :unknown}, :in {:message nil}},
+ :case-4
+ {:out #:error{:type :rate-limited}, :in {:status 429, :body nil}},
+ :case-5 {:out #:error{:type :unknown}, :in {:body nil}},
+ :case-6 {:out #:error{:type :unknown}, :in {}},
+ :case-7 {:out #:error{:type :unknown}, :in {}}}

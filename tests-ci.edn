@@ -1,0 +1,15 @@
+#kaocha/v1
+;; The release gate. Same tests as tests.edn, minus the ones whose verdict can
+;; change between two runs of the same commit:
+;;   - fixed test order (no randomize)
+;;   - fixed test.check seed for every defspec
+;;   - ^:host-kernel (needs bwrap namespaces the runner cannot create)
+;; The randomized, full run is a separate non-gating CI step.
+{:tests    [{:id           :unit
+             :test-paths   ["test"]
+             :source-paths ["src"]
+             ;; :e2e as in tests.edn: opt-in only (-Dhive-agent.e2e=true); a
+             ;; skipped e2e test runs no assertion, which kaocha fails.
+             :skip-meta    [:host-kernel :e2e]}]
+ :kaocha.plugin.randomize/randomize? false
+ :bindings {clojure.test.check.clojure-test/*default-opts* {:seed 20260924}}}

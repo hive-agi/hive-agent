@@ -1,0 +1,9 @@
+{:blank [],
+ :chain ["c" "b" "a"],
+ :cycle ["c" "b" "a"],
+ :depth-cap ["c" "b" "a"],
+ :fan-out ["x1" "x" "y1" "y" "z" "r"],
+ :nested-map ["c" "b" "a"],
+ :self ["a"],
+ :subtree ["c" "b"],
+ :unknown ["ghost"]}

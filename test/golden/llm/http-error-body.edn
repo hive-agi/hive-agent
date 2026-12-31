@@ -1,0 +1,13 @@
+{:bytes
+ [73
+  "{\"error\":{\"message\":\"Invalid model kimi\",\"type\":\"invalid_request_error\"}}"],
+ :long-bytes
+ [4096
+  "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"],
+ :long-string
+ [4096
+  "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"],
+ :nil [0 ""],
+ :string
+ [73
+  "{\"error\":{\"message\":\"Invalid model kimi\",\"type\":\"invalid_request_error\"}}"]}

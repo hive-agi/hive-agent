@@ -1,0 +1,39 @@
+#!/usr/bin/env bash
+# Safe test entrypoint — hermetic from the developer's real credentials.
+#
+# WHY THIS EXISTS (incident 2026-07-16): hive-agent's auth stack reads
+# ~/.claude/.credentials.json — THE SAME file Claude Code uses. Anthropic
+# rotates the refresh token on every use, so any test that triggers a live
+# token refresh with the real refresh token invalidates Claude Code's copy
+# and logs the developer out. Tests must never see real credentials, real
+# config, or real API keys.
+#
+# This wrapper gives the test JVM a disposable HOME/XDG/CLAUDE_CONFIG_DIR
+# sandbox (with ~/.m2 and ~/.gitlibs symlinked in so dependency resolution
+# still hits the real caches) and strips live API keys from the
+# environment. The :test alias additionally pins -Duser.home to a sandbox
+# as a second layer.
+#
+# Usage: bin/run-tests [kaocha args...]
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+PROJECT_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
+REAL_HOME="$HOME"
+
+SANDBOX="$(mktemp -d /tmp/hive-agent-test-home.XXXXXX)"
+trap 'rm -rf "$SANDBOX"' EXIT INT TERM
+mkdir -p "$SANDBOX/.claude" "$SANDBOX/.config"
+# read-only caches the resolver needs; credentials/config stay sandboxed
+ln -s "$REAL_HOME/.m2"      "$SANDBOX/.m2"      2>/dev/null || true
+ln -s "$REAL_HOME/.gitlibs" "$SANDBOX/.gitlibs" 2>/dev/null || true
+
+cd "$PROJECT_DIR"
+export HOME="$SANDBOX"
+export XDG_CONFIG_HOME="$SANDBOX/.config"
+export CLAUDE_CONFIG_DIR="$SANDBOX/.claude"
+unset ANTHROPIC_API_KEY OPENROUTER_API_KEY VENICE_API_KEY GROQ_API_KEY OPENAI_API_KEY
+status=0
+clojure -J-Duser.home="$SANDBOX" -M:test "$@" || status=$?
+exit "$status"

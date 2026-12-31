@@ -1,0 +1,6 @@
+{:owner-id "resources-test-ling",
+ :held {:channel-count 2, :cache-keys [], :claims ["src/a.clj"]},
+ :registered-after false,
+ :channels-closed [true true],
+ :released-again nil,
+ :unknown-ling-chan true}

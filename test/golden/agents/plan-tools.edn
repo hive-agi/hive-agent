@@ -1,0 +1,2 @@
+{:tools ["read_file" "glob_files" "grep" "bash"],
+ :disallowed-tools ["file_write" "agent"]}

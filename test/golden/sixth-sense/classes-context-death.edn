@@ -1,0 +1,25 @@
+{:case-0 {:out false, :in {:event_type "done", :data nil}},
+ :case-1
+ {:out false,
+  :in
+  {:event-type :parked,
+   :event_type nil,
+   :message nil,
+   :deliberate? nil,
+   :data {:termination nil}}},
+ :case-2
+ {:out false,
+  :in
+  {:event_type "conversation/ask", :deliberate? "false", :data nil}},
+ :case-3 {:out false, :in {}},
+ :case-4
+ {:out false,
+  :in {:event-type " ", :event_type nil, :deliberate? nil}},
+ :case-5
+ {:out false,
+  :in
+  {:event_type " ", :deliberate? "false", :data #:error{:type nil}}},
+ :case-6
+ {:out false,
+  :in {:message "FAILED: step 3", :data {:termination nil}}},
+ :case-7 {:out false, :in {:message nil, :deliberate? true}}}

@@ -1,0 +1,21 @@
+{:case-0 {:out {}, :in #:slave{:restored-status "", :alive? nil}},
+ :case-1
+ {:out {},
+  :in
+  #:slave{:restored-at nil,
+          :restored-status " ",
+          :last-event-at nil,
+          :status nil,
+          :alive? true}},
+ :case-2
+ {:out {},
+  :in #:slave{:restored-status nil, :status " ", :alive? nil}},
+ :case-3 {:out {}, :in {}},
+ :case-4
+ {:out {:restored-at 0, :retired? false},
+  :in #:slave{:restored-at 0, :restored-status nil, :status nil}},
+ :case-5
+ {:out {},
+  :in #:slave{:restored-status nil, :status " ", :alive? false}},
+ :case-6 {:out {}, :in #:slave{:last-event-at 41000, :alive? false}},
+ :case-7 {:out {}, :in #:slave{:last-event-at nil, :status :working}}}

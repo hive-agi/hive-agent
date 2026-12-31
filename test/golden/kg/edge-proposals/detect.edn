@@ -1,0 +1,26 @@
+{:file-dependencies
+ [{:from "src/a.clj",
+   :to "src/b.clj",
+   :relation :depends-on,
+   :confidence 0.7,
+   :evidence "Read src/a.clj at turn 1, modified src/b.clj at turn 1",
+   :source :file-dependency,
+   :occurrences 2,
+   :shared-paths nil}
+  {:from "src/a.clj",
+   :to "src/c.clj",
+   :relation :depends-on,
+   :confidence 0.6,
+   :evidence "Read src/a.clj at turn 3, modified src/c.clj at turn 4",
+   :source :file-dependency,
+   :occurrences 1,
+   :shared-paths nil}],
+ :concept-links
+ [{:from "reasoning-turn-1",
+   :to "reasoning-turn-2",
+   :relation :derived-from,
+   :confidence 0.6,
+   :evidence "Shared paths: /docs/x.md, /src/a.clj",
+   :source :concept-link,
+   :shared-paths ["/docs/x.md" "/src/a.clj"]}],
+ :empty-store {:deps [], :links nil}}

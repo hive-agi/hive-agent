@@ -1,0 +1,6 @@
+{:first-start true,
+ :second-start false,
+ :running? true,
+ :stop true,
+ :stopped? true,
+ :stop-again true}

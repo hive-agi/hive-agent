@@ -1,0 +1,60 @@
+{:case-0
+ {:out
+  {:type :rate-limit-guidance,
+   :state :unknown,
+   :hint
+   "Rate limit hit but extra-usage state is unknown for this profile. Run `auth whoami` to populate subscription + hasExtraUsageEnabled.",
+   :subscription nil},
+  :in ({:status 529, :body "rate limit exceeded"} nil)},
+ :case-1
+ {:out
+  {:type :rate-limit-guidance,
+   :state :extra-usage-active,
+   :hint
+   "Plan quota exhausted but extra-usage is enabled — Anthropic should auto-overflow on retry. If errors persist, add funds at https://claude.ai/settings/usage.",
+   :action-url "https://claude.ai/settings/usage",
+   :subscription nil},
+  :in ({:message "too many requests"} {:hasExtraUsageEnabled true})},
+ :case-2
+ {:out
+  {:type :rate-limit-guidance,
+   :state :unknown,
+   :hint
+   "Rate limit hit but extra-usage state is unknown for this profile. Run `auth whoami` to populate subscription + hasExtraUsageEnabled.",
+   :subscription nil},
+  :in ({:status 429} nil)},
+ :case-3
+ {:out
+  {:type :rate-limit-guidance,
+   :state :unknown,
+   :hint
+   "Rate limit hit but extra-usage state is unknown for this profile. Run `auth whoami` to populate subscription + hasExtraUsageEnabled.",
+   :subscription "max"},
+  :in
+  ({:status 503, :body "rate limit exceeded"}
+   {:hasExtraUsageEnabled nil, :subscriptionType "max"})},
+ :case-4 {:out nil, :in ({:message "Too many tokens"} nil)},
+ :case-5
+ {:out
+  {:type :rate-limit-guidance,
+   :state :unknown,
+   :hint
+   "Rate limit hit but extra-usage state is unknown for this profile. Run `auth whoami` to populate subscription + hasExtraUsageEnabled.",
+   :subscription nil},
+  :in ({:status 529, :body "rate limit exceeded"} nil)},
+ :case-6
+ {:out
+  {:type :rate-limit-guidance,
+   :state :unknown,
+   :hint
+   "Rate limit hit but extra-usage state is unknown for this profile. Run `auth whoami` to populate subscription + hasExtraUsageEnabled.",
+   :subscription nil},
+  :in ({:status 429} nil)},
+ :case-7
+ {:out
+  {:type :rate-limit-guidance,
+   :state :unknown,
+   :hint
+   "Rate limit hit but extra-usage state is unknown for this profile. Run `auth whoami` to populate subscription + hasExtraUsageEnabled.",
+   :subscription nil},
+  :in ({:status 529, :body "rate limit exceeded"} nil)}}

@@ -1,0 +1,7 @@
+{:event-kinds {["memory" "add"] :memory-write
+               ["memory" "edit"] :memory-write
+               ["memory" "kg edge"] :kg-edge
+               ["project" "kanban update"] :kanban-update
+               ["project" "kanban create"] :kanban-update
+               ["project" "session wrap"] :wrap}
+ :default-kind :tool-activity}

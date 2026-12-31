@@ -1,0 +1,10 @@
+{:bad-json ["[not json"],
+ :blank nil,
+ :blank-items ["hive-agent"],
+ :comma-text ["hive-agent" "hive-mcp"],
+ :json-classes ["completed" "error"],
+ :json-text ["hive-agent" "hive-mcp"],
+ :nil nil,
+ :set ["hive-agent"],
+ :single ["hive-agent"],
+ :vector ["hive-agent" "hive-mcp"]}

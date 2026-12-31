@@ -1,0 +1,112 @@
+{:case-0 {:out [], :in []},
+ :case-1
+ {:out
+  [{:type "reasoning.encrypted",
+    :format "anthropic-claude-v1",
+    :data nil,
+    :position 1}],
+  :in
+  [{:type "text", :thinking "5", :data ""}
+   {:type "tool_use", :thinking "", :signature nil, :data "6"}
+   {:type "text", :thinking "", :signature nil, :data nil}
+   {:type "redacted_thinking", :thinking "9"}]},
+ :case-2
+ {:out
+  [{:type "reasoning.text",
+    :format "anthropic-claude-v1",
+    :text "x7",
+    :signature nil,
+    :position 1}
+   {:type "reasoning.text",
+    :format "anthropic-claude-v1",
+    :text "",
+    :signature nil,
+    :position 1}
+   {:type "reasoning.text",
+    :format "anthropic-claude-v1",
+    :text "",
+    :signature nil,
+    :position 1}
+   {:type "reasoning.encrypted",
+    :format "anthropic-claude-v1",
+    :data nil,
+    :position 1}
+   {:type "reasoning.text",
+    :format "anthropic-claude-v1",
+    :text "",
+    :signature "",
+    :position 1}],
+  :in
+  [{:type "text", :data nil}
+   {:type "tool_use", :thinking "", :signature "j5"}
+   {:type "thinking", :thinking "x7", :data "xO"}
+   {:type "thinking", :data "a"}
+   {:type "thinking", :thinking ""}
+   {:type "redacted_thinking", :thinking "3c"}
+   {:type "text", :signature nil, :data nil}
+   {:type "thinking", :signature ""}]},
+ :case-3
+ {:out
+  [{:type "reasoning.encrypted",
+    :format "anthropic-claude-v1",
+    :data "",
+    :position 0}
+   {:type "reasoning.text",
+    :format "anthropic-claude-v1",
+    :text "",
+    :signature nil,
+    :position 1}
+   {:type "reasoning.encrypted",
+    :format "anthropic-claude-v1",
+    :data nil,
+    :position 2}
+   {:type "reasoning.text",
+    :format "anthropic-claude-v1",
+    :text "o",
+    :signature nil,
+    :position 2}],
+  :in
+  [{:type "redacted_thinking", :signature nil, :data ""}
+   {:type "tool_use", :signature "O", :data "7"}
+   {:type "thinking", :thinking "", :signature nil}
+   {:type "tool_use", :data nil}
+   {:type "redacted_thinking",
+    :thinking "Q",
+    :signature "2M",
+    :data nil}
+   {:type "thinking", :thinking "o", :data ""}]},
+ :case-4
+ {:out
+  [{:type "reasoning.text",
+    :format "anthropic-claude-v1",
+    :text "Ou",
+    :signature nil,
+    :position 0}],
+  :in
+  [{:type "text", :signature nil}
+   {:type "text", :thinking "mL", :data "FMT"}
+   {:type "thinking", :thinking "Ou"}]},
+ :case-5
+ {:out
+  [{:type "reasoning.encrypted",
+    :format "anthropic-claude-v1",
+    :data nil,
+    :position 0}],
+  :in
+  [{:type "text", :signature nil}
+   {:type "redacted_thinking"}
+   {:type "text"}]},
+ :case-6
+ {:out
+  [{:type "reasoning.encrypted",
+    :format "anthropic-claude-v1",
+    :data nil,
+    :position 1}],
+  :in
+  [{:type "tool_use"}
+   {:type "redacted_thinking"}
+   {:type "tool_use", :thinking ""}]},
+ :case-7
+ {:out [],
+  :in
+  [{:type "tool_use", :data nil} {:type "text", :thinking "N9I9h"}]}}

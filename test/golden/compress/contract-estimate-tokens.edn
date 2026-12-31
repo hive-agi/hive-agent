@@ -1,0 +1,14 @@
+{:case-0 {:out 3, :in ("Q0o7BnE37E3D84z")},
+ :case-1
+ {:out 11, :in ("6zNfuEdSsmmz2Mcf1AWee62YNBDLVSra1Fd7sV07N8XSSx")},
+ :case-2
+ {:out 20,
+  :in
+  ("pwBdA45T9xxXXFrIZ4A3EWWc5vDUOj1T99EV2616ZRc2D9qz9f0p622Qtku0vCoe4FWjQJUUz4bxn61q")},
+ :case-3
+ {:out 14,
+  :in ("4t1X2NXEI96CbtB32bSUK4J0G0c727F24L07s21b7Pf87fQwaxYS01MvWS")},
+ :case-4 {:out 9, :in ("p6Xp7IS2qOc6KoT2C7w1aB2ktNwu6NBVEVS0")},
+ :case-5 {:out 8, :in ("6h1299fiSw70k7YrCkCcx8j8Q90ca3hlwY")},
+ :case-6 {:out 9, :in ("8K9e51XMppRz7JF22GasyELE1M43OntiPnpy5RC")},
+ :case-7 {:out 7, :in ("X4W88PP18l020a489VhkGwhA41QNzH")}}

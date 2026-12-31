@@ -1,0 +1,47 @@
+{:frames
+ [["initialize"
+   {:protocolVersion 1,
+    :clientInfo {:name "hive-claw", :version "0.1"},
+    :clientCapabilities
+    {:fs {:readTextFile true, :writeTextFile true}}}]
+  ["authenticate" {:methodId "openrouter"}]
+  ["session/new" {:cwd "/tmp/hive-workspace", :mcpServers []}]
+  ["session/prompt"
+   {:sessionId "s-1", :prompt [{:type "text", :text "hello"}]}]],
+ :prompt-responses
+ {:bogus {:run-state :failed, :decoded nil},
+  :cancelled
+  {:run-state :cancelled, :decoded {:stopReason "cancelled"}},
+  :cancelled-meta
+  {:run-state :cancelled,
+   :decoded {:stopReason "cancelled", :_meta {"a" 1}}},
+  :cancelled-meta-nil
+  {:run-state :cancelled, :decoded {:stopReason "cancelled"}},
+  :end-turn {:run-state :succeeded, :decoded {:stopReason "end_turn"}},
+  :end-turn-meta
+  {:run-state :succeeded,
+   :decoded {:stopReason "end_turn", :_meta {"k" "v"}}},
+  :end-turn-meta-bool
+  {:run-state :succeeded, :decoded {:stopReason "end_turn"}},
+  :end-turn-meta-empty-vec
+  {:run-state :succeeded, :decoded {:stopReason "end_turn"}},
+  :end-turn-meta-nil
+  {:run-state :succeeded, :decoded {:stopReason "end_turn"}},
+  :end-turn-meta-ns-key
+  {:run-state :succeeded,
+   :decoded {:stopReason "end_turn", :_meta {"a/b" 1, "b" 2}}},
+  :end-turn-meta-number
+  {:run-state :succeeded, :decoded {:stopReason "end_turn"}},
+  :end-turn-meta-string
+  {:run-state :succeeded, :decoded {:stopReason "end_turn"}},
+  :end-turn-meta-strings
+  {:run-state :succeeded,
+   :decoded {:stopReason "end_turn", :_meta {"k" "v"}}},
+  :missing {:run-state :failed, :decoded nil},
+  :not-a-map {:run-state :failed, :decoded nil},
+  :refusal {:run-state :failed, :decoded {:stopReason "refusal"}}},
+ :auth-choice
+ {:absent nil,
+  :none nil,
+  :provider-then-terminal "openrouter",
+  :terminal-only "hermes-setup"}}

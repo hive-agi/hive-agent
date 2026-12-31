@@ -1,0 +1,8 @@
+{:case-0 {:out "--bind", :in :read-write},
+ :case-1 {:out "--ro-bind", :in :.},
+ :case-2 {:out "--ro-bind", :in :.r},
+ :case-3 {:out "--ro-bind", :in :?},
+ :case-4 {:out "--ro-bind", :in :read-only},
+ :case-5 {:out "--ro-bind", :in :read-only},
+ :case-6 {:out "--ro-bind", :in :read-only},
+ :case-7 {:out "--bind", :in :read-write}}

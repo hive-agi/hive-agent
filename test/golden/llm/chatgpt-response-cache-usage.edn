@@ -1,0 +1,37 @@
+{:completed
+ [{:calls {}, :emitted #{}, :tool-calls? false, :done? true}
+  [{:role "assistant",
+    :finish_reason "stop",
+    :usage
+    {:prompt_tokens 100,
+     :completion_tokens 8,
+     :total_tokens 108,
+     :prompt_tokens_details {:cached_tokens 64}},
+    :usage-raw
+    {:input_tokens 100,
+     :output_tokens 8,
+     :input_tokens_details {:cached_tokens 64}}}]],
+ :failed
+ [{:calls {}, :emitted #{}, :tool-calls? false, :done? true}
+  [{:error "interrupted",
+    :usage
+    {:prompt_tokens 100,
+     :completion_tokens 8,
+     :total_tokens 108,
+     :prompt_tokens_details {:cached_tokens 64}},
+    :usage-raw
+    {:input_tokens 100,
+     :output_tokens 8,
+     :input_tokens_details {:cached_tokens 64}}}]],
+ :incomplete
+ [{:calls {}, :emitted #{}, :tool-calls? false, :done? true}
+  [{:error "max_output_tokens",
+    :usage
+    {:prompt_tokens 100,
+     :completion_tokens 8,
+     :total_tokens 108,
+     :prompt_tokens_details {:cached_tokens 64}},
+    :usage-raw
+    {:input_tokens 100,
+     :output_tokens 8,
+     :input_tokens_details {:cached_tokens 64}}}]]}

@@ -1,0 +1,20 @@
+{:case-0 {:out nil, :in (nil 0)},
+ :case-1
+ {:out
+  {:type :reasoning,
+   :content "I found the bug in foo.clj",
+   :turn -1,
+   :meta {:source :assistant}},
+  :in ("I found the bug in foo.clj" -1)},
+ :case-2 {:out nil, :in (nil -1)},
+ :case-3 {:out nil, :in (nil -1)},
+ :case-4
+ {:out
+  {:type :reasoning,
+   :content "I found the bug in foo.clj",
+   :turn 0,
+   :meta {:source :assistant}},
+  :in ("I found the bug in foo.clj" 0)},
+ :case-5 {:out nil, :in (nil 3)},
+ :case-6 {:out nil, :in (nil 1)},
+ :case-7 {:out nil, :in (nil 1)}}

@@ -1,0 +1,76 @@
+{:case-0 {:out [], :in {:ids ["" nil nil]}},
+ :case-1
+ {:out ["e" "b" "d" "a" "c"],
+  :in
+  {:ids
+   [nil "e" "" "b" "d" nil "a" nil "d" "c" "c" "e" nil nil "a" nil]}},
+ :case-2
+ {:out ["e" "a" "b" "d"],
+  :in
+  {:ids
+   [""
+    "e"
+    "a"
+    "a"
+    "a"
+    nil
+    nil
+    nil
+    nil
+    "e"
+    "e"
+    nil
+    nil
+    "b"
+    ""
+    "b"
+    "e"
+    nil
+    "a"
+    nil
+    "b"
+    nil
+    "e"
+    "a"
+    nil
+    "d"
+    "a"
+    "d"
+    nil
+    nil]}},
+ :case-3
+ {:out ["d" "e" "c" "a"],
+  :in
+  {:ids
+   [nil
+    "d"
+    nil
+    "e"
+    nil
+    nil
+    "e"
+    nil
+    "c"
+    nil
+    nil
+    nil
+    "a"
+    "d"
+    nil
+    nil
+    nil
+    "a"
+    "d"
+    nil
+    nil]}},
+ :case-4
+ {:out ["b" "d" "a"],
+  :in {:ids ["" nil nil "" nil "b" "d" nil "" "" "a" nil]}},
+ :case-5
+ {:out ["b" "d" "e" "a"],
+  :in {:ids [nil "b" nil nil nil nil "b" "b" "d" "e" "a"]}},
+ :case-6
+ {:out ["b" "e" "c"],
+  :in {:ids [nil nil nil "b" nil nil "e" "c" "" "" "" "e" "b"]}},
+ :case-7
+ {:out ["e" "d"], :in {:ids ["e" nil "e" nil nil "" nil nil "d"]}}}

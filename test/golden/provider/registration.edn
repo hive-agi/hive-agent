@@ -1,0 +1,10 @@
+{"{:resume {:run-id \"run-1\", :at {:seq 3}}, :chat-run-id \"chat-2\"}"
+ {:capabilities #{:chat-points},
+  :priority 10,
+  :seen
+  [{:resume {:run-id "run-1", :at {:seq 3}}, :chat-run-id "chat-2"}]},
+ "{:resume {:run-id \"run-1\"}}"
+ {:capabilities #{:chat-points},
+  :priority 10,
+  :seen [{:resume {:run-id "run-1"}}]},
+ "{}" {:capabilities #{:chat-points}, :priority 10, :seen [{}]}}

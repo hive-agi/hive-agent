@@ -1,0 +1,72 @@
+{:case-0
+ {:out
+  [{:adt/variant :outcome/aborted,
+    :adt/type :LoopOutcome,
+    :turns 1,
+    :tool-calls-made 0,
+    :kg-path nil}
+   "[loop] Agent VBu aborted at turn 2"],
+  :in ("VBu" 2 0 nil)},
+ :case-1
+ {:out
+  [{:adt/variant :outcome/aborted,
+    :adt/type :LoopOutcome,
+    :turns 0,
+    :tool-calls-made 0,
+    :kg-path nil}
+   "[loop] Agent Vu3H aborted at turn 1"],
+  :in ("Vu3H" 1 0 nil)},
+ :case-2
+ {:out
+  [{:adt/variant :outcome/aborted,
+    :adt/type :LoopOutcome,
+    :turns 2,
+    :tool-calls-made 0,
+    :kg-path "/tmp/k2"}
+   "[loop] Agent p aborted at turn 3"],
+  :in ("p" 3 0 "/tmp/k2")},
+ :case-3
+ {:out
+  [{:adt/variant :outcome/aborted,
+    :adt/type :LoopOutcome,
+    :turns 1,
+    :tool-calls-made 0,
+    :kg-path "/tmp/kg"}
+   "[loop] Agent j8 aborted at turn 2"],
+  :in ("j8" 2 0 "/tmp/kg")},
+ :case-4
+ {:out
+  [{:adt/variant :outcome/aborted,
+    :adt/type :LoopOutcome,
+    :turns 2,
+    :tool-calls-made 3,
+    :kg-path "/tmp/kg"}
+   "[loop] Agent 24b607 aborted at turn 3"],
+  :in ("24b607" 3 3 "/tmp/kg")},
+ :case-5
+ {:out
+  [{:adt/variant :outcome/aborted,
+    :adt/type :LoopOutcome,
+    :turns 0,
+    :tool-calls-made 13,
+    :kg-path "/tmp/k2"}
+   "[loop] Agent U7w aborted at turn 1"],
+  :in ("U7w" 1 13 "/tmp/k2")},
+ :case-6
+ {:out
+  [{:adt/variant :outcome/aborted,
+    :adt/type :LoopOutcome,
+    :turns 1,
+    :tool-calls-made 9,
+    :kg-path "/tmp/k2"}
+   "[loop] Agent zy aborted at turn 2"],
+  :in ("zy" 2 9 "/tmp/k2")},
+ :case-7
+ {:out
+  [{:adt/variant :outcome/aborted,
+    :adt/type :LoopOutcome,
+    :turns 14,
+    :tool-calls-made 0,
+    :kg-path nil}
+   "[loop] Agent z5b aborted at turn 15"],
+  :in ("z5b" 15 0 nil)}}

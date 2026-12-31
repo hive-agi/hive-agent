@@ -1,0 +1,3 @@
+{:rejected-7d {:fail {:error/type :rate-limited, :retry-after-ms 125040000, :reset 1791205200, :claim "seven_day"}},
+ :cap {:fail {:error/type :rate-limited, :retry-after-ms 121000, :reset nil, :claim nil}},
+ :normal {:wait-ms 6000}}

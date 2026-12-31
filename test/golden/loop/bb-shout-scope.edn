@@ -1,0 +1,11 @@
+{:empty {},
+ :full-spawn
+ {:run-id "run-1",
+  :parent-id "coordinator:1",
+  :project-id "hive-agent",
+  :task-id "task-1",
+  :kanban-task-id "card-1"},
+ :kanban-only {:run-id "run-2", :kanban-task-id "card-2"},
+ :nil-task-ids {:run-id "run-4"},
+ :no-task
+ {:run-id "run-3", :parent-id "coordinator:1", :project-id "p"}}

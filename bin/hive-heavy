@@ -1,0 +1,102 @@
+#!/usr/bin/env bash
+# hive-heavy: run a heavy command (JVM test gate, gremlins, go test, cargo) in one of
+# N fleet slots, inside a systemd memory scope. Fleet an earlier design decision.
+#
+# Thin client of the native fence `swarm ss heavy` (hive-agent.sixth-sense.heavy-slot):
+# the SAME lock files (/tmp/hive-heavy.<i>.lock, flock), the same slot count and
+# gate, so script and verb share one fence. While it waits it writes a marker
+# /tmp/hive-heavy.queue/<agent>.<pid> ("queued", then "running"): the ling's
+# stall watchdog reads it and reports the ling queued-on-slot, not blocked.
+#
+#   usage: hive-heavy <cmd> [args...]
+#   env:   HIVE_HEAVY_SLOTS (default floor(cores/4), at least 1)  HIVE_HEAVY_MEM (default 4G)
+#          HIVE_HEAVY_MIN_AVAIL_GB (default 8: wait while host MemAvailable is below it)
+#          HIVE_AGENT_ID / CLAUDE_SWARM_SLAVE_ID: whose wait the marker names
+#          HIVE_HEAVY_LOCK_DIR (default /tmp), HIVE_HEAVY_POLL_S (default 5)
+#          HIVE_HEAVY_QUEUE_LOCK (default $HIVE_HEAVY_LOCK_DIR/hive-heavy.queue.lock)
+#
+# While every slot is held it prints ONE line naming the holders (the queue
+# markers that say "running"), so a caller sees who it waits on (friction
+# an earlier report). When systemd-run knows --expand-environment, the
+# command reaches it with --expand-environment=no, so a literal $VAR in it is
+# passed through, not expanded by systemd (an earlier bug report;
+# ss heavy does the same).
+set -u
+cores=$(nproc 2>/dev/null || echo 16)
+def_slots=$(( cores / 4 )); [ "$def_slots" -ge 1 ] || def_slots=1
+slots=${HIVE_HEAVY_SLOTS:-$def_slots}
+mem=${HIVE_HEAVY_MEM:-4G}
+min_gb=${HIVE_HEAVY_MIN_AVAIL_GB:-8}
+qdir=${HIVE_HEAVY_QUEUE_DIR:-/tmp/hive-heavy.queue}
+lockdir=${HIVE_HEAVY_LOCK_DIR:-/tmp}
+poll=${HIVE_HEAVY_POLL_S:-5}
+[ $# -gt 0 ] || { echo "usage: hive-heavy <cmd> [args...]" >&2; exit 2; }
+
+agent=${HIVE_AGENT_ID:-${CLAUDE_SWARM_SLAVE_ID:-}}
+marker=""
+if [ -n "$agent" ]; then
+  mkdir -p "$qdir" 2>/dev/null && chmod 1777 "$qdir" 2>/dev/null
+  marker="$qdir/$(printf '%s' "$agent" | tr '/ ' '__').$$"
+  echo queued > "$marker" 2>/dev/null || marker=""
+fi
+cleanup() { [ -n "$marker" ] && rm -f "$marker"; }
+trap cleanup EXIT
+trap 'exit 143' TERM INT
+
+avail_gb() { awk '/MemAvailable/{print int($2/1048576)}' /proc/meminfo; }
+
+# The agents whose markers say running (name.pid -> name), comma-separated.
+holders() {
+  local f out=""
+  for f in "$qdir"/*; do
+    [ -f "$f" ] && [ "$f" != "$marker" ] || continue
+    [ "$(cat "$f" 2>/dev/null)" = running ] || continue
+    out="${out:+$out, }$(basename "${f%.*}")"
+  done
+  printf '%s' "${out:-unknown (no queue marker)}"
+}
+
+# systemd-run 254+ expands ${VAR} and $$ in the command it is given, so a
+# `bash -c '... ${A[1]} ...'` script reached bash with those expansions empty.
+# --expand-environment=no hands the command over byte for byte.
+expand_opt=()
+if systemd-run --help 2>&1 | grep -q -- '--expand-environment'; then
+  expand_opt=(--expand-environment=no)
+fi
+
+announced=""
+
+# Waiters queue on one lock: only its holder scans the slots, so a run that
+# arrived first is not overtaken by later arrivals. Released before launch.
+exec {qfd}>"${HIVE_HEAVY_QUEUE_LOCK:-$lockdir/hive-heavy.queue.lock}"
+if ! flock -n "$qfd"; then
+  echo "hive-heavy: queued behind earlier runs, not holding a slot yet (slots=$slots, held by: $(holders))" >&2
+  announced=1
+  flock "$qfd"
+fi
+
+while :; do
+  # memory admission: never start a heavy run on a starved host
+  while [ "$(avail_gb)" -lt "$min_gb" ]; do
+    echo "hive-heavy: MemAvailable $(avail_gb)G < ${min_gb}G, waiting" >&2; sleep 15
+  done
+  for i in $(seq 0 $((slots - 1))); do
+    exec {fd}>"$lockdir/hive-heavy.$i.lock"
+    if flock -n "$fd"; then
+      echo "hive-heavy: slot $i/$slots, MemoryMax=$mem: $*" >&2
+      [ -n "$marker" ] && echo running > "$marker"
+      exec {qfd}>&-
+      systemd-run --user --scope --quiet "${expand_opt[@]}" \
+        -p MemoryMax="$mem" -p MemorySwapMax=0 -p CPUQuota=400% "$@"
+      rc=$?
+      exec {fd}>&-
+      exit $rc
+    fi
+    exec {fd}>&-
+  done
+  if [ -z "$announced" ]; then
+    echo "hive-heavy: queued, all $slots slot(s) held by: $(holders) (not holding a slot yet)" >&2
+    announced=1
+  fi
+  sleep "$poll"
+done

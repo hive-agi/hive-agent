@@ -1,0 +1,5 @@
+{:started "lings/kill-all",
+ :restarted "lings/kill-all",
+ :stopped nil,
+ :name "lings/kill-all",
+ :priority 100}

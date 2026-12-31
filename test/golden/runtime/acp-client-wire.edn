@@ -1,0 +1,330 @@
+{:capabilities
+ {:read-only {:fs {:readTextFile true, :writeTextFile true}},
+  :read-write {:fs {:readTextFile true, :writeTextFile true}}},
+ :fs-methods
+ {:read ["fs/readTextFile" "fs/read_text_file"],
+  :write ["fs/writeTextFile" "fs/write_text_file"]},
+ :outbound
+ [{:returned {:ok 1},
+   :frame
+   {:jsonrpc "2.0",
+    :id 1,
+    :method "initialize",
+    :params
+    {:protocolVersion 1,
+     :clientInfo {:name "hive-claw", :version "0.1"},
+     :clientCapabilities
+     {:fs {:readTextFile true, :writeTextFile true}}}}}
+  {:returned {:ok 2},
+   :frame
+   {:jsonrpc "2.0",
+    :id 2,
+    :method "initialize",
+    :params
+    {:protocolVersion 1,
+     :clientInfo {:name "hive-claw", :version "0.1"},
+     :clientCapabilities
+     {:fs {:readTextFile true, :writeTextFile true}}}}}
+  {:returned {:ok 3},
+   :frame
+   {:jsonrpc "2.0",
+    :id 3,
+    :method "initialize",
+    :params
+    {:protocolVersion 1,
+     :clientInfo {:name "hive-claw", :version "0.1"},
+     :clientCapabilities
+     {:fs {:readTextFile true, :writeTextFile true}}}}}
+  {:returned {:ok 4},
+   :frame
+   {:jsonrpc "2.0",
+    :id 4,
+    :method "authenticate",
+    :params {:methodId "login"}}}
+  {:returned {:ok 5},
+   :frame
+   {:jsonrpc "2.0",
+    :id 5,
+    :method "session/new",
+    :params {:cwd "/workspace", :mcpServers []}}}
+  {:returned {:ok 6},
+   :frame
+   {:jsonrpc "2.0",
+    :id 6,
+    :method "session/load",
+    :params {:sessionId "owned", :cwd "/workspace", :mcpServers []}}}
+  {:returned {:ok 7},
+   :frame
+   {:jsonrpc "2.0",
+    :id 7,
+    :method "session/resume",
+    :params {:sessionId "owned", :cwd "/workspace", :mcpServers []}}}
+  {:returned {:ok 8},
+   :frame
+   {:jsonrpc "2.0",
+    :id 8,
+    :method "session/set_config_option",
+    :params {:sessionId "owned", :configId "model", :value "kimi-k3"}}}
+  {:returned {:ok 9},
+   :frame
+   {:jsonrpc "2.0",
+    :id 9,
+    :method "session/prompt",
+    :params
+    {:sessionId "owned", :prompt [{:type "text", :text "Hello"}]}}}
+  {:returned {:ok nil},
+   :frame
+   {:jsonrpc "2.0",
+    :method "session/cancel",
+    :params {:sessionId "owned"}}}
+  {:returned {:ok 10},
+   :frame
+   {:jsonrpc "2.0",
+    :id 10,
+    :method "session/close",
+    :params {:sessionId "owned"}}}],
+ :deny-request
+ {"fs/read_text_file"
+  {:error {:code -32601, :message "Client capability unavailable."}},
+  "session/request_permission"
+  {:result {:outcome {:outcome "cancelled"}}},
+  "terminal/create"
+  {:error {:code -32601, :message "Client capability unavailable."}}},
+ :notifications
+ {:wrong-method {:public nil, :tool-step? false},
+  :message-id
+  {:public {:role :assistant, :content "T"}, :tool-step? false},
+  :roles
+  {"agent_message_chunk" :public-text,
+   "agent_thought_chunk" :private,
+   "available_commands_update" :private,
+   "compaction_summary_chunk" :private,
+   "compaction_update" :private,
+   "config_option_update" :private,
+   "current_mode_update" :private,
+   "notice" :private,
+   "plan" :private,
+   "plan_removed" :private,
+   "plan_update" :private,
+   "session_info_update" :private,
+   "session_message" :private,
+   "session_message_chunk" :private,
+   "subagent_update" :private,
+   "tool_call" :tool-step,
+   "tool_call_update" :private,
+   "usage_update" :private,
+   "user_message_chunk" :private},
+  :bare-kind {:public nil, :tool-step? true},
+  :with-meta
+  {:public {:role :assistant, :content "T"}, :tool-step? false},
+  :per-kind
+  {"agent_message_chunk"
+   {:public {:role :assistant, :content "T"}, :tool-step? false},
+   "agent_thought_chunk" {:public nil, :tool-step? false},
+   "available_commands_update" {:public nil, :tool-step? false},
+   "compaction_summary_chunk" {:public nil, :tool-step? false},
+   "compaction_update" {:public nil, :tool-step? false},
+   "config_option_update" {:public nil, :tool-step? false},
+   "current_mode_update" {:public nil, :tool-step? false},
+   "future_kind_update" {:public nil, :tool-step? false},
+   "notice" {:public nil, :tool-step? false},
+   "plan" {:public nil, :tool-step? false},
+   "plan_removed" {:public nil, :tool-step? false},
+   "plan_update" {:public nil, :tool-step? false},
+   "session_info_update" {:public nil, :tool-step? false},
+   "session_message" {:public nil, :tool-step? false},
+   "session_message_chunk" {:public nil, :tool-step? false},
+   "subagent_update" {:public nil, :tool-step? false},
+   "tool_call" {:public nil, :tool-step? true},
+   "tool_call_update" {:public nil, :tool-step? false},
+   "usage_update" {:public nil, :tool-step? false},
+   "user_message_chunk" {:public nil, :tool-step? false}},
+  :image {:public nil, :tool-step? false},
+  :foreign {:public nil, :tool-step? false},
+  :kinds
+  ("agent_message_chunk"
+   "agent_thought_chunk"
+   "available_commands_update"
+   "compaction_summary_chunk"
+   "compaction_update"
+   "config_option_update"
+   "current_mode_update"
+   "notice"
+   "plan"
+   "plan_removed"
+   "plan_update"
+   "session_info_update"
+   "session_message"
+   "session_message_chunk"
+   "subagent_update"
+   "tool_call"
+   "tool_call_update"
+   "usage_update"
+   "user_message_chunk")},
+ :responses
+ [[{:result {:stopReason "end_turn"}} {:ok {:stopReason "end_turn"}}]
+  [{:result {:stopReason "cancelled"}} {:ok {:stopReason "cancelled"}}]
+  [{:error
+    {:code -32000,
+     :message "Authentication required",
+     :data {:token "t"}}}
+   {:error :rpc/remote-error, :code -32000}]
+  [{:error {:code "x", :message "m"}}
+   {:error :rpc/remote-error, :code nil}]
+  [{} {:error :rpc/invalid-response}]],
+ :refused
+ {:new-session {:error :acp/invalid-workspace},
+  :restore-unsupported {:error :acp/restore-unsupported},
+  :restore-invalid {:error :acp/invalid-session},
+  :set-model {:error :acp/invalid-model},
+  :prompt {:error :acp/invalid-prompt},
+  :cancel {:error :acp/invalid-session},
+  :close {:error :acp/invalid-session}},
+ :reverse
+ {:deny-default
+  [["session/request_permission"
+    {:jsonrpc "2.0",
+     :id 100,
+     :result {:outcome {:outcome "cancelled"}}}]
+   ["session/request_permission"
+    {:jsonrpc "2.0",
+     :id 101,
+     :result {:outcome {:outcome "cancelled"}}}]
+   ["fs/read_text_file"
+    {:jsonrpc "2.0",
+     :id 102,
+     :error {:code -32601, :message "Client capability unavailable."}}]
+   ["fs/readTextFile"
+    {:jsonrpc "2.0",
+     :id 103,
+     :error {:code -32601, :message "Client capability unavailable."}}]
+   ["fs/read_text_file"
+    {:jsonrpc "2.0",
+     :id 104,
+     :error {:code -32601, :message "Client capability unavailable."}}]
+   ["fs/read_text_file"
+    {:jsonrpc "2.0",
+     :id 105,
+     :error {:code -32601, :message "Client capability unavailable."}}]
+   ["fs/write_text_file"
+    {:jsonrpc "2.0",
+     :id 106,
+     :error {:code -32601, :message "Client capability unavailable."}}]
+   ["fs/writeTextFile"
+    {:jsonrpc "2.0",
+     :id 107,
+     :error {:code -32601, :message "Client capability unavailable."}}]
+   ["fs/write_text_file"
+    {:jsonrpc "2.0",
+     :id 108,
+     :error {:code -32601, :message "Client capability unavailable."}}]
+   ["fs/write_text_file"
+    {:jsonrpc "2.0",
+     :id 109,
+     :error {:code -32601, :message "Client capability unavailable."}}]
+   ["terminal/create"
+    {:jsonrpc "2.0",
+     :id 110,
+     :error {:code -32601, :message "Client capability unavailable."}}]
+   ["elicitation/create"
+    {:jsonrpc "2.0",
+     :id 111,
+     :error
+     {:code -32601, :message "Client capability unavailable."}}]],
+  :read-only
+  [["session/request_permission"
+    {:jsonrpc "2.0",
+     :id 100,
+     :result {:outcome {:outcome "cancelled"}}}]
+   ["session/request_permission"
+    {:jsonrpc "2.0",
+     :id 101,
+     :result {:outcome {:outcome "cancelled"}}}]
+   ["fs/read_text_file"
+    {:jsonrpc "2.0",
+     :id 102,
+     :error {:code -32603, :message "Client request failed."}}]
+   ["fs/readTextFile"
+    {:jsonrpc "2.0",
+     :id 103,
+     :error {:code -32603, :message "Client request failed."}}]
+   ["fs/read_text_file"
+    {:jsonrpc "2.0",
+     :id 104,
+     :error {:code -32603, :message "Client request failed."}}]
+   ["fs/read_text_file"
+    {:jsonrpc "2.0",
+     :id 105,
+     :error {:code -32603, :message "Client request failed."}}]
+   ["fs/write_text_file"
+    {:jsonrpc "2.0",
+     :id 106,
+     :error {:code -32603, :message "Client request failed."}}]
+   ["fs/writeTextFile"
+    {:jsonrpc "2.0",
+     :id 107,
+     :error {:code -32603, :message "Client request failed."}}]
+   ["fs/write_text_file"
+    {:jsonrpc "2.0",
+     :id 108,
+     :error {:code -32603, :message "Client request failed."}}]
+   ["fs/write_text_file"
+    {:jsonrpc "2.0",
+     :id 109,
+     :error {:code -32603, :message "Client request failed."}}]
+   ["terminal/create"
+    {:jsonrpc "2.0",
+     :id 110,
+     :error {:code -32603, :message "Client request failed."}}]
+   ["elicitation/create"
+    {:jsonrpc "2.0",
+     :id 111,
+     :error {:code -32603, :message "Client request failed."}}]],
+  :read-write
+  [["session/request_permission"
+    {:jsonrpc "2.0",
+     :id 100,
+     :result {:outcome {:outcome "selected", :optionId "allow"}}}]
+   ["session/request_permission"
+    {:jsonrpc "2.0",
+     :id 101,
+     :result {:outcome {:outcome "cancelled"}}}]
+   ["fs/read_text_file"
+    {:jsonrpc "2.0", :id 102, :result {:content "A"}}]
+   ["fs/readTextFile"
+    {:jsonrpc "2.0", :id 103, :result {:content "A"}}]
+   ["fs/read_text_file"
+    {:jsonrpc "2.0",
+     :id 104,
+     :error {:code -32603, :message "No such file."}}]
+   ["fs/read_text_file"
+    {:jsonrpc "2.0",
+     :id 105,
+     :error {:code -32602, :message "Path outside workspace."}}]
+   ["fs/write_text_file" {:jsonrpc "2.0", :id 106, :result {}}]
+   ["fs/writeTextFile" {:jsonrpc "2.0", :id 107, :result {}}]
+   ["fs/write_text_file"
+    {:jsonrpc "2.0",
+     :id 108,
+     :error {:code -32602, :message "Path outside workspace."}}]
+   ["fs/write_text_file"
+    {:jsonrpc "2.0",
+     :id 109,
+     :error {:code -32602, :message "Missing content."}}]
+   ["terminal/create"
+    {:jsonrpc "2.0",
+     :id 110,
+     :error {:code -32603, :message "Client request failed."}}]
+   ["elicitation/create"
+    {:jsonrpc "2.0",
+     :id 111,
+     :error {:code -32603, :message "Client request failed."}}]],
+  :written {"b.txt" "B", "c.txt" "C"}},
+ :stop-table
+ {"\"cancelled\"" :cancelled,
+  "\"end_turn\"" :succeeded,
+  "\"max_tokens\"" :failed,
+  "\"max_turn_requests\"" :failed,
+  "\"paused\"" :failed,
+  "\"refusal\"" :failed,
+  "nil" :failed}}

@@ -1,0 +1,17 @@
+# Build artifacts
+.cpcache/
+target/
+classes/
+
+# IDE / tooling
+.clj-kondo/.cache/
+.lsp/
+
+# OS
+.DS_Store
+
+# Addon classpath manifest is shipped with the addon (do not ignore it).
+local.deps.edn
+.clj-kondo/
+.nrepl-port
+*.elc

@@ -1,0 +1,32 @@
+;; Golden: openrouter->anthropic-messages
+;; Input: OpenRouter-format conversation with system, user, assistant+tool_call, tool result, user follow-up
+;; Output: Anthropic-format with extracted system, content blocks, tool_use blocks, grouped tool_results
+{:input
+ [{:role "system" :content "You are a helpful assistant."}
+  {:role "user" :content "Read /tmp/test.txt"}
+  {:role "assistant"
+   :content "Let me read that file."
+   :tool_calls [{:id "call_abc123"
+                 :type "function"
+                 :function {:name "read_file"
+                            :arguments "{\"path\":\"/tmp/test.txt\"}"}}]}
+  {:role "tool" :tool_call_id "call_abc123" :content "hello world"}
+  {:role "user" :content "Thanks!"}]
+
+ :expected
+ {:system "You are a helpful assistant."
+  :messages
+  [{:role "user"
+    :content [{:type "text" :text "Read /tmp/test.txt"}]}
+   {:role "assistant"
+    :content [{:type "text" :text "Let me read that file."}
+              {:type "tool_use"
+               :id "call_abc123"
+               :name "read_file"
+               :input {:path "/tmp/test.txt"}}]}
+   {:role "user"
+    :content [{:type "tool_result"
+               :tool_use_id "call_abc123"
+               :content "hello world"}]}
+   {:role "user"
+    :content [{:type "text" :text "Thanks!"}]}]}}

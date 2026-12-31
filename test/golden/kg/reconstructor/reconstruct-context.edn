@@ -1,0 +1,26 @@
+{:with-preset
+ [{:role "system",
+   :content "# Instructions\nBe terse.\n\n# TASK\nfix a.clj\n",
+   :cache/stable true}
+  {:role "system",
+   :content
+   "\n---\n# KG Status: 3 nodes, 1 turns compressed, turn 3\n\n## Known File States\n\nFile: a.clj (2 lines)\n(ns a)\n\n## Agent Reasoning & Decisions\n\n[Turn 2 FINDING] a.clj needs a fix\n\n## Tool Results Summary\n\n[Turn 2] $ clojure -M:test\n3 failures\n"}
+  {:role "user",
+   :content
+   "Continue working on the following task. Your KG context above contains your accumulated knowledge from previous turns.\n\nTASK: fix a.clj"}],
+ :no-preset
+ [{:role "system", :content "# TASK\nfix a.clj\n", :cache/stable true}
+  {:role "system",
+   :content
+   "\n---\n# KG Status: 3 nodes, 1 turns compressed, turn 3\n\n## Known File States\n\nFile: a.clj (2 lines)\n(ns a)\n\n## Agent Reasoning & Decisions\n\n[Turn 2 FINDING] a.clj needs a fix\n\n## Tool Results Summary\n\n[Turn 2] $ clojure -M:test\n3 failures\n"}
+  {:role "user",
+   :content
+   "Continue working on the following task. Your KG context above contains your accumulated knowledge from previous turns.\n\nTASK: fix a.clj"}],
+ :empty-store
+ [{:role "system", :content "# TASK\nstart\n", :cache/stable true}
+  {:role "system",
+   :content
+   "\n---\n# KG Status: 0 nodes, 0 turns compressed, turn ?\n"}
+  {:role "user",
+   :content
+   "Continue working on the following task. Your KG context above contains your accumulated knowledge from previous turns.\n\nTASK: start"}]}

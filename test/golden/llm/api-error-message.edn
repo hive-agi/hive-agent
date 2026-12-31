@@ -1,0 +1,8 @@
+{:bearer-echo "kimi API error: 401: <redacted>",
+ :empty "chatgpt API error: 500",
+ :jwt-echo "kimi API error: 401: token <redacted> expired",
+ :kimi-message "kimi API error: 400: Invalid model kimi",
+ :not-json "kimi API error: 502",
+ :string-error "groq API error: 429: rate limited",
+ :top-message "openrouter API error: 402: Insufficient credits",
+ :truncated-json "kimi API error: 400"}

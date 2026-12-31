@@ -1,0 +1,5 @@
+{:default
+ {:error :profile/refuse-default,
+  :hint
+  "Use auth.login/logout! to wipe :claudeAiOauth from ~/.claude/.credentials.json without deleting the file."},
+ :blank :profile/invalid-name}

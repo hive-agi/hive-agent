@@ -1,0 +1,80 @@
+{:case-0
+ {:out
+  [{:type :propose,
+    :strength 1.0,
+    :target nil,
+    :evidence [],
+    :message ""}
+   ""
+   :default],
+  :in ("")},
+ :case-1
+ {:out
+  [{:type :propose,
+    :strength 1.0,
+    :target nil,
+    :evidence [],
+    :message "W"}
+   "W"
+   :default],
+  :in ("W")},
+ :case-2
+ {:out
+  [{:type :propose,
+    :strength 1.0,
+    :target nil,
+    :evidence [],
+    :message "pC"}
+   "pC"
+   :default],
+  :in ("pC")},
+ :case-3
+ {:out
+  [{:type :propose,
+    :strength 1.0,
+    :target nil,
+    :evidence [],
+    :message "4C"}
+   "4C"
+   :default],
+  :in ("4C")},
+ :case-4
+ {:out
+  [{:type :propose,
+    :strength 1.0,
+    :target nil,
+    :evidence [],
+    :message "x"}
+   "x"
+   :default],
+  :in ("x")},
+ :case-5
+ {:out
+  [{:type :propose,
+    :strength 1.0,
+    :target nil,
+    :evidence [],
+    :message "61"}
+   "61"
+   :default],
+  :in ("61")},
+ :case-6
+ {:out
+  [{:type :propose,
+    :strength 1.0,
+    :target nil,
+    :evidence [],
+    :message "8K8"}
+   "8K8"
+   :default],
+  :in ("8K8")},
+ :case-7
+ {:out
+  [{:type :propose,
+    :strength 1.0,
+    :target nil,
+    :evidence [],
+    :message "X5"}
+   "X5"
+   :default],
+  :in ("X5")}}

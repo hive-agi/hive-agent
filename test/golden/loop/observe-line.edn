@@ -1,0 +1,4 @@
+{"call"
+ "{:agent-id \"assay-one\", :usage {:input 12}, :kind :llm-call}\n",
+ "tool"
+ "{:agent-id \"assay-one\", :usage {:input 12}, :kind :tool-result}\n"}

@@ -1,0 +1,92 @@
+{:case-0
+ {:out
+  [{:adt/variant :outcome/repeat-break,
+    :adt/type :LoopOutcome,
+    :result "Task completed.",
+    :turns 2,
+    :tool-calls-made 1,
+    :kg-path nil}
+   "[loop] Agent VBu repeat-break at turn 2"],
+  :in ("VBu" 2 0 [{:id ""}] nil [{} {}])},
+ :case-1
+ {:out
+  [{:adt/variant :outcome/repeat-break,
+    :adt/type :LoopOutcome,
+    :result "Task completed.",
+    :turns 1,
+    :tool-calls-made 2,
+    :kg-path "/tmp/k2"}
+   "[loop] Agent Vu3H repeat-break at turn 1"],
+  :in ("Vu3H" 1 0 [{:id "u"} {:id "9"}] "/tmp/k2" [{} {}])},
+ :case-2
+ {:out
+  [{:adt/variant :outcome/repeat-break,
+    :adt/type :LoopOutcome,
+    :result "Task completed.",
+    :turns 3,
+    :tool-calls-made 3,
+    :kg-path nil}
+   "[loop] Agent p repeat-break at turn 3"],
+  :in ("p" 3 0 [{:id "a7"} {:id ""} {:id ""}] nil [{} {} {}])},
+ :case-3
+ {:out
+  [{:adt/variant :outcome/repeat-break,
+    :adt/type :LoopOutcome,
+    :result "UbDdG0y5u",
+    :turns 2,
+    :tool-calls-made 0,
+    :kg-path nil}
+   "[loop] Agent j8 repeat-break at turn 2"],
+  :in ("j8" 2 0 [] nil [{:content "UbDdG0y5u"}])},
+ :case-4
+ {:out
+  [{:adt/variant :outcome/repeat-break,
+    :adt/type :LoopOutcome,
+    :result "Task completed.",
+    :turns 3,
+    :tool-calls-made 6,
+    :kg-path nil}
+   "[loop] Agent 24b607 repeat-break at turn 3"],
+  :in ("24b607" 3 3 [{:id ""} {:id "9O9"} {:id "u"}] nil [{}])},
+ :case-5
+ {:out
+  [{:adt/variant :outcome/repeat-break,
+    :adt/type :LoopOutcome,
+    :result "Task completed.",
+    :turns 1,
+    :tool-calls-made 15,
+    :kg-path "/tmp/kg"}
+   "[loop] Agent U7w repeat-break at turn 1"],
+  :in
+  ("U7w"
+   1
+   13
+   [{:id "25E"} {:id ""}]
+   "/tmp/kg"
+   [{:content nil} {:content nil}])},
+ :case-6
+ {:out
+  [{:adt/variant :outcome/repeat-break,
+    :adt/type :LoopOutcome,
+    :result "Task completed.",
+    :turns 2,
+    :tool-calls-made 10,
+    :kg-path "/tmp/kg"}
+   "[loop] Agent zy repeat-break at turn 2"],
+  :in ("zy" 2 9 [{:id "K"}] "/tmp/kg" [{:content ""} {:content nil}])},
+ :case-7
+ {:out
+  [{:adt/variant :outcome/repeat-break,
+    :adt/type :LoopOutcome,
+    :result "8E8",
+    :turns 15,
+    :tool-calls-made 2,
+    :kg-path nil}
+   "[loop] Agent z5b repeat-break at turn 15"],
+  :in
+  ("z5b"
+   15
+   0
+   [{:id ""} {:id "q13N"}]
+   nil
+   [{:content nil} {} {:content "8E8"}])}}

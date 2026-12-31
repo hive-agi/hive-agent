@@ -1,0 +1,12 @@
+{"0 {\"ask_timeout_ms\" 45000, \"judge\" \"hivemind\"}"
+ {:judge :hivemind, :ask-timeout-ms 45000},
+ "1 {:ask_timeout_ms \"30000\"}" {:ask-timeout-ms 30000},
+ "2 {:ask-timeout-ms 1200, :initial 5}"
+ {:initial 5, :ask-timeout-ms 1200},
+ "3 {\"ask-timeout-ms\" \"750\"}" {:ask-timeout-ms 750},
+ "4 \"{\\\"ask_timeout_ms\\\": 9000, \\\"judge\\\": \\\"hivemind\\\"}\""
+ {:judge :hivemind, :ask-timeout-ms 9000},
+ "5 {\"judge\" \"hivemind\"}" {:judge :hivemind},
+ "6 {\"ask_timeout_ms\" \"soon\"}"
+ {:refused "turn_budget.ask_timeout_ms"},
+ "7 nil" nil}

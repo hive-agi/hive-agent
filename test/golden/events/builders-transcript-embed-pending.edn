@@ -1,0 +1,129 @@
+{:case-0
+ {:out
+  [:transcript/embed-pending
+   {:agent-id "",
+    :project-id "",
+    :turn 0,
+    :vec-storage-id "459e8c17-c949-48fc-abae-d5ec1fdb9d69",
+    :role "user",
+    :content "",
+    :event/id :transcript/embed-pending,
+    :event/context :transcript}],
+  :in
+  {:agent-id "",
+   :project-id "",
+   :vec-storage-id #uuid "459e8c17-c949-48fc-abae-d5ec1fdb9d69",
+   :role :user}},
+ :case-1
+ {:out
+  [:transcript/embed-pending
+   {:agent-id "6",
+    :project-id "e",
+    :turn 0,
+    :vec-storage-id "abf641f7-c8ea-45da-8f69-ae24f1dbb5fe",
+    :role nil,
+    :content "",
+    :event/id :transcript/embed-pending,
+    :event/context :transcript}],
+  :in
+  {:agent-id "6",
+   :project-id "e",
+   :turn nil,
+   :vec-storage-id #uuid "abf641f7-c8ea-45da-8f69-ae24f1dbb5fe",
+   :content nil,
+   :role nil}},
+ :case-2
+ {:out
+  [:transcript/embed-pending
+   {:agent-id "",
+    :project-id "global",
+    :turn 0,
+    :vec-storage-id "f5d8845a-a9ff-4f0c-8dfc-97b93c612b57",
+    :role nil,
+    :content "",
+    :event/id :transcript/embed-pending,
+    :event/context :transcript}],
+  :in
+  {:agent-id "",
+   :project-id nil,
+   :vec-storage-id #uuid "f5d8845a-a9ff-4f0c-8dfc-97b93c612b57",
+   :role nil}},
+ :case-3
+ {:out
+  [:transcript/embed-pending
+   {:agent-id "4",
+    :project-id "global",
+    :turn 0,
+    :vec-storage-id "29b5e242-d1bc-44fe-9682-07f95b885d4c",
+    :role nil,
+    :content "",
+    :event/id :transcript/embed-pending,
+    :event/context :transcript}],
+  :in
+  {:agent-id "4",
+   :vec-storage-id #uuid "29b5e242-d1bc-44fe-9682-07f95b885d4c"}},
+ :case-4
+ {:out
+  [:transcript/embed-pending
+   {:agent-id "24b7",
+    :project-id "global",
+    :turn 0,
+    :vec-storage-id "d9399470-5fd9-498b-8917-b881a630487e",
+    :role nil,
+    :content "",
+    :event/id :transcript/embed-pending,
+    :event/context :transcript}],
+  :in
+  {:agent-id "24b7",
+   :project-id nil,
+   :vec-storage-id #uuid "d9399470-5fd9-498b-8917-b881a630487e"}},
+ :case-5
+ {:out
+  [:transcript/embed-pending
+   {:agent-id "Uo",
+    :project-id "global",
+    :turn 0,
+    :vec-storage-id "aa4b73bb-75a0-496e-8df0-639106bc10f4",
+    :role "assistant",
+    :content "",
+    :event/id :transcript/embed-pending,
+    :event/context :transcript}],
+  :in
+  {:agent-id "Uo",
+   :project-id nil,
+   :vec-storage-id #uuid "aa4b73bb-75a0-496e-8df0-639106bc10f4",
+   :content nil,
+   :role :assistant}},
+ :case-6
+ {:out
+  [:transcript/embed-pending
+   {:agent-id "8",
+    :project-id "global",
+    :turn 1,
+    :vec-storage-id "6c442c29-32b0-498d-a73b-6a6bdb952f27",
+    :role "tool",
+    :content "",
+    :event/id :transcript/embed-pending,
+    :event/context :transcript}],
+  :in
+  {:agent-id "8",
+   :turn 1,
+   :vec-storage-id #uuid "6c442c29-32b0-498d-a73b-6a6bdb952f27",
+   :content nil,
+   :role :tool}},
+ :case-7
+ {:out
+  [:transcript/embed-pending
+   {:agent-id "z5b",
+    :project-id "global",
+    :turn 0,
+    :vec-storage-id "ab4d0208-286c-485e-83f3-304194d607a4",
+    :role "user",
+    :content "",
+    :event/id :transcript/embed-pending,
+    :event/context :transcript}],
+  :in
+  {:agent-id "z5b",
+   :turn nil,
+   :vec-storage-id #uuid "ab4d0208-286c-485e-83f3-304194d607a4",
+   :role :user}}}

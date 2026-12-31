@@ -1,0 +1,6 @@
+{"{:model \"chatgpt\"}" [],
+ "{:model \"claude\", :auth :api-key}" [],
+ "{:model \"kimi\"}" ["kimi-k2.6" "k3"],
+ "{:model \"opus\"}" [],
+ "{:provider \"moonshot:oauth\"}" [],
+ "{:provider :openrouter, :model \"x/y\"}" nil}

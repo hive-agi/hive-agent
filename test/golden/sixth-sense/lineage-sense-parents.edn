@@ -1,0 +1,25 @@
+{:case-0 {:out {}, :in []},
+ :case-1
+ {:out {},
+  :in
+  [#:sense{:agent "e", :parent nil} #:sense{:agent "b", :parent nil}]},
+ :case-2
+ {:out {"e" "d"},
+  :in
+  [#:sense{:agent "e", :parent "c"}
+   #:sense{:agent :b, :parent nil}
+   #:sense{:agent "a", :parent :a}
+   #:sense{:agent "e", :parent "d"}]},
+ :case-3
+ {:out {},
+  :in
+  [#:sense{:agent "d", :parent nil}
+   #:sense{:agent :a, :parent nil}
+   #:sense{:agent "e", :parent nil}]},
+ :case-4 {:out {}, :in [#:sense{:agent :b, :parent nil}]},
+ :case-5 {:out {}, :in [#:sense{:agent :a, :parent nil}]},
+ :case-6
+ {:out {},
+  :in
+  [#:sense{:agent :b, :parent :b} #:sense{:agent :a, :parent nil}]},
+ :case-7 {:out {}, :in [#:sense{:agent "e", :parent nil}]}}

@@ -1,0 +1,34 @@
+;; SPDX-License-Identifier: LicenseRef-MITNC-1.1
+;; This file is part of hive-agent.
+;; Copyright (c) 2026 Pedro Gomes Branquinho (BuddhiLW)
+
+(ns hive-agent.swarm.bootstrap.noop
+  "NoopBootstrap - explicit Null Object for swarm bootstrap.
+
+   Moved from hive-mcp.swarm.bootstrap.noop (hive-mcp).
+
+   Use when no durable projection is desired: the registry starts empty,
+   writes are discarded, and nothing is persisted. Event stream is the
+   only source of truth.
+
+   DDD: Null Object pattern keeps consumers branch-free.
+   FP: all methods are pure (return `this`), no side effects."
+  (:require [hive-spi.swarm.bootstrap :as proto]
+            [taoensso.timbre :as log]))
+;; Copyright (C) 2026 Pedro Gomes Branquinho (BuddhiLW)
+;;
+;; SPDX-License-Identifier: LicenseRef-MITNC-1.1
+
+(defrecord NoopBootstrap []
+  proto/ISwarmBootstrap
+  (-load-slaves [_this]
+    (log/info "NoopBootstrap: no slaves to load (event-stream only)")
+    [])
+  (-snapshot-slave! [this _slave-id _slave-data] this)
+  (-forget-slave! [this _slave-id] this)
+  (-close! [_this] nil))
+
+(defn make-noop-bootstrap
+  "Construct a NoopBootstrap. No options."
+  []
+  (->NoopBootstrap))

@@ -1,0 +1,12 @@
+{:case-0 {:out :completed, :in {}},
+ :case-1 {:out :aborted, :in {:aborted? true}},
+ :case-2
+ {:out :constraint-hit, :in {:constraint true, :timeout false}},
+ :case-3 {:out :error, :in {:time-budget? false, :error true}},
+ :case-4 {:out :completed, :in {:constraint false}},
+ :case-5
+ {:out :repeat-break, :in {:repeat-break? true, :timeout false}},
+ :case-6
+ {:out :parked,
+  :in {:empty-final-reply? true, :parked? true, :truncated? true}},
+ :case-7 {:out :completed, :in {:aborted? false, :repeat-break? false}}}

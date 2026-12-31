@@ -1,0 +1,10 @@
+{:stats-before
+ {:total-nodes 2,
+  :total-edges 1,
+  :turns-compressed 0,
+  :edge-count 1,
+  :unique-turns 2},
+ :removed 1,
+ :nodes
+ [{:type :file-state, :content "new", :turn 2, :meta {:path "a.clj"}}],
+ :closed {:closed? true}}

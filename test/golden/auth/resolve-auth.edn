@@ -1,0 +1,91 @@
+{"[:api-key \"explicit-key\" \"env-key\" \"oauth-token\"]"
+ [{:key "explicit-key",
+   :adt/type :AuthType,
+   :adt/variant :auth/api-key}
+  true
+  false],
+ "[:api-key \"explicit-key\" \"env-key\" nil]"
+ [{:key "explicit-key",
+   :adt/type :AuthType,
+   :adt/variant :auth/api-key}
+  true
+  false],
+ "[:api-key \"explicit-key\" nil \"oauth-token\"]"
+ [{:key "explicit-key",
+   :adt/type :AuthType,
+   :adt/variant :auth/api-key}
+  true
+  false],
+ "[:api-key \"explicit-key\" nil nil]"
+ [{:key "explicit-key",
+   :adt/type :AuthType,
+   :adt/variant :auth/api-key}
+  true
+  false],
+ "[:api-key nil \"env-key\" \"oauth-token\"]"
+ [{:key "env-key", :adt/type :AuthType, :adt/variant :auth/api-key}
+  true
+  false],
+ "[:api-key nil \"env-key\" nil]"
+ [{:key "env-key", :adt/type :AuthType, :adt/variant :auth/api-key}
+  true
+  false],
+ "[:api-key nil nil \"oauth-token\"]" [nil true false],
+ "[:api-key nil nil nil]" [nil true false],
+ "[:oauth \"explicit-key\" \"env-key\" \"oauth-token\"]"
+ [{:token "oauth-token", :adt/type :AuthType, :adt/variant :auth/oauth}
+  false
+  true],
+ "[:oauth \"explicit-key\" \"env-key\" nil]" [nil false true],
+ "[:oauth \"explicit-key\" nil \"oauth-token\"]"
+ [{:token "oauth-token", :adt/type :AuthType, :adt/variant :auth/oauth}
+  false
+  true],
+ "[:oauth \"explicit-key\" nil nil]" [nil false true],
+ "[:oauth nil \"env-key\" \"oauth-token\"]"
+ [{:token "oauth-token", :adt/type :AuthType, :adt/variant :auth/oauth}
+  false
+  true],
+ "[:oauth nil \"env-key\" nil]" [nil false true],
+ "[:oauth nil nil \"oauth-token\"]"
+ [{:token "oauth-token", :adt/type :AuthType, :adt/variant :auth/oauth}
+  false
+  true],
+ "[:oauth nil nil nil]" [nil false true],
+ "[nil \"explicit-key\" \"env-key\" \"oauth-token\"]"
+ [{:key "explicit-key",
+   :adt/type :AuthType,
+   :adt/variant :auth/api-key}
+  true
+  true],
+ "[nil \"explicit-key\" \"env-key\" nil]"
+ [{:key "explicit-key",
+   :adt/type :AuthType,
+   :adt/variant :auth/api-key}
+  true
+  true],
+ "[nil \"explicit-key\" nil \"oauth-token\"]"
+ [{:key "explicit-key",
+   :adt/type :AuthType,
+   :adt/variant :auth/api-key}
+  true
+  true],
+ "[nil \"explicit-key\" nil nil]"
+ [{:key "explicit-key",
+   :adt/type :AuthType,
+   :adt/variant :auth/api-key}
+  true
+  true],
+ "[nil nil \"env-key\" \"oauth-token\"]"
+ [{:token "oauth-token", :adt/type :AuthType, :adt/variant :auth/oauth}
+  true
+  true],
+ "[nil nil \"env-key\" nil]"
+ [{:key "env-key", :adt/type :AuthType, :adt/variant :auth/api-key}
+  true
+  true],
+ "[nil nil nil \"oauth-token\"]"
+ [{:token "oauth-token", :adt/type :AuthType, :adt/variant :auth/oauth}
+  true
+  true],
+ "[nil nil nil nil]" [nil true true]}

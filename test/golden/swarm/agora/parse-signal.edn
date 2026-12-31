@@ -1,0 +1,35 @@
+{:case-0
+ {:out
+  {:error
+   "Cannot parse signal from: class clojure.lang.PersistentArrayMap"},
+  :in ({:type nil, :strength -1, :evidence nil, :message ""})},
+ :case-1 {:out {:error "Invalid signal keyword: :."}, :in (:.)},
+ :case-2 {:out {:error "Cannot parse signal from: "}, :in (nil)},
+ :case-3
+ {:out {:error "Cannot parse signal from: class java.lang.Long"},
+  :in (-1)},
+ :case-4
+ {:out
+  {:type :propose,
+   :strength 1.0,
+   :target nil,
+   :evidence [],
+   :message "24b7"},
+  :in ("24b7")},
+ :case-5
+ {:out
+  {:type :propose,
+   :strength 1.0,
+   :target nil,
+   :evidence [],
+   :message "Uo"},
+  :in ("Uo")},
+ :case-6 {:out {:error "Invalid signal keyword: :g"}, :in (:g)},
+ :case-7
+ {:out
+  {:type :propose,
+   :strength 1.0,
+   :target nil,
+   :evidence [],
+   :message "z5b"},
+  :in ("z5b")}}

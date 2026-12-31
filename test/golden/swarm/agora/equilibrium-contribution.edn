@@ -1,0 +1,8 @@
+{:case-0 {:out :negative, :in (nil)},
+ :case-1 {:out :negative, :in (:.)},
+ :case-2 {:out :negative, :in ({})},
+ :case-3 {:out :negative, :in ({})},
+ :case-4 {:out :negative, :in (:oD-)},
+ :case-5 {:out :negative, :in (:!n+)},
+ :case-6 {:out :negative, :in (:g)},
+ :case-7 {:out :negative, :in (nil)}}

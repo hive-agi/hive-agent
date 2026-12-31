@@ -1,0 +1,131 @@
+{:case-0
+ {:out
+  {:agent-id nil,
+   :event-type :error,
+   :shout-id "host-restart:@unknown",
+   :parent-id nil,
+   :project-id nil,
+   :timestamp 60000,
+   :message
+   "ling  stopped: the host restarted at  and no loop resumed it (parent , cwd /wt/w2-a, last event unknown)",
+   :data
+   {:termination :host-restart, :restored-at nil, :cwd "/wt/w2-a"}},
+  :in
+  ({:agent nil,
+    :cwd "/wt/w2-a",
+    :restored-status nil,
+    :last-event-at nil,
+    :retired? nil}
+   60000)},
+ :case-1
+ {:out
+  {:agent-id nil,
+   :event-type :error,
+   :shout-id "host-restart:@41000",
+   :parent-id "",
+   :project-id "hive-agent",
+   :timestamp 60000,
+   :message
+   "ling  stopped: the host restarted at 1970-01-01T00:00:50Z and no loop resumed it (parent , cwd unknown, last event 1970-01-01T00:00:41Z)",
+   :data
+   {:termination :host-restart,
+    :restored-at 50000,
+    :last-event-at 41000}},
+  :in
+  ({:parent "",
+    :cwd nil,
+    :project "hive-agent",
+    :restored-at 50000,
+    :last-event-at 41000,
+    :retired? nil}
+   60000)},
+ :case-2
+ {:out
+  {:agent-id "w2-a",
+   :event-type :error,
+   :shout-id "host-restart:w2-a@unknown",
+   :parent-id " ",
+   :project-id "hive-agent",
+   :timestamp 60000,
+   :message
+   "ling w2-a stopped: the host restarted at  and no loop resumed it (parent  , cwd /wt/w2-a, last event unknown)",
+   :data
+   {:termination :host-restart, :restored-at nil, :cwd "/wt/w2-a"}},
+  :in
+  ({:agent "w2-a",
+    :parent " ",
+    :cwd "/wt/w2-a",
+    :project "hive-agent",
+    :restored-at nil}
+   60000)},
+ :case-3
+ {:out
+  {:agent-id nil,
+   :event-type :error,
+   :shout-id "host-restart:@unknown",
+   :parent-id nil,
+   :project-id nil,
+   :timestamp 60000,
+   :message
+   "ling  stopped: the host restarted at  and no loop resumed it (parent , cwd unknown, last event unknown)",
+   :data {:termination :host-restart, :restored-at nil}},
+  :in
+  ({:parent nil, :project nil, :last-event-at nil, :retired? nil}
+   60000)},
+ :case-4
+ {:out
+  {:agent-id nil,
+   :event-type :error,
+   :shout-id "host-restart:@unknown",
+   :parent-id nil,
+   :project-id nil,
+   :timestamp 60000,
+   :message
+   "ling  stopped: the host restarted at  and no loop resumed it (parent , cwd unknown, last event unknown)",
+   :data {:termination :host-restart, :restored-at nil}},
+  :in
+  ({:agent nil,
+    :project nil,
+    :restored-status :zombie,
+    :last-event-at nil,
+    :retired? nil}
+   60000)},
+ :case-5
+ {:out
+  {:agent-id nil,
+   :event-type :error,
+   :shout-id "host-restart:@unknown",
+   :parent-id "",
+   :project-id nil,
+   :timestamp 60000,
+   :message
+   "ling  stopped: the host restarted at  and no loop resumed it (parent , cwd unknown, last event unknown)",
+   :data {:termination :host-restart, :restored-at nil}},
+  :in ({:parent "", :last-event-at nil, :retired? false} 60000)},
+ :case-6
+ {:out
+  {:agent-id nil,
+   :event-type :error,
+   :shout-id "host-restart:@unknown",
+   :parent-id nil,
+   :project-id nil,
+   :timestamp 60000,
+   :message
+   "ling  stopped: the host restarted at  and no loop resumed it (parent , cwd unknown, last event unknown)",
+   :data {:termination :host-restart, :restored-at nil}},
+  :in ({:project nil, :last-event-at nil} 60000)},
+ :case-7
+ {:out
+  {:agent-id "l",
+   :event-type :error,
+   :shout-id "host-restart:l@unknown",
+   :parent-id nil,
+   :project-id nil,
+   :timestamp 60000,
+   :message
+   "ling l stopped: the host restarted at  and no loop resumed it (parent , cwd /wt/w2-a, last event unknown)",
+   :data
+   {:termination :host-restart, :restored-at nil, :cwd "/wt/w2-a"}},
+  :in
+  ({:agent "l", :cwd "/wt/w2-a", :restored-status nil, :retired? nil}
+   60000)}}

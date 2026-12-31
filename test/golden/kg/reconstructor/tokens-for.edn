@@ -1,0 +1,8 @@
+{:case-0 {:out 5, :in (:task-reminder 100)},
+ :case-1 {:out 5, :in (:task-reminder 101)},
+ :case-2 {:out 25, :in (:system-prompt 101)},
+ :case-3 {:out 25, :in (:reasoning-chain 101)},
+ :case-4 {:out 25, :in (:system-prompt 100)},
+ :case-5 {:out 25, :in (:system-prompt 103)},
+ :case-6 {:out 25, :in (:reasoning-chain 101)},
+ :case-7 {:out 10, :in (:unknown 101)}}

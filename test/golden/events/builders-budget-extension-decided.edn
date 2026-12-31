@@ -1,0 +1,152 @@
+{:case-0
+ {:out
+  [:budget/extension-decided
+   {:limit 0,
+    :judge nil,
+    :agent-id "",
+    :event/context :budget,
+    :source :agent,
+    :turn 0,
+    :rationale "",
+    :verdict :grant,
+    :event/id :budget/extension-decided,
+    :granted 0,
+    :requested 0,
+    :used 1}],
+  :in
+  {:agent-id "", :turn 0, :verdict :grant, :rationale "", :used 1}},
+ :case-1
+ {:out
+  [:budget/extension-decided
+   {:limit 0,
+    :judge nil,
+    :agent-id "6",
+    :event/context :budget,
+    :source :agent,
+    :turn 1,
+    :rationale "",
+    :verdict :grant,
+    :event/id :budget/extension-decided,
+    :granted 1,
+    :requested 1,
+    :used 1}],
+  :in
+  {:agent-id "6",
+   :turn 1,
+   :requested 1,
+   :granted 1,
+   :verdict :grant,
+   :used 1,
+   :limit 0}},
+ :case-2
+ {:out
+  [:budget/extension-decided
+   {:limit 2,
+    :judge nil,
+    :agent-id "",
+    :event/context :budget,
+    :source :agent,
+    :turn 2,
+    :rationale "",
+    :verdict :grant,
+    :event/id :budget/extension-decided,
+    :granted 1,
+    :requested 0,
+    :used 0}],
+  :in {:agent-id "", :turn 2, :granted 1, :verdict :grant, :limit 2}},
+ :case-3
+ {:out
+  [:budget/extension-decided
+   {:limit 3,
+    :judge nil,
+    :agent-id "4",
+    :event/context :budget,
+    :source :agent,
+    :turn 0,
+    :rationale "3k",
+    :verdict :deny,
+    :event/id :budget/extension-decided,
+    :granted 0,
+    :requested 0,
+    :used 0}],
+  :in
+  {:agent-id "4", :verdict :deny, :rationale "3k", :used 0, :limit 3}},
+ :case-4
+ {:out
+  [:budget/extension-decided
+   {:limit 0,
+    :judge nil,
+    :agent-id "24b7",
+    :event/context :budget,
+    :source :agent,
+    :turn 2,
+    :rationale "",
+    :verdict :grant,
+    :event/id :budget/extension-decided,
+    :granted 1,
+    :requested 0,
+    :used 4}],
+  :in
+  {:agent-id "24b7", :turn 2, :granted 1, :verdict :grant, :used 4}},
+ :case-5
+ {:out
+  [:budget/extension-decided
+   {:limit 1,
+    :judge nil,
+    :agent-id "Uo",
+    :event/context :budget,
+    :source :agent,
+    :turn 14,
+    :rationale "mP1",
+    :verdict :grant,
+    :event/id :budget/extension-decided,
+    :granted 1,
+    :requested 0,
+    :used 12}],
+  :in
+  {:agent-id "Uo",
+   :turn 14,
+   :granted 1,
+   :verdict :grant,
+   :rationale "mP1",
+   :used 12,
+   :limit 1}},
+ :case-6
+ {:out
+  [:budget/extension-decided
+   {:limit 0,
+    :judge nil,
+    :agent-id "8",
+    :event/context :budget,
+    :source :agent,
+    :turn 0,
+    :rationale "1RQxWx",
+    :verdict :deny,
+    :event/id :budget/extension-decided,
+    :granted 0,
+    :requested 1,
+    :used 0}],
+  :in
+  {:agent-id "8", :requested 1, :verdict :deny, :rationale "1RQxWx"}},
+ :case-7
+ {:out
+  [:budget/extension-decided
+   {:limit 30,
+    :judge nil,
+    :agent-id "z5b",
+    :event/context :budget,
+    :source :agent,
+    :turn 0,
+    :rationale "I1OK",
+    :verdict :deny,
+    :event/id :budget/extension-decided,
+    :granted 4,
+    :requested 12,
+    :used 0}],
+  :in
+  {:agent-id "z5b",
+   :requested 12,
+   :granted 4,
+   :verdict :deny,
+   :rationale "I1OK",
+   :limit 30}}}

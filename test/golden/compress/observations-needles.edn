@@ -1,0 +1,5 @@
+{:empty nil,
+ :empty-alternative ["a" "b"],
+ :none nil,
+ :plain ["want"],
+ :regex-alternation ["fail" "total()" "error" "want"]}

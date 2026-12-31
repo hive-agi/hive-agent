@@ -1,0 +1,66 @@
+{:case-0
+ {:out {:type "redacted_thinking", :data nil},
+  :in
+  {:type "reasoning.encrypted",
+   :format "anthropic-claude-v1",
+   :id nil,
+   :summary ""}},
+ :case-1
+ {:out {:type "redacted_thinking", :data nil},
+  :in
+  {:type "reasoning.encrypted",
+   :format "anthropic-claude-v1",
+   :text "",
+   :signature nil,
+   :data nil,
+   :summary "W",
+   :position 0}},
+ :case-2
+ {:out {:type "thinking", :thinking "", :signature "a7"},
+  :in
+  {:type "reasoning.text",
+   :format "anthropic-claude-v1",
+   :signature "a7",
+   :position 2}},
+ :case-3
+ {:out {:type "thinking", :thinking "", :signature nil},
+  :in
+  {:type "reasoning.text",
+   :format "openai-responses-v1",
+   :id "UbO",
+   :summary "LM",
+   :position 3}},
+ :case-4
+ {:out {:type "thinking", :thinking "", :signature nil},
+  :in
+  {:type "reasoning.text",
+   :format "anthropic-claude-v1",
+   :signature nil,
+   :summary "8V"}},
+ :case-5
+ {:out {:type "thinking", :thinking "", :signature "25E"},
+  :in
+  {:type "reasoning.text",
+   :format "anthropic-claude-v1",
+   :signature "25E",
+   :data nil,
+   :id "",
+   :summary "wC",
+   :position 1}},
+ :case-6
+ {:out {:type "thinking", :thinking "O7svn", :signature nil},
+  :in
+  {:type "reasoning.text",
+   :format "openai-responses-v1",
+   :text "O7svn",
+   :data nil,
+   :id "Wdye"}},
+ :case-7
+ {:out {:type "redacted_thinking", :data nil},
+  :in
+  {:type "reasoning.encrypted",
+   :format "anthropic-claude-v1",
+   :text "",
+   :signature "",
+   :id "",
+   :position 30}}}

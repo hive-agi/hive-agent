@@ -1,0 +1,36 @@
+{:full
+ {:ok
+  {:accessToken "access-fixture",
+   :refreshToken "refresh-fixture",
+   :expiresAt 3601000,
+   :scopes ["user:inference" "user:profile"],
+   :subscriptionType "max",
+   :rateLimitTier "tier-fixture"}},
+ :no-expiry
+ {:ok
+  {:accessToken "access-fixture",
+   :refreshToken "refresh-prior",
+   :expiresAt 3601000,
+   :scopes nil,
+   :subscriptionType nil,
+   :rateLimitTier nil}},
+ :no-rotate
+ {:ok
+  {:accessToken "access-fixture",
+   :refreshToken "refresh-prior",
+   :expiresAt 61000,
+   :scopes nil,
+   :subscriptionType nil,
+   :rateLimitTier nil}},
+ :no-token
+ {:error :token/parse-failed,
+  :cause :oauth/bad-response,
+  :message "token response has no access_token"},
+ :not-json
+ {:error :token/parse-failed,
+  :cause :json/parse-failed,
+  :message "unexpected character"},
+ :oauth-err
+ {:error :token/parse-failed,
+  :cause :oauth/invalid_grant,
+  :message nil}}

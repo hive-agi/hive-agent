@@ -1,0 +1,2 @@
+{:read-only {:fs {:readTextFile true, :writeTextFile true}},
+ :read-write {:fs {:readTextFile true, :writeTextFile true}}}

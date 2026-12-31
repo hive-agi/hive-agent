@@ -1,0 +1,25 @@
+{:type "object",
+ :properties
+ {:signal
+  {:type "string",
+   :enum ["approve" "defer" "propose" "counter" "no-change"],
+   :description "Nash equilibrium signal"},
+  :message
+  {:type "string", :description "Your argument (2-4 sentences)"},
+  :confidence
+  {:type "number",
+   :minimum 0.0,
+   :maximum 1.0,
+   :description "Confidence in your position (0.0-1.0)"},
+  :target
+  {:type "string", :description "What this signal targets (optional)"},
+  :evidence
+  {:type "array",
+   :items
+   {:type "object",
+    :properties
+    {:source {:type "string"},
+     :content {:type "string"},
+     :confidence {:type "number"}}},
+   :description "Supporting evidence (optional)"}},
+ :required ["signal" "message" "confidence"]}

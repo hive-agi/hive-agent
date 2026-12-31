@@ -1,0 +1,35 @@
+{:compress-fails
+ {:outcome :error,
+  :turn 4,
+  :events
+  [:turn/started
+   :turn/llm-responded
+   :turn/tools-executed
+   :turn/failed]},
+ :final
+ {:outcome :final,
+  :turn 4,
+  :events [:turn/started :turn/llm-responded :turn/ended]},
+ :llm-fails
+ {:outcome :error, :turn 4, :events [:turn/started :turn/failed]},
+ :tool-fails
+ {:outcome :error,
+  :turn 4,
+  :events [:turn/started :turn/llm-responded :turn/failed]},
+ :tools
+ {:outcome :continue,
+  :turn 4,
+  :events
+  [:turn/started
+   :turn/llm-responded
+   :turn/tools-executed
+   :turn/ended]},
+ :tools-compress
+ {:outcome :continue,
+  :turn 4,
+  :events
+  [:turn/started
+   :turn/llm-responded
+   :turn/tools-executed
+   :turn/compressed
+   :turn/ended]}}

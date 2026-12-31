@@ -1,0 +1,7 @@
+{:at-capacity 15000,
+ :idle 15000,
+ :loaded-85 90000,
+ :nil-load 15000,
+ :one-and-half 30000,
+ :unavailable 15000,
+ :wedged-1000 120000}

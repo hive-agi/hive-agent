@@ -1,0 +1,66 @@
+{:case-0
+ {:out false,
+  :in
+  ({:id "r1",
+    :session "t",
+    :owner "ag",
+    :marked? false,
+    :proc-start "t2"}
+   {:pid 1,
+    :argv ["-J-Dhive.owned-session=r2" "7001"],
+    :started-at "t1",
+    :argv-complete? false}
+   {:name "t", :agent-id "bg", :port "7001"})},
+ :case-1
+ {:out false,
+  :in
+  ({:id "r2", :session "s", :owner "bg", :marked? false, :pid 2}
+   {:pid 2,
+    :argv ["--port" "-J-Dhive.owned-session=r2" "--port"],
+    :started-at "t2",
+    :argv-complete? false}
+   {:name "s", :agent-id "ag", :port 7001})},
+ :case-2
+ {:out false,
+  :in
+  ({:id "r1", :session "s", :owner "bg", :marked? true, :pid 1}
+   {:pid 3,
+    :argv ["7001" "7001" "-Dhive.owned-session=r1" "java"],
+    :started-at "t2"}
+   {:name "s", :agent-id "bg", :port 7002})},
+ :case-3
+ {:out false,
+  :in
+  ({:id "r1", :session "s", :owner "bg", :marked? true}
+   {:pid 1, :argv [], :started-at "t2"}
+   {:name "s", :agent-id "ag", :port 7002})},
+ :case-4
+ {:out false,
+  :in
+  ({:id "r2", :session "s", :owner "ag", :marked? false}
+   {:pid 3,
+    :argv ["7002" "7001" "-Dhive.owned-session=r1" "--port"],
+    :started-at "t1"}
+   {:name "s", :agent-id "ag", :port "7001"})},
+ :case-5
+ {:out false,
+  :in
+  ({:id "r2", :session "s", :owner "bg", :marked? true}
+   {:pid 4, :argv ["--port" "x" "java"], :started-at "t1"}
+   {:name "t", :agent-id "bg", :port "7001"})},
+ :case-6
+ {:out false,
+  :in
+  ({:id "r1", :session "t", :owner "bg", :marked? true}
+   {:pid 1, :argv ["-Dhive.owned-session=r1" "7001"], :started-at "t1"}
+   {:name "s", :agent-id "bg", :port 7002})},
+ :case-7
+ {:out false,
+  :in
+  ({:id "r2",
+    :session "t",
+    :owner "ag",
+    :marked? true,
+    :proc-start "t1"}
+   {:pid 2, :argv ["--port"], :started-at "t1", :argv-complete? true}
+   {:name "t", :agent-id "ag", :port 7001})}}

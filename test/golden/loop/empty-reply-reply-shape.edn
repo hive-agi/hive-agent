@@ -1,0 +1,35 @@
+{:case-0
+ {:out {:output-tokens 0},
+  :in {:tool_calls [], :usage {:completion_tokens 0}}},
+ :case-1
+ {:out {:output-tokens 0},
+  :in
+  {:content nil,
+   :tool_calls [{:id "a"} {:id "R04A"}],
+   :error nil,
+   :finish_reason nil,
+   :reasoning nil,
+   :usage {:completion_tokens 0}}},
+ :case-2
+ {:out {:finish-reason "tool_calls", :output-tokens 0},
+  :in
+  {:tool_calls nil,
+   :finish_reason "tool_calls",
+   :usage {:completion_tokens 0}}},
+ :case-3 {:out {}, :in {}},
+ :case-4
+ {:out {}, :in {:content "done", :tool_calls nil, :finish_reason nil}},
+ :case-5
+ {:out {:finish-reason "content_filter", :output-tokens 1},
+  :in
+  {:tool_calls nil,
+   :finish_reason "content_filter",
+   :reasoning nil,
+   :usage {:completion_tokens 1}}},
+ :case-6
+ {:out {:output-tokens 2},
+  :in {:error "boom", :reasoning nil, :usage {:completion_tokens 2}}},
+ :case-7
+ {:out {:finish-reason "stop", :output-tokens 56},
+  :in
+  {:error nil, :finish_reason "stop", :usage {:completion_tokens 56}}}}

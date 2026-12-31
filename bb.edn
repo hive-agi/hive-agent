@@ -1,0 +1,15 @@
+{:paths ["src" "bb"]
+ :deps  {io.github.hive-agi/hive-dsl {:mvn/version "0.8.4"}}
+ :tasks {test {:doc  "Run the kaocha test suite"
+               :task (clojure "-M:test")}
+         test:bb {:doc  "Run the babashka-side tests (bb-test/): the ss-watch poll fold"
+                  :extra-paths ["bb-test"]
+                  :requires ([clojure.test :as t] [hive-agent.ss-watch-test] [hive-agent.ss-monitor-test])
+                  :task (let [{:keys [fail error]} (t/run-tests 'hive-agent.ss-watch-test 'hive-agent.ss-monitor-test)]
+                          (when (pos? (+ fail error)) (System/exit 1)))}
+         ss-watch {:doc  "sixth-sense: print one line per hivemind sense ([class] agent: text), polling the hive JVM over nREPL (BB_MCP_NREPL_PORT, default 7910). Args: --parent ID (default BB_MCP_SENSE_PARENT, else CLAUDE_SWARM_SLAVE_ID; '*' or 'all' = any; a coordinator passes --parent coordinator:<session>, the value `ss status` or the spawn response shows) --project ID --class ask --from-start"
+                   :requires ([hive-agent.ss-watch :as ssw])
+                   :task (apply ssw/-main *command-line-args*)}
+         ss-monitor {:doc  "sixth-sense: tail the snapshot file READ-ONLY with no JVM and no nREPL; one line per new matching sense (<iso-instant> <class> <agent> [<project>] <text>). The command `ss monitor` answers. Args: --path FILE --parent ID ('*'/'all' = any) --agents a,b --projects a,b --classes a,b --text SUBSTR --interval-ms N --max-misses N --from-start"
+                     :requires ([hive-agent.ss-monitor :as ssm])
+                     :task (apply ssm/-main *command-line-args*)}}}

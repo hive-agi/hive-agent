@@ -1,0 +1,88 @@
+{:case-0
+ {:out
+  [{:adt/variant :outcome/constraint-hit,
+    :adt/type :LoopOutcome,
+    :constraint :unknown,
+    :turns 2,
+    :tool-calls-made 0,
+    :kg-path nil,
+    :detail {}}
+   "[loop] Agent VBu constraint-hit via strategy at turn 2"],
+  :in ("VBu" 2 0 nil {:result {}})},
+ :case-1
+ {:out
+  [{:adt/variant :outcome/constraint-hit,
+    :adt/type :LoopOutcome,
+    :constraint :budget-exceeded,
+    :turns 1,
+    :tool-calls-made 0,
+    :kg-path "/tmp/kg",
+    :detail {}}
+   "[loop] Agent Vu3H constraint-hit via strategy at turn 1"],
+  :in ("Vu3H" 1 0 "/tmp/kg" {:result {:constraint :budget-exceeded}})},
+ :case-2
+ {:out
+  [{:adt/variant :outcome/constraint-hit,
+    :adt/type :LoopOutcome,
+    :constraint :unknown,
+    :turns 3,
+    :tool-calls-made 0,
+    :kg-path "/tmp/k2",
+    :detail {}}
+   "[loop] Agent p constraint-hit via strategy at turn 3"],
+  :in ("p" 3 0 "/tmp/k2" {:result {}})},
+ :case-3
+ {:out
+  [{:adt/variant :outcome/constraint-hit,
+    :adt/type :LoopOutcome,
+    :constraint :unknown,
+    :turns 2,
+    :tool-calls-made 0,
+    :kg-path nil,
+    :detail {}}
+   "[loop] Agent j8 constraint-hit via strategy at turn 2"],
+  :in ("j8" 2 0 nil {})},
+ :case-4
+ {:out
+  [{:adt/variant :outcome/constraint-hit,
+    :adt/type :LoopOutcome,
+    :constraint :unknown,
+    :turns 3,
+    :tool-calls-made 3,
+    :kg-path "/tmp/kg",
+    :detail {}}
+   "[loop] Agent 24b607 constraint-hit via strategy at turn 3"],
+  :in ("24b607" 3 3 "/tmp/kg" {})},
+ :case-5
+ {:out
+  [{:adt/variant :outcome/constraint-hit,
+    :adt/type :LoopOutcome,
+    :constraint :max-turns,
+    :turns 1,
+    :tool-calls-made 13,
+    :kg-path "/tmp/k2",
+    :detail {}}
+   "[loop] Agent U7w constraint-hit via strategy at turn 1"],
+  :in ("U7w" 1 13 "/tmp/k2" {:result {:constraint :max-turns}})},
+ :case-6
+ {:out
+  [{:adt/variant :outcome/constraint-hit,
+    :adt/type :LoopOutcome,
+    :constraint :max-turns,
+    :turns 2,
+    :tool-calls-made 9,
+    :kg-path nil,
+    :detail {}}
+   "[loop] Agent zy constraint-hit via strategy at turn 2"],
+  :in ("zy" 2 9 nil {:result {:constraint :max-turns}})},
+ :case-7
+ {:out
+  [{:adt/variant :outcome/constraint-hit,
+    :adt/type :LoopOutcome,
+    :constraint :unknown,
+    :turns 15,
+    :tool-calls-made 0,
+    :kg-path "/tmp/k2",
+    :detail {}}
+   "[loop] Agent z5b constraint-hit via strategy at turn 15"],
+  :in ("z5b" 15 0 "/tmp/k2" {})}}

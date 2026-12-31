@@ -1,0 +1,24 @@
+{:last-1 [{:role "assistant", :content ""}],
+ :last-3
+ [{:role "assistant",
+   :content "reading",
+   :tool_calls
+   [{:id "call_0_read_file",
+     :type "function",
+     :function {:name "read_file", :arguments "{\"path\":\"a\"}"}}]}
+  {:role "tool", :tool_call_id "call_0_read_file", :content "file a"}
+  {:role "tool", :tool_call_id "call_orphan_1", :content "orphan"}
+  {:role "assistant", :content ""}],
+ :everything
+ [{:role "user", :content "do it"}
+  {:role "assistant",
+   :content "reading",
+   :tool_calls
+   [{:id "call_0_read_file",
+     :type "function",
+     :function {:name "read_file", :arguments "{\"path\":\"a\"}"}}]}
+  {:role "tool", :tool_call_id "call_0_read_file", :content "file a"}
+  {:role "tool", :tool_call_id "call_orphan_1", :content "orphan"}
+  {:role "assistant", :content ""}],
+ :plain-seq [{:role "user", :content "do it"}],
+ :other-agent []}

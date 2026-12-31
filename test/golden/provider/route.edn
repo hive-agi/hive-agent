@@ -1,0 +1,1590 @@
+{"[{:model \"kimi\"} :api-key :full true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/key,
+          :source :moonshot,
+          :model "k3",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:model \"kimi\"} :api-key :no-direct true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/key,
+          :source :moonshot,
+          :model "k3",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:model \"kimi\"} :api-key :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/key,
+          :source :moonshot,
+          :model "k3",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:model \"kimi\"} :oauth :full true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth-direct,
+          :source :kimi,
+          :model "k3",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:model \"kimi\"} :oauth :no-direct true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth,
+          :source :kimi,
+          :model "kimi-code/k3",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:model \"kimi\"} :oauth :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth-direct,
+          :source :kimi,
+          :model "k3",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:model \"kimi\"} nil :full false]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth-direct,
+          :source :kimi,
+          :model "k3",
+          :auth :oauth,
+          :consent :default}},
+ "[{:model \"kimi\"} nil :full true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth-direct,
+          :source :kimi,
+          :model "k3",
+          :auth :oauth,
+          :consent :default}},
+ "[{:model \"kimi\"} nil :no-direct false]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth,
+          :source :kimi,
+          :model "kimi-code/k3",
+          :auth :oauth,
+          :consent :default}},
+ "[{:model \"kimi\"} nil :no-direct true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth,
+          :source :kimi,
+          :model "kimi-code/k3",
+          :auth :oauth,
+          :consent :default}},
+ "[{:model \"kimi\"} nil :no-subscriptions false]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth-direct,
+          :source :kimi,
+          :model "k3",
+          :auth :oauth,
+          :consent :default}},
+ "[{:model \"kimi\"} nil :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth-direct,
+          :source :kimi,
+          :model "k3",
+          :auth :oauth,
+          :consent :default}},
+ "[{:model \"openrouter:deepseek/deepseek-v3.2\"} :api-key :full true]"
+ {:ok
+  #:route{:vendor :openrouter,
+          :substrate :substrate/key,
+          :source :openrouter,
+          :model "openrouter:deepseek/deepseek-v3.2",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:model \"openrouter:deepseek/deepseek-v3.2\"} :api-key :no-direct true]"
+ {:ok
+  #:route{:vendor :openrouter,
+          :substrate :substrate/key,
+          :source :openrouter,
+          :model "openrouter:deepseek/deepseek-v3.2",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:model \"openrouter:deepseek/deepseek-v3.2\"} :api-key :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :openrouter,
+          :substrate :substrate/key,
+          :source :openrouter,
+          :model "openrouter:deepseek/deepseek-v3.2",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:model \"openrouter:deepseek/deepseek-v3.2\"} :oauth :full true]"
+ {:error :route/substrate-unavailable,
+  :vendor :openrouter,
+  :wanted [],
+  :reachable [:substrate/key],
+  :hint "pass auth=api-key"},
+ "[{:model \"openrouter:deepseek/deepseek-v3.2\"} :oauth :no-direct true]"
+ {:error :route/substrate-unavailable,
+  :vendor :openrouter,
+  :wanted [],
+  :reachable [:substrate/key],
+  :hint "pass auth=api-key"},
+ "[{:model \"openrouter:deepseek/deepseek-v3.2\"} :oauth :no-subscriptions true]"
+ {:error :route/substrate-unavailable,
+  :vendor :openrouter,
+  :wanted [],
+  :reachable [:substrate/key],
+  :hint "pass auth=api-key"},
+ "[{:model \"openrouter:deepseek/deepseek-v3.2\"} nil :full false]"
+ {:error :route/key-requires-auth,
+  :vendor :openrouter,
+  :hint "name the provider, or pass auth=api-key"},
+ "[{:model \"openrouter:deepseek/deepseek-v3.2\"} nil :full true]"
+ {:ok
+  #:route{:vendor :openrouter,
+          :substrate :substrate/key,
+          :source :openrouter,
+          :model "openrouter:deepseek/deepseek-v3.2",
+          :auth :api-key,
+          :consent :named-key-vendor}},
+ "[{:model \"openrouter:deepseek/deepseek-v3.2\"} nil :no-direct false]"
+ {:error :route/key-requires-auth,
+  :vendor :openrouter,
+  :hint "name the provider, or pass auth=api-key"},
+ "[{:model \"openrouter:deepseek/deepseek-v3.2\"} nil :no-direct true]"
+ {:ok
+  #:route{:vendor :openrouter,
+          :substrate :substrate/key,
+          :source :openrouter,
+          :model "openrouter:deepseek/deepseek-v3.2",
+          :auth :api-key,
+          :consent :named-key-vendor}},
+ "[{:model \"openrouter:deepseek/deepseek-v3.2\"} nil :no-subscriptions false]"
+ {:error :route/key-requires-auth,
+  :vendor :openrouter,
+  :hint "name the provider, or pass auth=api-key"},
+ "[{:model \"openrouter:deepseek/deepseek-v3.2\"} nil :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :openrouter,
+          :substrate :substrate/key,
+          :source :openrouter,
+          :model "openrouter:deepseek/deepseek-v3.2",
+          :auth :api-key,
+          :consent :named-key-vendor}},
+ "[{:model \"opus\"} :api-key :full true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/key,
+          :source :anthropic,
+          :model "claude-opus-5-6",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:model \"opus\"} :api-key :no-direct true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/key,
+          :source :anthropic,
+          :model "claude-opus-5-6",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:model \"opus\"} :api-key :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/key,
+          :source :anthropic,
+          :model "claude-opus-5-6",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:model \"opus\"} :oauth :full true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth-direct,
+          :source :anthropic,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:model \"opus\"} :oauth :no-direct true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth,
+          :source :claude,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:model \"opus\"} :oauth :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth-direct,
+          :source :anthropic,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:model \"opus\"} nil :full false]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth-direct,
+          :source :anthropic,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :default}},
+ "[{:model \"opus\"} nil :full true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth-direct,
+          :source :anthropic,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :default}},
+ "[{:model \"opus\"} nil :no-direct false]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth,
+          :source :claude,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :default}},
+ "[{:model \"opus\"} nil :no-direct true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth,
+          :source :claude,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :default}},
+ "[{:model \"opus\"} nil :no-subscriptions false]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth-direct,
+          :source :anthropic,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :default}},
+ "[{:model \"opus\"} nil :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth-direct,
+          :source :anthropic,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :default}},
+ "[{:model \"venice:llama-3.3-70b\"} :api-key :full true]"
+ {:ok
+  #:route{:vendor :venice,
+          :substrate :substrate/key,
+          :source :venice,
+          :model "venice:llama-3.3-70b",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:model \"venice:llama-3.3-70b\"} :api-key :no-direct true]"
+ {:ok
+  #:route{:vendor :venice,
+          :substrate :substrate/key,
+          :source :venice,
+          :model "venice:llama-3.3-70b",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:model \"venice:llama-3.3-70b\"} :api-key :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :venice,
+          :substrate :substrate/key,
+          :source :venice,
+          :model "venice:llama-3.3-70b",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:model \"venice:llama-3.3-70b\"} :oauth :full true]"
+ {:error :route/substrate-unavailable,
+  :vendor :venice,
+  :wanted [],
+  :reachable [:substrate/key],
+  :hint "pass auth=api-key"},
+ "[{:model \"venice:llama-3.3-70b\"} :oauth :no-direct true]"
+ {:error :route/substrate-unavailable,
+  :vendor :venice,
+  :wanted [],
+  :reachable [:substrate/key],
+  :hint "pass auth=api-key"},
+ "[{:model \"venice:llama-3.3-70b\"} :oauth :no-subscriptions true]"
+ {:error :route/substrate-unavailable,
+  :vendor :venice,
+  :wanted [],
+  :reachable [:substrate/key],
+  :hint "pass auth=api-key"},
+ "[{:model \"venice:llama-3.3-70b\"} nil :full false]"
+ {:error :route/key-requires-auth,
+  :vendor :venice,
+  :hint "name the provider, or pass auth=api-key"},
+ "[{:model \"venice:llama-3.3-70b\"} nil :full true]"
+ {:ok
+  #:route{:vendor :venice,
+          :substrate :substrate/key,
+          :source :venice,
+          :model "venice:llama-3.3-70b",
+          :auth :api-key,
+          :consent :named-key-vendor}},
+ "[{:model \"venice:llama-3.3-70b\"} nil :no-direct false]"
+ {:error :route/key-requires-auth,
+  :vendor :venice,
+  :hint "name the provider, or pass auth=api-key"},
+ "[{:model \"venice:llama-3.3-70b\"} nil :no-direct true]"
+ {:ok
+  #:route{:vendor :venice,
+          :substrate :substrate/key,
+          :source :venice,
+          :model "venice:llama-3.3-70b",
+          :auth :api-key,
+          :consent :named-key-vendor}},
+ "[{:model \"venice:llama-3.3-70b\"} nil :no-subscriptions false]"
+ {:error :route/key-requires-auth,
+  :vendor :venice,
+  :hint "name the provider, or pass auth=api-key"},
+ "[{:model \"venice:llama-3.3-70b\"} nil :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :venice,
+          :substrate :substrate/key,
+          :source :venice,
+          :model "venice:llama-3.3-70b",
+          :auth :api-key,
+          :consent :named-key-vendor}},
+ "[{:provider \"moonshot:bogus\"} :api-key :full true]"
+ {:error :route/unknown-substrate,
+  :got "moonshot:bogus",
+  :available
+  [:key
+   :oauth
+   :oauth-direct
+   :substrate/key
+   :substrate/oauth
+   :substrate/oauth-direct]},
+ "[{:provider \"moonshot:bogus\"} :api-key :no-direct true]"
+ {:error :route/unknown-substrate,
+  :got "moonshot:bogus",
+  :available
+  [:key
+   :oauth
+   :oauth-direct
+   :substrate/key
+   :substrate/oauth
+   :substrate/oauth-direct]},
+ "[{:provider \"moonshot:bogus\"} :api-key :no-subscriptions true]"
+ {:error :route/unknown-substrate,
+  :got "moonshot:bogus",
+  :available
+  [:key
+   :oauth
+   :oauth-direct
+   :substrate/key
+   :substrate/oauth
+   :substrate/oauth-direct]},
+ "[{:provider \"moonshot:bogus\"} :oauth :full true]"
+ {:error :route/unknown-substrate,
+  :got "moonshot:bogus",
+  :available
+  [:key
+   :oauth
+   :oauth-direct
+   :substrate/key
+   :substrate/oauth
+   :substrate/oauth-direct]},
+ "[{:provider \"moonshot:bogus\"} :oauth :no-direct true]"
+ {:error :route/unknown-substrate,
+  :got "moonshot:bogus",
+  :available
+  [:key
+   :oauth
+   :oauth-direct
+   :substrate/key
+   :substrate/oauth
+   :substrate/oauth-direct]},
+ "[{:provider \"moonshot:bogus\"} :oauth :no-subscriptions true]"
+ {:error :route/unknown-substrate,
+  :got "moonshot:bogus",
+  :available
+  [:key
+   :oauth
+   :oauth-direct
+   :substrate/key
+   :substrate/oauth
+   :substrate/oauth-direct]},
+ "[{:provider \"moonshot:bogus\"} nil :full false]"
+ {:error :route/unknown-substrate,
+  :got "moonshot:bogus",
+  :available
+  [:key
+   :oauth
+   :oauth-direct
+   :substrate/key
+   :substrate/oauth
+   :substrate/oauth-direct]},
+ "[{:provider \"moonshot:bogus\"} nil :full true]"
+ {:error :route/unknown-substrate,
+  :got "moonshot:bogus",
+  :available
+  [:key
+   :oauth
+   :oauth-direct
+   :substrate/key
+   :substrate/oauth
+   :substrate/oauth-direct]},
+ "[{:provider \"moonshot:bogus\"} nil :no-direct false]"
+ {:error :route/unknown-substrate,
+  :got "moonshot:bogus",
+  :available
+  [:key
+   :oauth
+   :oauth-direct
+   :substrate/key
+   :substrate/oauth
+   :substrate/oauth-direct]},
+ "[{:provider \"moonshot:bogus\"} nil :no-direct true]"
+ {:error :route/unknown-substrate,
+  :got "moonshot:bogus",
+  :available
+  [:key
+   :oauth
+   :oauth-direct
+   :substrate/key
+   :substrate/oauth
+   :substrate/oauth-direct]},
+ "[{:provider \"moonshot:bogus\"} nil :no-subscriptions false]"
+ {:error :route/unknown-substrate,
+  :got "moonshot:bogus",
+  :available
+  [:key
+   :oauth
+   :oauth-direct
+   :substrate/key
+   :substrate/oauth
+   :substrate/oauth-direct]},
+ "[{:provider \"moonshot:bogus\"} nil :no-subscriptions true]"
+ {:error :route/unknown-substrate,
+  :got "moonshot:bogus",
+  :available
+  [:key
+   :oauth
+   :oauth-direct
+   :substrate/key
+   :substrate/oauth
+   :substrate/oauth-direct]},
+ "[{:provider \"moonshot:oauth\"} :api-key :full true]"
+ {:error :route/auth-conflict,
+  :vendor :moonshot,
+  :pin :substrate/oauth,
+  :auth :api-key},
+ "[{:provider \"moonshot:oauth\"} :api-key :no-direct true]"
+ {:error :route/auth-conflict,
+  :vendor :moonshot,
+  :pin :substrate/oauth,
+  :auth :api-key},
+ "[{:provider \"moonshot:oauth\"} :api-key :no-subscriptions true]"
+ {:error :route/auth-conflict,
+  :vendor :moonshot,
+  :pin :substrate/oauth,
+  :auth :api-key},
+ "[{:provider \"moonshot:oauth\"} :oauth :full true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth,
+          :source :kimi,
+          :model "kimi-code/k3",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider \"moonshot:oauth\"} :oauth :no-direct true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth,
+          :source :kimi,
+          :model "kimi-code/k3",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider \"moonshot:oauth\"} :oauth :no-subscriptions true]"
+ {:error :route/substrate-unavailable,
+  :vendor :moonshot,
+  :wanted [:substrate/oauth],
+  :reachable [:substrate/key :substrate/oauth-direct]},
+ "[{:provider \"moonshot:oauth\"} nil :full false]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth,
+          :source :kimi,
+          :model "kimi-code/k3",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider \"moonshot:oauth\"} nil :full true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth,
+          :source :kimi,
+          :model "kimi-code/k3",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider \"moonshot:oauth\"} nil :no-direct false]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth,
+          :source :kimi,
+          :model "kimi-code/k3",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider \"moonshot:oauth\"} nil :no-direct true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth,
+          :source :kimi,
+          :model "kimi-code/k3",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider \"moonshot:oauth\"} nil :no-subscriptions false]"
+ {:error :route/substrate-unavailable,
+  :vendor :moonshot,
+  :wanted [:substrate/oauth],
+  :reachable [:substrate/key :substrate/oauth-direct]},
+ "[{:provider \"moonshot:oauth\"} nil :no-subscriptions true]"
+ {:error :route/substrate-unavailable,
+  :vendor :moonshot,
+  :wanted [:substrate/oauth],
+  :reachable [:substrate/key :substrate/oauth-direct]},
+ "[{:provider :anthropic} :api-key :full true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/key,
+          :source :anthropic,
+          :model "claude-sonnet-5-6",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider :anthropic} :api-key :no-direct true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/key,
+          :source :anthropic,
+          :model "claude-sonnet-5-6",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider :anthropic} :api-key :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/key,
+          :source :anthropic,
+          :model "claude-sonnet-5-6",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider :anthropic} :oauth :full true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth-direct,
+          :source :anthropic,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider :anthropic} :oauth :no-direct true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth,
+          :source :claude,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider :anthropic} :oauth :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth-direct,
+          :source :anthropic,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider :anthropic} nil :full false]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth-direct,
+          :source :anthropic,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :anthropic} nil :full true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth-direct,
+          :source :anthropic,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :anthropic} nil :no-direct false]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth,
+          :source :claude,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :anthropic} nil :no-direct true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth,
+          :source :claude,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :anthropic} nil :no-subscriptions false]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth-direct,
+          :source :anthropic,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :anthropic} nil :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth-direct,
+          :source :anthropic,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :chatgpt} :api-key :full true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/key,
+          :source :openai,
+          :model "gpt-6.2-sol",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider :chatgpt} :api-key :no-direct true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/key,
+          :source :openai,
+          :model "gpt-6.2-sol",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider :chatgpt} :api-key :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/key,
+          :source :openai,
+          :model "gpt-6.2-sol",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider :chatgpt} :oauth :full true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth-direct,
+          :source :chatgpt,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider :chatgpt} :oauth :no-direct true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth,
+          :source :codex,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider :chatgpt} :oauth :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth-direct,
+          :source :chatgpt,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider :chatgpt} nil :full false]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth-direct,
+          :source :chatgpt,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :chatgpt} nil :full true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth-direct,
+          :source :chatgpt,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :chatgpt} nil :no-direct false]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth,
+          :source :codex,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :chatgpt} nil :no-direct true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth,
+          :source :codex,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :chatgpt} nil :no-subscriptions false]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth-direct,
+          :source :chatgpt,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :chatgpt} nil :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth-direct,
+          :source :chatgpt,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :claude} :api-key :full true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/key,
+          :source :anthropic,
+          :model "claude-sonnet-5-6",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider :claude} :api-key :no-direct true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/key,
+          :source :anthropic,
+          :model "claude-sonnet-5-6",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider :claude} :api-key :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/key,
+          :source :anthropic,
+          :model "claude-sonnet-5-6",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider :claude} :oauth :full true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth-direct,
+          :source :anthropic,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider :claude} :oauth :no-direct true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth,
+          :source :claude,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider :claude} :oauth :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth-direct,
+          :source :anthropic,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider :claude} nil :full false]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth-direct,
+          :source :anthropic,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :claude} nil :full true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth-direct,
+          :source :anthropic,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :claude} nil :no-direct false]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth,
+          :source :claude,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :claude} nil :no-direct true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth,
+          :source :claude,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :claude} nil :no-subscriptions false]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth-direct,
+          :source :anthropic,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :claude} nil :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :anthropic,
+          :substrate :substrate/oauth-direct,
+          :source :anthropic,
+          :model "claude-opus-5-6",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :codex} :api-key :full true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/key,
+          :source :openai,
+          :model "gpt-6.2-sol",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider :codex} :api-key :no-direct true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/key,
+          :source :openai,
+          :model "gpt-6.2-sol",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider :codex} :api-key :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/key,
+          :source :openai,
+          :model "gpt-6.2-sol",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider :codex} :oauth :full true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth-direct,
+          :source :chatgpt,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider :codex} :oauth :no-direct true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth,
+          :source :codex,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider :codex} :oauth :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth-direct,
+          :source :chatgpt,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider :codex} nil :full false]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth-direct,
+          :source :chatgpt,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :codex} nil :full true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth-direct,
+          :source :chatgpt,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :codex} nil :no-direct false]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth,
+          :source :codex,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :codex} nil :no-direct true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth,
+          :source :codex,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :codex} nil :no-subscriptions false]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth-direct,
+          :source :chatgpt,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :codex} nil :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth-direct,
+          :source :chatgpt,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :kimi, :model \"claude-opus-5-5\"} :api-key :full true]"
+ {:error :route/model-vendor-mismatch,
+  :provider :moonshot,
+  :model "claude-opus-5-5",
+  :model-vendor :anthropic},
+ "[{:provider :kimi, :model \"claude-opus-5-5\"} :api-key :no-direct true]"
+ {:error :route/model-vendor-mismatch,
+  :provider :moonshot,
+  :model "claude-opus-5-5",
+  :model-vendor :anthropic},
+ "[{:provider :kimi, :model \"claude-opus-5-5\"} :api-key :no-subscriptions true]"
+ {:error :route/model-vendor-mismatch,
+  :provider :moonshot,
+  :model "claude-opus-5-5",
+  :model-vendor :anthropic},
+ "[{:provider :kimi, :model \"claude-opus-5-5\"} :oauth :full true]"
+ {:error :route/model-vendor-mismatch,
+  :provider :moonshot,
+  :model "claude-opus-5-5",
+  :model-vendor :anthropic},
+ "[{:provider :kimi, :model \"claude-opus-5-5\"} :oauth :no-direct true]"
+ {:error :route/model-vendor-mismatch,
+  :provider :moonshot,
+  :model "claude-opus-5-5",
+  :model-vendor :anthropic},
+ "[{:provider :kimi, :model \"claude-opus-5-5\"} :oauth :no-subscriptions true]"
+ {:error :route/model-vendor-mismatch,
+  :provider :moonshot,
+  :model "claude-opus-5-5",
+  :model-vendor :anthropic},
+ "[{:provider :kimi, :model \"claude-opus-5-5\"} nil :full false]"
+ {:error :route/model-vendor-mismatch,
+  :provider :moonshot,
+  :model "claude-opus-5-5",
+  :model-vendor :anthropic},
+ "[{:provider :kimi, :model \"claude-opus-5-5\"} nil :full true]"
+ {:error :route/model-vendor-mismatch,
+  :provider :moonshot,
+  :model "claude-opus-5-5",
+  :model-vendor :anthropic},
+ "[{:provider :kimi, :model \"claude-opus-5-5\"} nil :no-direct false]"
+ {:error :route/model-vendor-mismatch,
+  :provider :moonshot,
+  :model "claude-opus-5-5",
+  :model-vendor :anthropic},
+ "[{:provider :kimi, :model \"claude-opus-5-5\"} nil :no-direct true]"
+ {:error :route/model-vendor-mismatch,
+  :provider :moonshot,
+  :model "claude-opus-5-5",
+  :model-vendor :anthropic},
+ "[{:provider :kimi, :model \"claude-opus-5-5\"} nil :no-subscriptions false]"
+ {:error :route/model-vendor-mismatch,
+  :provider :moonshot,
+  :model "claude-opus-5-5",
+  :model-vendor :anthropic},
+ "[{:provider :kimi, :model \"claude-opus-5-5\"} nil :no-subscriptions true]"
+ {:error :route/model-vendor-mismatch,
+  :provider :moonshot,
+  :model "claude-opus-5-5",
+  :model-vendor :anthropic},
+ "[{:provider :kimi} :api-key :full true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/key,
+          :source :moonshot,
+          :model "k3",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider :kimi} :api-key :no-direct true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/key,
+          :source :moonshot,
+          :model "k3",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider :kimi} :api-key :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/key,
+          :source :moonshot,
+          :model "k3",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider :kimi} :oauth :full true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth-direct,
+          :source :kimi,
+          :model "k3",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider :kimi} :oauth :no-direct true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth,
+          :source :kimi,
+          :model "kimi-code/k3",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider :kimi} :oauth :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth-direct,
+          :source :kimi,
+          :model "k3",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider :kimi} nil :full false]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth-direct,
+          :source :kimi,
+          :model "k3",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :kimi} nil :full true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth-direct,
+          :source :kimi,
+          :model "k3",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :kimi} nil :no-direct false]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth,
+          :source :kimi,
+          :model "kimi-code/k3",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :kimi} nil :no-direct true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth,
+          :source :kimi,
+          :model "kimi-code/k3",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :kimi} nil :no-subscriptions false]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth-direct,
+          :source :kimi,
+          :model "k3",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :kimi} nil :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth-direct,
+          :source :kimi,
+          :model "k3",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :moonshot} :api-key :full true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/key,
+          :source :moonshot,
+          :model "k3",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider :moonshot} :api-key :no-direct true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/key,
+          :source :moonshot,
+          :model "k3",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider :moonshot} :api-key :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/key,
+          :source :moonshot,
+          :model "k3",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider :moonshot} :oauth :full true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth-direct,
+          :source :kimi,
+          :model "k3",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider :moonshot} :oauth :no-direct true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth,
+          :source :kimi,
+          :model "kimi-code/k3",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider :moonshot} :oauth :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth-direct,
+          :source :kimi,
+          :model "k3",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider :moonshot} nil :full false]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth-direct,
+          :source :kimi,
+          :model "k3",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :moonshot} nil :full true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth-direct,
+          :source :kimi,
+          :model "k3",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :moonshot} nil :no-direct false]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth,
+          :source :kimi,
+          :model "kimi-code/k3",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :moonshot} nil :no-direct true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth,
+          :source :kimi,
+          :model "kimi-code/k3",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :moonshot} nil :no-subscriptions false]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth-direct,
+          :source :kimi,
+          :model "k3",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :moonshot} nil :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth-direct,
+          :source :kimi,
+          :model "k3",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :openai} :api-key :full true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/key,
+          :source :openai,
+          :model "gpt-6.2-sol",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider :openai} :api-key :no-direct true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/key,
+          :source :openai,
+          :model "gpt-6.2-sol",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider :openai} :api-key :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/key,
+          :source :openai,
+          :model "gpt-6.2-sol",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider :openai} :oauth :full true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth-direct,
+          :source :chatgpt,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider :openai} :oauth :no-direct true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth,
+          :source :codex,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider :openai} :oauth :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth-direct,
+          :source :chatgpt,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider :openai} nil :full false]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth-direct,
+          :source :chatgpt,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :openai} nil :full true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth-direct,
+          :source :chatgpt,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :openai} nil :no-direct false]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth,
+          :source :codex,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :openai} nil :no-direct true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth,
+          :source :codex,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :openai} nil :no-subscriptions false]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth-direct,
+          :source :chatgpt,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :openai} nil :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :openai,
+          :substrate :substrate/oauth-direct,
+          :source :chatgpt,
+          :model "gpt-6.2-sol",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider :openrouter} :api-key :full true]"
+ {:ok
+  #:route{:vendor :openrouter,
+          :substrate :substrate/key,
+          :source :openrouter,
+          :model nil,
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider :openrouter} :api-key :no-direct true]"
+ {:ok
+  #:route{:vendor :openrouter,
+          :substrate :substrate/key,
+          :source :openrouter,
+          :model nil,
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider :openrouter} :api-key :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :openrouter,
+          :substrate :substrate/key,
+          :source :openrouter,
+          :model nil,
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider :openrouter} :oauth :full true]"
+ {:error :route/substrate-unavailable,
+  :vendor :openrouter,
+  :wanted [],
+  :reachable [:substrate/key],
+  :hint "pass auth=api-key"},
+ "[{:provider :openrouter} :oauth :no-direct true]"
+ {:error :route/substrate-unavailable,
+  :vendor :openrouter,
+  :wanted [],
+  :reachable [:substrate/key],
+  :hint "pass auth=api-key"},
+ "[{:provider :openrouter} :oauth :no-subscriptions true]"
+ {:error :route/substrate-unavailable,
+  :vendor :openrouter,
+  :wanted [],
+  :reachable [:substrate/key],
+  :hint "pass auth=api-key"},
+ "[{:provider :openrouter} nil :full false]"
+ {:error :route/key-requires-auth,
+  :vendor :openrouter,
+  :hint "name the provider, or pass auth=api-key"},
+ "[{:provider :openrouter} nil :full true]"
+ {:ok
+  #:route{:vendor :openrouter,
+          :substrate :substrate/key,
+          :source :openrouter,
+          :model nil,
+          :auth :api-key,
+          :consent :named-key-vendor}},
+ "[{:provider :openrouter} nil :no-direct false]"
+ {:error :route/key-requires-auth,
+  :vendor :openrouter,
+  :hint "name the provider, or pass auth=api-key"},
+ "[{:provider :openrouter} nil :no-direct true]"
+ {:ok
+  #:route{:vendor :openrouter,
+          :substrate :substrate/key,
+          :source :openrouter,
+          :model nil,
+          :auth :api-key,
+          :consent :named-key-vendor}},
+ "[{:provider :openrouter} nil :no-subscriptions false]"
+ {:error :route/key-requires-auth,
+  :vendor :openrouter,
+  :hint "name the provider, or pass auth=api-key"},
+ "[{:provider :openrouter} nil :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :openrouter,
+          :substrate :substrate/key,
+          :source :openrouter,
+          :model nil,
+          :auth :api-key,
+          :consent :named-key-vendor}},
+ "[{:provider [\"moonshot\" \"oauth\"]} :api-key :full true]"
+ {:error :route/auth-conflict,
+  :vendor :moonshot,
+  :pin :substrate/oauth,
+  :auth :api-key},
+ "[{:provider [\"moonshot\" \"oauth\"]} :api-key :no-direct true]"
+ {:error :route/auth-conflict,
+  :vendor :moonshot,
+  :pin :substrate/oauth,
+  :auth :api-key},
+ "[{:provider [\"moonshot\" \"oauth\"]} :api-key :no-subscriptions true]"
+ {:error :route/auth-conflict,
+  :vendor :moonshot,
+  :pin :substrate/oauth,
+  :auth :api-key},
+ "[{:provider [\"moonshot\" \"oauth\"]} :oauth :full true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth,
+          :source :kimi,
+          :model "kimi-code/k3",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider [\"moonshot\" \"oauth\"]} :oauth :no-direct true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth,
+          :source :kimi,
+          :model "kimi-code/k3",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider [\"moonshot\" \"oauth\"]} :oauth :no-subscriptions true]"
+ {:error :route/substrate-unavailable,
+  :vendor :moonshot,
+  :wanted [:substrate/oauth],
+  :reachable [:substrate/key :substrate/oauth-direct]},
+ "[{:provider [\"moonshot\" \"oauth\"]} nil :full false]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth,
+          :source :kimi,
+          :model "kimi-code/k3",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider [\"moonshot\" \"oauth\"]} nil :full true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth,
+          :source :kimi,
+          :model "kimi-code/k3",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider [\"moonshot\" \"oauth\"]} nil :no-direct false]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth,
+          :source :kimi,
+          :model "kimi-code/k3",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider [\"moonshot\" \"oauth\"]} nil :no-direct true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth,
+          :source :kimi,
+          :model "kimi-code/k3",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider [\"moonshot\" \"oauth\"]} nil :no-subscriptions false]"
+ {:error :route/substrate-unavailable,
+  :vendor :moonshot,
+  :wanted [:substrate/oauth],
+  :reachable [:substrate/key :substrate/oauth-direct]},
+ "[{:provider [\"moonshot\" \"oauth\"]} nil :no-subscriptions true]"
+ {:error :route/substrate-unavailable,
+  :vendor :moonshot,
+  :wanted [:substrate/oauth],
+  :reachable [:substrate/key :substrate/oauth-direct]},
+ "[{:provider [:groq :oauth]} :api-key :full true]"
+ {:error :route/auth-conflict,
+  :vendor :groq,
+  :pin :substrate/oauth,
+  :auth :api-key},
+ "[{:provider [:groq :oauth]} :api-key :no-direct true]"
+ {:error :route/auth-conflict,
+  :vendor :groq,
+  :pin :substrate/oauth,
+  :auth :api-key},
+ "[{:provider [:groq :oauth]} :api-key :no-subscriptions true]"
+ {:error :route/auth-conflict,
+  :vendor :groq,
+  :pin :substrate/oauth,
+  :auth :api-key},
+ "[{:provider [:groq :oauth]} :oauth :full true]"
+ {:error :route/substrate-unavailable,
+  :vendor :groq,
+  :wanted [:substrate/oauth],
+  :reachable [:substrate/key]},
+ "[{:provider [:groq :oauth]} :oauth :no-direct true]"
+ {:error :route/substrate-unavailable,
+  :vendor :groq,
+  :wanted [:substrate/oauth],
+  :reachable [:substrate/key]},
+ "[{:provider [:groq :oauth]} :oauth :no-subscriptions true]"
+ {:error :route/substrate-unavailable,
+  :vendor :groq,
+  :wanted [:substrate/oauth],
+  :reachable [:substrate/key]},
+ "[{:provider [:groq :oauth]} nil :full false]"
+ {:error :route/substrate-unavailable,
+  :vendor :groq,
+  :wanted [:substrate/oauth],
+  :reachable [:substrate/key]},
+ "[{:provider [:groq :oauth]} nil :full true]"
+ {:error :route/substrate-unavailable,
+  :vendor :groq,
+  :wanted [:substrate/oauth],
+  :reachable [:substrate/key]},
+ "[{:provider [:groq :oauth]} nil :no-direct false]"
+ {:error :route/substrate-unavailable,
+  :vendor :groq,
+  :wanted [:substrate/oauth],
+  :reachable [:substrate/key]},
+ "[{:provider [:groq :oauth]} nil :no-direct true]"
+ {:error :route/substrate-unavailable,
+  :vendor :groq,
+  :wanted [:substrate/oauth],
+  :reachable [:substrate/key]},
+ "[{:provider [:groq :oauth]} nil :no-subscriptions false]"
+ {:error :route/substrate-unavailable,
+  :vendor :groq,
+  :wanted [:substrate/oauth],
+  :reachable [:substrate/key]},
+ "[{:provider [:groq :oauth]} nil :no-subscriptions true]"
+ {:error :route/substrate-unavailable,
+  :vendor :groq,
+  :wanted [:substrate/oauth],
+  :reachable [:substrate/key]},
+ "[{:provider [:kimi :any]} :api-key :full true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/key,
+          :source :moonshot,
+          :model "k3",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider [:kimi :any]} :api-key :no-direct true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/key,
+          :source :moonshot,
+          :model "k3",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider [:kimi :any]} :api-key :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/key,
+          :source :moonshot,
+          :model "k3",
+          :auth :api-key,
+          :consent :explicit}},
+ "[{:provider [:kimi :any]} :oauth :full true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth-direct,
+          :source :kimi,
+          :model "k3",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider [:kimi :any]} :oauth :no-direct true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth,
+          :source :kimi,
+          :model "kimi-code/k3",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider [:kimi :any]} :oauth :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth-direct,
+          :source :kimi,
+          :model "k3",
+          :auth :oauth,
+          :consent :explicit}},
+ "[{:provider [:kimi :any]} nil :full false]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth-direct,
+          :source :kimi,
+          :model "k3",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider [:kimi :any]} nil :full true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth-direct,
+          :source :kimi,
+          :model "k3",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider [:kimi :any]} nil :no-direct false]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth,
+          :source :kimi,
+          :model "kimi-code/k3",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider [:kimi :any]} nil :no-direct true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth,
+          :source :kimi,
+          :model "kimi-code/k3",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider [:kimi :any]} nil :no-subscriptions false]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth-direct,
+          :source :kimi,
+          :model "k3",
+          :auth :oauth,
+          :consent :default}},
+ "[{:provider [:kimi :any]} nil :no-subscriptions true]"
+ {:ok
+  #:route{:vendor :moonshot,
+          :substrate :substrate/oauth-direct,
+          :source :kimi,
+          :model "k3",
+          :auth :oauth,
+          :consent :default}}}

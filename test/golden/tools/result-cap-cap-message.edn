@@ -1,0 +1,59 @@
+{:case-0
+ {:out
+  {:role "tool",
+   :tool_call_id "5",
+   :content
+   "6\n\n[TRUNCATED: this tool result was 60 characters; only the first 1 are kept in history. Narrow the call (read_file offset/limit, a tighter grep, head/tail in bash) to see the rest.]"},
+  :in
+  ({:role "tool",
+    :tool_call_id "5",
+    :content
+    "6NTHR591gZ50Ez50k0iVvdy1syXAE3xAF8E605S970IDwTk6F25NG73R6bND"}
+   1)},
+ :case-1
+ {:out
+  {:role "tool",
+   :tool_call_id "zen9",
+   :content
+   "il\n\n[TRUNCATED: this tool result was 35 characters; only the first 2 are kept in history. Narrow the call (read_file offset/limit, a tighter grep, head/tail in bash) to see the rest.]"},
+  :in
+  ({:role "tool",
+    :tool_call_id "zen9",
+    :content "il9ek4mzyl7QBObKr34iNWw6zOZ4E25Qltz"}
+   2)},
+ :case-2
+ {:out {:role "tool", :tool_call_id "542", :content {:f "e"}},
+  :in ({:role "tool", :tool_call_id "542", :content {:f "e"}} 2)},
+ :case-3
+ {:out
+  {:role "tool",
+   :tool_call_id "Gipx",
+   :content
+   "Sr\n\n[TRUNCATED: this tool result was 13 characters; only the first 2 are kept in history. Narrow the call (read_file offset/limit, a tighter grep, head/tail in bash) to see the rest.]"},
+  :in
+  ({:role "tool", :tool_call_id "Gipx", :content "Sr3qm8ThPxlZc"} 2)},
+ :case-4
+ {:out {:role "tool", :tool_call_id "cY", :content {:w ""}},
+  :in ({:role "tool", :tool_call_id "cY", :content {:w ""}} 1)},
+ :case-5
+ {:out {:role "tool", :tool_call_id "hZ27", :content {:+!D "Ut"}},
+  :in ({:role "tool", :tool_call_id "hZ27", :content {:+!D "Ut"}} 4)},
+ :case-6
+ {:out
+  {:role "tool",
+   :tool_call_id "Zz",
+   :content
+   "Dx\n\n[TRUNCATED: this tool result was 13 characters; only the first 2 are kept in history. Narrow the call (read_file offset/limit, a tighter grep, head/tail in bash) to see the rest.]"},
+  :in
+  ({:role "tool", :tool_call_id "Zz", :content "Dx5DMLFpH8JV7"} 2)},
+ :case-7
+ {:out
+  {:role "tool",
+   :tool_call_id "13",
+   :content
+   "66\n\n[TRUNCATED: this tool result was 35 characters; only the first 2 are kept in history. Narrow the call (read_file offset/limit, a tighter grep, head/tail in bash) to see the rest.]"},
+  :in
+  ({:role "tool",
+    :tool_call_id "13",
+    :content "66sT5ByLXq0OM5775Skk13WZGHZknwVI0r5"}
+   2)}}

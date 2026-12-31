@@ -1,0 +1,4 @@
+{:started? true,
+ :handle-keys [:age-ms :interval-ms :max-attempts],
+ :stop true,
+ :stop-again true}

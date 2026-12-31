@@ -1,0 +1,35 @@
+{:start
+ {:result {:ok :prepared}, :fx [:auth.flow/scope-policy-resolved]},
+ :listening
+ {:result :ok,
+  :authorize-url
+  "https://example.invalid/authorize?response_type=code&client_id=client-fixture&redirect_uri=http%3A%2F%2Flocalhost%3A0%2Fcallback&scope=scope-a&state=state-a&code_challenge=challenge-fixture&code_challenge_method=S256"},
+ :launching
+ {:result
+  {:ok
+   "https://example.invalid/authorize?response_type=code&client_id=client-fixture&redirect_uri=http%3A%2F%2Flocalhost%3A0%2Fcallback&scope=scope-a&state=state-a&code_challenge=challenge-fixture&code_challenge_method=S256"},
+  :authorize-url
+  "https://example.invalid/authorize?response_type=code&client_id=client-fixture&redirect_uri=http%3A%2F%2Flocalhost%3A0%2Fcallback&scope=scope-a&state=state-a&code_challenge=challenge-fixture&code_challenge_method=S256"},
+ :awaiting
+ {:result {:ok "code-fixture"},
+  :authorize-url
+  "https://example.invalid/authorize?response_type=code&client_id=client-fixture&redirect_uri=http%3A%2F%2Flocalhost%3A0%2Fcallback&scope=scope-a&state=state-a&code_challenge=challenge-fixture&code_challenge_method=S256",
+  :code "code-fixture",
+  :fx [:auth.flow/code-received]},
+ :exchange
+ {:result {:ok {:accessToken "access-fixture"}},
+  :authorize-url
+  "https://example.invalid/authorize?response_type=code&client_id=client-fixture&redirect_uri=http%3A%2F%2Flocalhost%3A0%2Fcallback&scope=scope-a&state=state-a&code_challenge=challenge-fixture&code_challenge_method=S256",
+  :code "code-fixture",
+  :credentials {:accessToken "access-fixture"},
+  :fx [:auth.flow/exchanged]},
+ :persist
+ {:result {:ok {:accessToken "access-fixture"}},
+  :credentials {:accessToken "access-fixture"},
+  :fx [:auth.flow/persisted]},
+ :cleanup
+ {:result {:ok {:accessToken "access-fixture"}},
+  :authorize-url
+  "https://example.invalid/authorize?response_type=code&client_id=client-fixture&redirect_uri=http%3A%2F%2Flocalhost%3A0%2Fcallback&scope=scope-a&state=state-a&code_challenge=challenge-fixture&code_challenge_method=S256",
+  :credentials {:accessToken "access-fixture"},
+  :fx [:auth.flow/completed]}}

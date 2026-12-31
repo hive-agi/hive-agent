@@ -1,0 +1,6 @@
+{:bare-claude :route/unresolved,
+ :bare-key :route/unresolved,
+ :empty :route/unresolved,
+ :routed-direct [:moonshot :substrate/oauth-direct],
+ :routed-key [:groq :substrate/key],
+ :routed-oauth [:anthropic :substrate/oauth]}

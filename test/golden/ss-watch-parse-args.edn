@@ -1,0 +1,11 @@
+{:bad {:error "unknown flag --bogus"},
+ :empty {:from-start? false, :interval-ms 1000, :receptor {}},
+ :full
+ {:from-start? true,
+  :interval-ms 250,
+  :receptor
+  #:receptor{:parent "root",
+             :projects #{"a" "b"},
+             :classes #{:sense/ask :sense/blocked}},
+  :path "/tmp/s.edn"},
+ :missing {:error "--parent needs a value"}}

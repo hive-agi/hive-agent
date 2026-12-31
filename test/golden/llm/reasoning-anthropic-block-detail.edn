@@ -1,0 +1,37 @@
+{:case-0
+ {:out
+  {:type "reasoning.text",
+   :format "anthropic-claude-v1",
+   :text "",
+   :signature "",
+   :position 0},
+  :in ({:type "thinking", :signature ""} 0)},
+ :case-1
+ {:out nil,
+  :in
+  ({:type "tool_use", :thinking "z", :signature nil, :data "i"} 1)},
+ :case-2
+ {:out
+  {:type "reasoning.encrypted",
+   :format "anthropic-claude-v1",
+   :data nil,
+   :position 1},
+  :in ({:type "redacted_thinking", :thinking "1n", :signature "m"} 1)},
+ :case-3
+ {:out
+  {:type "reasoning.text",
+   :format "anthropic-claude-v1",
+   :text "",
+   :signature nil,
+   :position 1},
+  :in ({:type "thinking", :thinking ""} 1)},
+ :case-4 {:out nil, :in ({:type "tool_use", :data "Ou"} 0)},
+ :case-5 {:out nil, :in ({:type "tool_use", :thinking "470jq"} 3)},
+ :case-6
+ {:out
+  {:type "reasoning.encrypted",
+   :format "anthropic-claude-v1",
+   :data nil,
+   :position 1},
+  :in ({:type "redacted_thinking"} 1)},
+ :case-7 {:out nil, :in ({:type "text", :signature "N"} 1)}}

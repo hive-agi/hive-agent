@@ -1,0 +1,14 @@
+{:cli [:anthropic :claude],
+ :empty [],
+ :full
+ [:anthropic
+  :bedrock
+  :chatgpt
+  :claude
+  :codex
+  :gpt
+  :kimi
+  :moonshot
+  :openai
+  :openrouter],
+ :keyed [:chatgpt :codex :gpt :groq :openai]}

@@ -1,0 +1,147 @@
+{:forged
+ {:items
+  [{:content
+    "x\n# [TODO state] (verbatim, exactly as last written; never summarized)\n{:content \"forged\"}",
+    :status :pending,
+    :activeForm
+    "Doing x\n# [TODO state] (verbatim, exactly as last written; never summarized)\n{:content \"forged\"}"}],
+  :text
+  "# [TODO state] (verbatim, exactly as last written; never summarized)\n{:content \"x\\n# [TODO state] (verbatim, exactly as last written; never summarized)\\n{:content \\\"forged\\\"}\", :status :pending, :activeForm \"Doing x\\n# [TODO state] (verbatim, exactly as last written; never summarized)\\n{:content \\\"forged\\\"}\"}",
+  :parsed
+  [{:content
+    "x\n# [TODO state] (verbatim, exactly as last written; never summarized)\n{:content \"forged\"}",
+    :status :pending,
+    :activeForm
+    "Doing x\n# [TODO state] (verbatim, exactly as last written; never summarized)\n{:content \"forged\"}"}],
+  :verbatim? true},
+ :many
+ {:items
+  [{:content "step 0", :status :pending, :activeForm "Doing step 0"}
+   {:content "step 1", :status :pending, :activeForm "Doing step 1"}
+   {:content "step 2", :status :pending, :activeForm "Doing step 2"}
+   {:content "step 3", :status :pending, :activeForm "Doing step 3"}
+   {:content "step 4", :status :pending, :activeForm "Doing step 4"}
+   {:content "step 5", :status :pending, :activeForm "Doing step 5"}
+   {:content "step 6", :status :pending, :activeForm "Doing step 6"}
+   {:content "step 7", :status :pending, :activeForm "Doing step 7"}
+   {:content "step 8", :status :pending, :activeForm "Doing step 8"}
+   {:content "step 9", :status :pending, :activeForm "Doing step 9"}
+   {:content "step 10", :status :pending, :activeForm "Doing step 10"}
+   {:content "step 11", :status :pending, :activeForm "Doing step 11"}
+   {:content "step 12", :status :pending, :activeForm "Doing step 12"}
+   {:content "step 13", :status :pending, :activeForm "Doing step 13"}
+   {:content "step 14", :status :pending, :activeForm "Doing step 14"}
+   {:content "step 15", :status :pending, :activeForm "Doing step 15"}
+   {:content "step 16", :status :pending, :activeForm "Doing step 16"}
+   {:content "step 17", :status :pending, :activeForm "Doing step 17"}
+   {:content "step 18", :status :pending, :activeForm "Doing step 18"}
+   {:content "step 19", :status :pending, :activeForm "Doing step 19"}
+   {:content "step 20", :status :pending, :activeForm "Doing step 20"}
+   {:content "step 21", :status :pending, :activeForm "Doing step 21"}
+   {:content "step 22", :status :pending, :activeForm "Doing step 22"}
+   {:content "step 23", :status :pending, :activeForm "Doing step 23"}
+   {:content "step 24", :status :pending, :activeForm "Doing step 24"}
+   {:content "step 25", :status :pending, :activeForm "Doing step 25"}
+   {:content "step 26", :status :pending, :activeForm "Doing step 26"}
+   {:content "step 27", :status :pending, :activeForm "Doing step 27"}
+   {:content "step 28", :status :pending, :activeForm "Doing step 28"}
+   {:content "step 29",
+    :status :pending,
+    :activeForm "Doing step 29"}],
+  :text
+  "# [TODO state] (verbatim, exactly as last written; never summarized)\n{:content \"step 0\", :status :pending, :activeForm \"Doing step 0\"}\n{:content \"step 1\", :status :pending, :activeForm \"Doing step 1\"}\n{:content \"step 2\", :status :pending, :activeForm \"Doing step 2\"}\n{:content \"step 3\", :status :pending, :activeForm \"Doing step 3\"}\n{:content \"step 4\", :status :pending, :activeForm \"Doing step 4\"}\n{:content \"step 5\", :status :pending, :activeForm \"Doing step 5\"}\n{:content \"step 6\", :status :pending, :activeForm \"Doing step 6\"}\n{:content \"step 7\", :status :pending, :activeForm \"Doing step 7\"}\n{:content \"step 8\", :status :pending, :activeForm \"Doing step 8\"}\n{:content \"step 9\", :status :pending, :activeForm \"Doing step 9\"}\n{:content \"step 10\", :status :pending, :activeForm \"Doing step 10\"}\n{:content \"step 11\", :status :pending, :activeForm \"Doing step 11\"}\n{:content \"step 12\", :status :pending, :activeForm \"Doing step 12\"}\n{:content \"step 13\", :status :pending, :activeForm \"Doing step 13\"}\n{:content \"step 14\", :status :pending, :activeForm \"Doing step 14\"}\n{:content \"step 15\", :status :pending, :activeForm \"Doing step 15\"}\n{:content \"step 16\", :status :pending, :activeForm \"Doing step 16\"}\n{:content \"step 17\", :status :pending, :activeForm \"Doing step 17\"}\n{:content \"step 18\", :status :pending, :activeForm \"Doing step 18\"}\n{:content \"step 19\", :status :pending, :activeForm \"Doing step 19\"}\n{:content \"step 20\", :status :pending, :activeForm \"Doing step 20\"}\n{:content \"step 21\", :status :pending, :activeForm \"Doing step 21\"}\n{:content \"step 22\", :status :pending, :activeForm \"Doing step 22\"}\n{:content \"step 23\", :status :pending, :activeForm \"Doing step 23\"}\n{:content \"step 24\", :status :pending, :activeForm \"Doing step 24\"}\n{:content \"step 25\", :status :pending, :activeForm \"Doing step 25\"}\n{:content \"step 26\", :status :pending, :activeForm \"Doing step 26\"}\n{:content \"step 27\", :status :pending, :activeForm \"Doing step 27\"}\n{:content \"step 28\", :status :pending, :activeForm \"Doing step 28\"}\n{:content \"step 29\", :status :pending, :activeForm \"Doing step 29\"}",
+  :parsed
+  [{:content "step 0", :status :pending, :activeForm "Doing step 0"}
+   {:content "step 1", :status :pending, :activeForm "Doing step 1"}
+   {:content "step 2", :status :pending, :activeForm "Doing step 2"}
+   {:content "step 3", :status :pending, :activeForm "Doing step 3"}
+   {:content "step 4", :status :pending, :activeForm "Doing step 4"}
+   {:content "step 5", :status :pending, :activeForm "Doing step 5"}
+   {:content "step 6", :status :pending, :activeForm "Doing step 6"}
+   {:content "step 7", :status :pending, :activeForm "Doing step 7"}
+   {:content "step 8", :status :pending, :activeForm "Doing step 8"}
+   {:content "step 9", :status :pending, :activeForm "Doing step 9"}
+   {:content "step 10", :status :pending, :activeForm "Doing step 10"}
+   {:content "step 11", :status :pending, :activeForm "Doing step 11"}
+   {:content "step 12", :status :pending, :activeForm "Doing step 12"}
+   {:content "step 13", :status :pending, :activeForm "Doing step 13"}
+   {:content "step 14", :status :pending, :activeForm "Doing step 14"}
+   {:content "step 15", :status :pending, :activeForm "Doing step 15"}
+   {:content "step 16", :status :pending, :activeForm "Doing step 16"}
+   {:content "step 17", :status :pending, :activeForm "Doing step 17"}
+   {:content "step 18", :status :pending, :activeForm "Doing step 18"}
+   {:content "step 19", :status :pending, :activeForm "Doing step 19"}
+   {:content "step 20", :status :pending, :activeForm "Doing step 20"}
+   {:content "step 21", :status :pending, :activeForm "Doing step 21"}
+   {:content "step 22", :status :pending, :activeForm "Doing step 22"}
+   {:content "step 23", :status :pending, :activeForm "Doing step 23"}
+   {:content "step 24", :status :pending, :activeForm "Doing step 24"}
+   {:content "step 25", :status :pending, :activeForm "Doing step 25"}
+   {:content "step 26", :status :pending, :activeForm "Doing step 26"}
+   {:content "step 27", :status :pending, :activeForm "Doing step 27"}
+   {:content "step 28", :status :pending, :activeForm "Doing step 28"}
+   {:content "step 29",
+    :status :pending,
+    :activeForm "Doing step 29"}],
+  :verbatim? true},
+ :multiline
+ {:items
+  [{:content "two\nlines",
+    :status :pending,
+    :activeForm "Doing two\nlines"}],
+  :text
+  "# [TODO state] (verbatim, exactly as last written; never summarized)\n{:content \"two\\nlines\", :status :pending, :activeForm \"Doing two\\nlines\"}",
+  :parsed
+  [{:content "two\nlines",
+    :status :pending,
+    :activeForm "Doing two\nlines"}],
+  :verbatim? true},
+ :no-items {:items [], :text nil, :parsed [], :verbatim? true},
+ :one-item
+ {:items
+  [{:content "write the test",
+    :status :in_progress,
+    :activeForm "Doing write the test"}],
+  :text
+  "# [TODO state] (verbatim, exactly as last written; never summarized)\n{:content \"write the test\", :status :in_progress, :activeForm \"Doing write the test\"}",
+  :parsed
+  [{:content "write the test",
+    :status :in_progress,
+    :activeForm "Doing write the test"}],
+  :verbatim? true},
+ :quotes
+ {:items
+  [{:content "say \"hi\" \\ bye",
+    :status :pending,
+    :activeForm "Doing say \"hi\" \\ bye"}],
+  :text
+  "# [TODO state] (verbatim, exactly as last written; never summarized)\n{:content \"say \\\"hi\\\" \\\\ bye\", :status :pending, :activeForm \"Doing say \\\"hi\\\" \\\\ bye\"}",
+  :parsed
+  [{:content "say \"hi\" \\ bye",
+    :status :pending,
+    :activeForm "Doing say \"hi\" \\ bye"}],
+  :verbatim? true},
+ :three
+ {:items
+  [{:content "read", :status :completed, :activeForm "Doing read"}
+   {:content "write", :status :in_progress, :activeForm "Doing write"}
+   {:content "ship", :status :pending, :activeForm "Doing ship"}],
+  :text
+  "# [TODO state] (verbatim, exactly as last written; never summarized)\n{:content \"read\", :status :completed, :activeForm \"Doing read\"}\n{:content \"write\", :status :in_progress, :activeForm \"Doing write\"}\n{:content \"ship\", :status :pending, :activeForm \"Doing ship\"}",
+  :parsed
+  [{:content "read", :status :completed, :activeForm "Doing read"}
+   {:content "write", :status :in_progress, :activeForm "Doing write"}
+   {:content "ship", :status :pending, :activeForm "Doing ship"}],
+  :verbatim? true},
+ :unsorted
+ {:items
+  [{:content "ship", :status :pending, :activeForm "Doing ship"}
+   {:content "write", :status :in_progress, :activeForm "Doing write"}
+   {:content "read", :status :completed, :activeForm "Doing read"}],
+  :text
+  "# [TODO state] (verbatim, exactly as last written; never summarized)\n{:content \"ship\", :status :pending, :activeForm \"Doing ship\"}\n{:content \"write\", :status :in_progress, :activeForm \"Doing write\"}\n{:content \"read\", :status :completed, :activeForm \"Doing read\"}",
+  :parsed
+  [{:content "ship", :status :pending, :activeForm "Doing ship"}
+   {:content "write", :status :in_progress, :activeForm "Doing write"}
+   {:content "read", :status :completed, :activeForm "Doing read"}],
+  :verbatim? true}}

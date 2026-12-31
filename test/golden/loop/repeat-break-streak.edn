@@ -1,0 +1,30 @@
+{:empty-history {:count 0, :tool nil, :signature nil},
+ :fixed-args-restart
+ {:count 1,
+  :tool "bash",
+  :signature [["bash" "{\"command\":\"ls -a\"}" "Error: Timed out"]]},
+ :new-error-restart
+ {:count 1,
+  :tool "bash",
+  :signature
+  [["bash" "{\"command\":\"ls\"}" "Error: Permission denied"]]},
+ :one-failure
+ {:count 1,
+  :tool "bash",
+  :signature [["bash" "{\"command\":\"ls\"}" "Error: Timed out"]]},
+ :partial-failure {:count 0, :tool nil, :signature nil},
+ :rebuilds-after-gap
+ {:count 2,
+  :tool "bash",
+  :signature [["bash" "{\"command\":\"ls\"}" "Error: Timed out"]]},
+ :success-ends-streak {:count 0, :tool nil, :signature nil},
+ :text-ends-streak {:count 0, :tool nil, :signature nil},
+ :three-identical
+ {:count 3,
+  :tool "bash",
+  :signature [["bash" "{\"command\":\"ls\"}" "Error: Timed out"]]},
+ :two-calls-all-fail
+ {:count 2,
+  :tool "bash",
+  :signature
+  [["bash" "{}" "Error: boom"] ["read_file" "{}" "Error: gone"]]}}

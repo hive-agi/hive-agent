@@ -1,0 +1,40 @@
+{:case-0
+ {:out
+  {:include ["reasoning.encrypted_content"],
+   :reasoning {:summary "auto"}},
+  :in {}},
+ :case-1
+ {:out
+  {:include ["reasoning.encrypted_content"],
+   :reasoning {:summary "concise", :effort "ultra"}},
+  :in {:effort :ultra, :summary :concise}},
+ :case-2
+ {:out
+  {:include ["reasoning.encrypted_content"],
+   :reasoning {:summary "auto"}},
+  :in {}},
+ :case-3
+ {:out
+  {:include ["reasoning.encrypted_content"],
+   :reasoning {:summary "detailed"}},
+  :in {:summary :detailed}},
+ :case-4
+ {:out
+  {:include ["reasoning.encrypted_content"],
+   :reasoning {:summary "auto", :effort "ultra"}},
+  :in {:effort :ultra}},
+ :case-5
+ {:out
+  {:include ["reasoning.encrypted_content"],
+   :reasoning {:summary "auto"}},
+  :in {}},
+ :case-6
+ {:out
+  {:include ["reasoning.encrypted_content"],
+   :reasoning {:summary "auto"}},
+  :in {}},
+ :case-7
+ {:out
+  {:include ["reasoning.encrypted_content"],
+   :reasoning {:summary "auto"}},
+  :in {}}}

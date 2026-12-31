@@ -1,0 +1,22 @@
+{:api-error-no-status
+ {:error/type :api-error, :recovery/rail :overloaded},
+ :bare-handler-error {:error/type :unknown, :recovery/rail :unknown},
+ :connection-reset
+ {:error/type :connection, :recovery/rail :overloaded},
+ :context-overflow
+ {:error/type :context-overflow, :recovery/rail :permanent},
+ :incident-fsm-wrapped
+ {:error/type :timeout, :recovery/rail :overloaded},
+ :incident-map {:error/type :unknown, :recovery/rail :unknown},
+ :permission-error
+ {:error/type :permission, :recovery/rail :permanent},
+ :socket-timeout {:error/type :timeout, :recovery/rail :overloaded},
+ :sse-overloaded-event
+ {:error/type :overloaded, :recovery/rail :overloaded},
+ :status-400 {:error/type :invalid-request, :recovery/rail :malformed},
+ :status-401 {:error/type :auth, :recovery/rail :auth},
+ :status-429 {:error/type :rate-limited, :recovery/rail :rate-limited},
+ :status-500-overloaded
+ {:error/type :overloaded, :recovery/rail :overloaded},
+ :status-502-bare {:error/type :api-error, :recovery/rail :overloaded},
+ :status-529 {:error/type :overloaded, :recovery/rail :overloaded}}

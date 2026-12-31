@@ -1,0 +1,6 @@
+{:accumulates
+ {:mask-firings 2, :mask-evicted 3, :mask-reclaimed-tokens 3500},
+ :first-firing
+ {:mask-firings 1, :mask-evicted 2, :mask-reclaimed-tokens 3000},
+ :no-firing
+ {:mask-firings 0, :mask-evicted 0, :mask-reclaimed-tokens 0}}

@@ -1,0 +1,71 @@
+{:control-ignored nil,
+ :edit-recovers
+ [{:content "Ran edit: a.clj",
+   :status :completed,
+   :activeForm "Running edit: a.clj"}
+  {:content "Continue the task",
+   :status :in_progress,
+   :activeForm "Continuing the task"}],
+ :failure-retried
+ [{:content "Ran bash: ls",
+   :status :completed,
+   :activeForm "Running bash: ls"}
+  {:content "Continue the task",
+   :status :in_progress,
+   :activeForm "Continuing the task"}],
+ :model-takes-over nil,
+ :no-turns nil,
+ :one-failure
+ [{:content "Resolve failed bash: ls - Error: timed out",
+   :status :in_progress,
+   :activeForm "Resolving failed bash: ls"}],
+ :one-success
+ [{:content "Ran bash: ls",
+   :status :completed,
+   :activeForm "Running bash: ls"}
+  {:content "Continue the task",
+   :status :in_progress,
+   :activeForm "Continuing the task"}],
+ :over-the-cap
+ [{:content "Ran bash: c5",
+   :status :completed,
+   :activeForm "Running bash: c5"}
+  {:content "Ran bash: c6",
+   :status :completed,
+   :activeForm "Running bash: c6"}
+  {:content "Ran bash: c7",
+   :status :completed,
+   :activeForm "Running bash: c7"}
+  {:content "Ran bash: c8",
+   :status :completed,
+   :activeForm "Running bash: c8"}
+  {:content "Ran bash: c9",
+   :status :completed,
+   :activeForm "Running bash: c9"}
+  {:content "Ran bash: c10",
+   :status :completed,
+   :activeForm "Running bash: c10"}
+  {:content "Ran bash: c11",
+   :status :completed,
+   :activeForm "Running bash: c11"}
+  {:content "Resolve failed edit: a.clj - Error: no match",
+   :status :in_progress,
+   :activeForm "Resolving failed edit: a.clj"}],
+ :repeat-dedupes
+ [{:content "Ran bash: ls",
+   :status :completed,
+   :activeForm "Running bash: ls"}
+  {:content "Continue the task",
+   :status :in_progress,
+   :activeForm "Continuing the task"}],
+ :success-then-failure
+ [{:content "Resolve failed bash: ls - Error: timed out",
+   :status :in_progress,
+   :activeForm "Resolving failed bash: ls"}],
+ :two-tools
+ [{:content "Ran bash: ls",
+   :status :completed,
+   :activeForm "Running bash: ls"}
+  {:content "Resolve failed edit: a.clj - Error: no match",
+   :status :in_progress,
+   :activeForm "Resolving failed edit: a.clj"}]}

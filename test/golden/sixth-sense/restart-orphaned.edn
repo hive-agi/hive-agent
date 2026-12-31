@@ -1,0 +1,42 @@
+{:case-0
+ {:out false,
+  :in {:parent " ", :restored-status nil, :last-event-at 41000}},
+ :case-1
+ {:out false,
+  :in
+  {:agent nil,
+   :parent " ",
+   :cwd nil,
+   :project nil,
+   :restored-at nil,
+   :last-event-at 41000,
+   :retired? nil}},
+ :case-2
+ {:out false,
+  :in {:parent nil, :project "hive-agent", :retired? false}},
+ :case-3
+ {:out false,
+  :in
+  {:restored-status :working, :last-event-at 41000, :retired? nil}},
+ :case-4
+ {:out false,
+  :in {:agent "l", :parent nil, :project nil, :last-event-at nil}},
+ :case-5
+ {:out false,
+  :in
+  {:parent nil,
+   :project "hive-agent",
+   :restored-at nil,
+   :restored-status :working,
+   :last-event-at nil,
+   :retired? true}},
+ :case-6
+ {:out false,
+  :in {:cwd "/wt/w2-a", :restored-at nil, :restored-status :blocked}},
+ :case-7
+ {:out false,
+  :in
+  {:cwd nil,
+   :project "hive-agent",
+   :restored-status :working,
+   :retired? nil}}}

@@ -1,0 +1,38 @@
+;; Snapshot of hive-mcp's own subscription family list, read-only from the live
+;; server (port 7910, hive-mcp.agent.provider.policy/subscription-routes) on
+;; 2026-10-04. :claims is what core's route patterns answer for each id, taken
+;; on that server. hive-agent asserts its vendor table agrees with every entry;
+;; re-snapshot here when core's list changes. Core vendor names map
+;; :chatgpt -> :openai and :kimi -> :moonshot.
+{:vendor-map {:anthropic :anthropic :chatgpt :openai :kimi :moonshot}
+ :routes [{:provider :anthropic :aliases #{"anthropic" "claude"} :families #{"haiku" "sonnet" "opus" "fable"}}
+          {:provider :chatgpt :aliases #{"codex" "openai" "chatgpt" "gpt"}}
+          {:provider :kimi :aliases #{"kimi" "moonshot"}}]
+ ;; core config :llm-providers :anthropic :model-aliases / :default-model
+ :model-aliases {"sonnet" "claude-sonnet-5"}
+ :default-models {:anthropic "claude-sonnet-4-6"}
+ :claims {"anthropic/claude-sonnet-4-6" :anthropic
+          "chatgpt" :chatgpt
+          "chatgpt-4o-latest" :chatgpt
+          "claude-haiku-4-5-20251001" :anthropic
+          "claude-opus-5-5" :anthropic
+          "claude-sonnet-5-5" :anthropic
+          "codex-mini" :chatgpt
+          "deepseek/deepseek-chat" nil
+          "gpt-4o" :chatgpt
+          "gpt-5.5" :chatgpt
+          "gpt-6-sol" :chatgpt
+          "gpt-oss-20b" nil
+          "kimi-for-coding" :kimi
+          "kimi-k2" :kimi
+          "llama-3.1-70b" nil
+          "meta-llama/llama-3.1-405b" nil
+          "moonshotai/kimi-k2.5" :kimi
+          "o1" :chatgpt
+          "o3" :chatgpt
+          "o3-mini" :chatgpt
+          "o4-mini" :chatgpt
+          "openai/gpt-4o" :chatgpt
+          "openrouter:anthropic/claude-sonnet-4.6" nil
+          "qwen3-coder" nil
+          "venice:llama" nil}}

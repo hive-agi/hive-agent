@@ -1,0 +1,7 @@
+{:expired-then-refreshed "access-refreshed-1",
+ :cached-while-valid "access-refreshed-1",
+ :force-within-window "access-refreshed-1",
+ :force-after-window "access-refreshed-2",
+ :reread "access-refreshed-2",
+ :refreshes 2,
+ :clears 1}

@@ -1,0 +1,160 @@
+{:case-0
+ {:out
+  {:raw-tokens 92,
+   :compressed-tokens 37,
+   :compression-ratio 2.486486486486486,
+   :tokens-saved 55},
+  :in
+  ([{:role "system",
+     :content
+     "0806a5Z1D3gXd2Y32zjFMVdpEXbE9IXYF4jqy66rn8sy2172FE2r4oj57Zt883BD8jTcLQ4w5OoW8d5qXwRooG0EM53PXPTT6N19Z2KOywjr15xs04GzS6tl3oyS7unc8QVh27vd87jr5xvsx9jVmCBz4wdw0n59Lg20nPe4vFq5FMrWN7bIqdyoB0xijaVQ9MV"}
+    {:role "user",
+     :content
+     "V4R1U21Vlzz1juj9e9eXVWpWw38x08PxUd91205T457SJUb521Fdh6S1KyVcckUxjP2d995UfDf0o14yz4RInqiv1oyEwgvk6P4e6lYXo9t01F3bTCBssE6w4sBBtouWhM76j2oSczO9oq35ourm42HLCr7k4V0FB6Y88hhG97H"}]
+   [{:role "user",
+     :content
+     "h1P6l5hjDWg6LWu9ZXmBLp4GNrk6xh93w61E8s1ImIZ1rbjjZ405Iu7ptK2Ydl3Sl268gqF81eEZCZ37Ge6bK64pvXHoXE7V4ZtlNd69cdkGC32zMa953O6XxZlbVv7c71x0g5Q70DhZUoG0NgDq"}])},
+ :case-1
+ {:out
+  {:raw-tokens 72,
+   :compressed-tokens 194,
+   :compression-ratio 0.3711340206185567,
+   :tokens-saved -122},
+  :in
+  ([{:role "system", :content "lY27MrZP432blE66MJFAWa1"}
+    {:role "system",
+     :content
+     "CI7Jy401jlT8pmY8eZms4t5ytCmM3QpASCxCC4s0H73d6XW0Nog2lMwzcxpM7SCN71kONJv4TfX4pZ2zd7sAxMM754mEF7W9LCJf7b3tjA265D8DiR89M6OmmJpQl4Hr0ws5"}
+    {:role "system",
+     :content
+     "1S39ETOmPzmpI4L0w1OkIYYla5eQ3v1n5q737914B93Ch8q3x4b34ATsUl5499CXB63E9Ou0U68gNrT0My7x5m30I25V64OcAeLaap33IXJA8NV11WLU1nlmBO17A7vP24t"}]
+   [{:role "system",
+     :content
+     "474AkN94w9kLzyePEB4pA513A6z0N74VM37mSLazY2Gm2f0FVBe237wlvt58CWSX5tuHMKSw0s0dlb7Nrga8kQ8a7fV9twkXG1b7viwUixNlWr5gbn1ogV1AVzUGVl424a72SjLlQ7HJe3BK54665rl4og18BOgF8jpqaNlG3w1ua0"}
+    {:role "user",
+     :content
+     "h1ZkZH0aLgEcnUl9Sb5N58zLJwzL5Hht62Hj1YgbB3wPxCl9m6eT7pj2GH044f5696af7dGEOf9D1db810ur9thScadqHYd0"}
+    {:role "system",
+     :content
+     "6iHrR1XhK1UKEY8G7d4iB6AKw6bTtg0t71SI98kybwOpLql6M5c4M36ZML06DQ9R6PrRSHYEVXOoGc71GQ51Hyyy6Rxky5ff00803sj0DQM6crZK7M2x1I6b75TttL62ymUW837M44f39xS"}
+    {:role "system",
+     :content
+     "uLirfPaMq76JcqjDj7Y2Y4Yfhqef6wpoBaRpOIeyIklGgigH8SYJaO2"}
+    {:role "user",
+     :content
+     "SKL9WNPU6fc6o2pCq8WdCtzw1D93258ltxfyl47f4L5691bAM8xWtP0I0QKAjePuNAXZuQ3SHQ1JZsh7YraizoY59gO8wtc7oaZ7U4box0Q5rSdN44Xwy3dYJ0wt35m283z6747l50cM9NR6F3n9ed2qc37OT80O7ks13mpG8m01K1LQQ99va8y0zd9nYu0r"}
+    {:role "user",
+     :content
+     "P5O8OOKE52K4x5Qa64vR6z0VCV24mxC0IQ97d8c4W64ZBB3h8KV5LAs26vopDzi10ZU5YlYl62HfDNbVp41mRu377v4keYtt9JsMqrzs510A7"}])},
+ :case-2
+ {:out
+  {:raw-tokens 43,
+   :compressed-tokens 44,
+   :compression-ratio 0.9772727272727273,
+   :tokens-saved -1},
+  :in
+  ([{:role "assistant",
+     :content
+     "3qoa2tUK4w95Ov0T42qmus6449o9NC8rc884T4FluPF6oySV2sKbAC2topqyKMbVcuZ7L1apP0vL1ILM51hxjP68GAKq2O48RQ3TU65au23M2Vh2lWQyQhI22icay0F6c42p1Y59rn040Q14RCQ727JN2KMgP0dba219Z9j8X9J"}]
+   [{:role "assistant",
+     :content
+     "f33C7gT5zXR0079r2S74M21PZEr6K4T4PRL8A21mAP0WGS9wIj0UzR2bwrd9mAujnj98BBa4Icjg4I6qF862TT41apv00OBX0C9PyRuK14i0iNB5O"}
+    {:role "system", :content "CoJFhnFTnmfWgOk"}
+    {:role "system",
+     :content "3gPV08LUxANem6d4h0X5C9ye11UA8UZMO0lOEqC7a0"}])},
+ :case-3
+ {:out
+  {:raw-tokens 52,
+   :compressed-tokens 81,
+   :compression-ratio 0.6419753086419753,
+   :tokens-saved -29},
+  :in
+  ([{:role "assistant",
+     :content
+     "47TY0YlWdap1UGhWqN0FKPnL9Tt9hLsv6027kkAXLMNSz4SdIo4xjIwHR8Jh2O7GiufvvKU58SX167yJiBj37UYsp2ISv22H2u789JyaF06nc3Zh414824RfH7z4CdREXOy1PQ7b8kjOLny5zapLPINM0km3LOJ3xSz"}
+    {:role "system",
+     :content "95InEqV0x6I2f2MT1f2bU4mu1ese4Cnu34zh1SzcwOc"}]
+   [{:role "system", :content "8AZ"}
+    {:role "system",
+     :content
+     "5TFp7JPMu26Wq8b8WKsJ2FDE6qZYNwOLNaF4Zt395HgzmbPB56xJRBPn1BWjZrYHe85J6xST158H2F35rf6k2Yf6a4D38O2bMiNpEfjYET3J3h6"}
+    {:role "assistant", :content "QhbTobR4f72aLx"}
+    {:role "user",
+     :content
+     "eD213I88i3ttZ1Nve6FufJK6A2R6c02K2HhP9T62U63pzQ3D8iFjybcSD5mQnB0blSpKeVIXFW0wR6P4i4XBGWQT6xRB8W8jDu0hR9pm4EOn7M8KH1z9im92Q5ja86H748GnbSJaE8k7Ev8L4VF10NH22pO2HgVfr1Lh2ezrmNjSZ4ffiUBGxOAya8u306"}])},
+ :case-4
+ {:out
+  {:raw-tokens 97,
+   :compressed-tokens 31,
+   :compression-ratio 3.129032258064516,
+   :tokens-saved 66},
+  :in
+  ([{:role "user",
+     :content
+     "T6ACAg8tLZDL9EBC0kZ23cVOsc8wqTbD7ksjRXqdBxP73J25VnMc4i0x5Wz13y6QBxPTbOJT90fsDqRlmM5695D61Ih0LO0320914WBO"}
+    {:role "assistant",
+     :content
+     "1eMJwtjcV1m79e1BcOPWU6gnZKy36vV1PeDOy5J1PvDuKLk6t2xTSEeqBs9eIj04sm2NI"}
+    {:role "user", :content ""}
+    {:role "assistant",
+     :content "2NABrAuCnQfL0K5IFm4KQ0FI44NYoa7899P88q2E3wl2HrV"}
+    {:role "user", :content "2LD3XE8878O3W7Ngzh50gm0cacDOMsw"}
+    {:role "system",
+     :content
+     "r3Qo2WRKP5SyQrl4S2kX9B88kSitQ54F420CL69Tre9y5ht28YUT4nX7H8PbH78AoiJSnXj9l5TtW959xf9iG2iEbCQ0Mz5p7cppndkupsMzB4vdzdL89xw57zc61QVRa"}]
+   [{:role "system", :content "QonTJ2C5PtrDS7j7lQ0DTl10B8Rn2Vhy232"}
+    {:role "system", :content "e1rsBW8174zElI16nql8CXQl"}
+    {:role "user",
+     :content
+     "6D26d9Ew9tfH6bxk26Zx8yqP1u3n5mlkNCbA8KHz20Sr1HPnapvxepxO6U3f0"}])},
+ :case-5
+ {:out
+  {:raw-tokens 54,
+   :compressed-tokens 66,
+   :compression-ratio 0.8181818181818182,
+   :tokens-saved -12},
+  :in
+  ([{:role "system", :content "U5O2ulTSmC61ueHEU"}
+    {:role "assistant",
+     :content
+     "28GE2Vj8N07V4c75461aWqhi395m3lZ8FHe9666c151z1p9U60pDdJx5RGWVVrq78285EY2Rae6t4o4ToOwN4M3n4Y87lWL1NQ7fsYV856310321n2oYoG5pfw4urTJ2ydP9Z2EY0EJu9SL6F5ySr5Dsvh1aq3Z7ln7mzy7J5768oGISo7i9MQa29z7YFEE444"}]
+   [{:role "assistant",
+     :content
+     "5Ky6ggqz8EEVGPk9t04txDoUjSrw9QEjWo0uB0DEl86Yb6Efz35rTy6nMFA8ijnSz4lpGv20LxCD5m21erz65Csr47vPezs7gbP77k3y8XHB8zB19o7ZZ"}
+    {:role "assistant",
+     :content
+     "cX27LT3o7jT5yzlF3Hss50abTaG454c628JbC3CW2H0p3806nitykXel9ln5h4HGyQ78xl96d99701k0Rn8P5B3AT2Le3DbZqEW2i"}
+    {:role "assistant",
+     :content "7ErBaB2YF465tqZZJHtLc6V56AuCT4qGXMY1N37n"}])},
+ :case-6
+ {:out
+  {:raw-tokens 44,
+   :compressed-tokens 31,
+   :compression-ratio 1.419354838709677,
+   :tokens-saved 13},
+  :in
+  ([{:role "system",
+     :content
+     "7uN4oYwLZsUc4kDZ335lM8xqn891QNcoFipcjdDS3ljrv7uL3Us5R7prV9mZKA593NJF21ajCRS7dt7jCxirSfMYiA24CwTDDmlOqSiRfJE7708JvqqR1OrMhvKL5v2144abK9wB99i4l82fU3Q0hg4cy7ZKmn8uJ4PgRBAQbTzN9"}]
+   [{:role "assistant",
+     :content
+     "E2JXlTlS9m5k6cCv3A1BNy6V4V0a0tGlRe8i6Tsig7D0pk9y7Dj9B8Cd7nvrvl1gg5O82y8411cR3l0au0266S554q8Cg1jSEt212DDLqDNgK3kfh7SFH1peM56"}])},
+ :case-7
+ {:out
+  {:raw-tokens 66,
+   :compressed-tokens 56,
+   :compression-ratio 1.178571428571429,
+   :tokens-saved 10},
+  :in
+  ([{:role "system",
+     :content
+     "Yav3cin1ZV8nA81w1mNhvw2kjD6u04eq10923Uga6XPt61uosHarB52cs4OW3hGNR213QGTnVsvXw1KjwNjKTt72Fv32QH6hM"}
+    {:role "user",
+     :content
+     "Z5Vqv3mF51TEEFNFM0N22XQKp49qw7LI2E7KRYkRaus694k2k714CM9HLEo44SHSS480U2wrJ7VFUM8J5110rrvO92wkWNK57Acv7Eta854lCmOG90n0UbA645a19Bp56MicGPoIOK8STf4fLgqW4hLs4n4XCNgXM"}]
+   [{:role "system",
+     :content
+     "axsvGcSy48dt7SwND2hPkk4h5BH9pWZ8lh304nRoQanTgdXR5sH9BzA6BD9H1fFkGk6PSiqqP5cI2OgH4W9BpEfBAf70s8BI59dUzY2u1P8c64pN38uD"}
+    {:role "system",
+     :content
+     "95ANcVWYwAc9Wrk094VB2v8JczafZqDwdvSYOt6Dj06774bVKycCnQuO5fh3464uRd0xlNMpt2yr10lBJt66OPt3f4W4v2n920k1f2n9aR2i"}])}}

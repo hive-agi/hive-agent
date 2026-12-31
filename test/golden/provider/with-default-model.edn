@@ -1,0 +1,7 @@
+{:claude-blank "claude-sonnet-4-6",
+ :claude-named "claude-opus-5-6",
+ :claude-nil "claude-sonnet-4-6",
+ :kimi-cli "kimi-code/kimi-k2.6",
+ :no-default "claude-opus-5-6",
+ :other-vendor "k3",
+ :reseller-default "gpt-6.2-sol"}

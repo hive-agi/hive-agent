@@ -1,0 +1,31 @@
+{:alive nil,
+ :auth
+ {:message
+  "Ling ling-b failed its first turn: auth {:error/type :auth, :provider :kimi, :status-code 401} - Kimi token refused",
+  :data
+  {:error/type :auth,
+   :provider :kimi,
+   :status-code 401,
+   :error :ling/first-turn-failed,
+   :ling-id "ling-b",
+   :reason
+   {:error/type :auth,
+    :recovery/rail :auth,
+    :provider :kimi,
+    :status 401,
+    :message "Kimi token refused"}}},
+ :not-found
+ {:message
+  "Ling ling-a failed its first turn: not-found {:error/type :not-found, :provider :anthropic, :status-code 404} - model: claude",
+  :data
+  {:error/type :not-found,
+   :provider :anthropic,
+   :status-code 404,
+   :error :ling/first-turn-failed,
+   :ling-id "ling-a",
+   :reason
+   {:error/type :not-found,
+    :recovery/rail :permanent,
+    :provider :anthropic,
+    :status 404,
+    :message "model: claude"}}}}

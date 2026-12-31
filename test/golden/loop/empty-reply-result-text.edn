@@ -1,0 +1,32 @@
+{:case-0
+ {:out
+  "[EMPTY_REPLY] the model sent 1 empty reply in a row (no text, no tool calls); no tool result yet",
+  :in {:count 1, :truncated 0}},
+ :case-1
+ {:out
+  "[EMPTY_REPLY] the model sent 1 cut-off reply in a row (each stopped at the output-token limit, continued with a larger budget); no tool result yet",
+  :in {:count 1, :truncated 1, :last-tool-result nil}},
+ :case-2
+ {:out
+  "[EMPTY_REPLY] the model sent 2 cut-off replies in a row (each stopped at the output-token limit, continued with a larger budget); no tool result yet; last empty reply: finish_reason= (turn ended with nothing), reasoning 0 chars",
+  :in {:count 0, :truncated 2, :last-empty {:finish-reason ""}}},
+ :case-3
+ {:out
+  "[EMPTY_REPLY] the model sent 1 empty reply in a row (no text, no tool calls); no tool result yet",
+  :in {:count 1, :last-empty nil}},
+ :case-4
+ {:out
+  "[EMPTY_REPLY] the model sent 2 cut-off replies in a row (each stopped at the output-token limit, continued with a larger budget); no tool result yet; last empty reply: finish_reason=none (thinking only), reasoning 1 chars",
+  :in {:count 1, :truncated 2, :last-empty {:reasoning-chars 1}}},
+ :case-5
+ {:out
+  "[EMPTY_REPLY] the model sent 7 cut-off replies in a row (each stopped at the output-token limit, continued with a larger budget); no tool result yet; last empty reply: finish_reason=0vr0 (turn ended with nothing), reasoning 0 chars",
+  :in {:count 0, :truncated 7, :last-empty {:finish-reason "0vr0"}}},
+ :case-6
+ {:out
+  "[EMPTY_REPLY] the model sent 3 empty replies in a row (no text, no tool calls); last tool result: dMeY5Wb6",
+  :in {:count 3, :last-tool-result "dMeY5Wb6", :last-empty nil}},
+ :case-7
+ {:out
+  "[EMPTY_REPLY] the model sent 2 empty replies in a row (no text, no tool calls); no tool result yet",
+  :in {:count 2, :last-tool-result nil}}}

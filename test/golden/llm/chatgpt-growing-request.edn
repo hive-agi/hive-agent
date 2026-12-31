@@ -1,0 +1,48 @@
+{:first-turn
+ {:tool_choice "auto",
+  :store false,
+  :include ["reasoning.encrypted_content"],
+  :tools
+  [{:type "function",
+    :name "ls",
+    :description "list",
+    :parameters {:type "object"},
+    :strict false}],
+  :instructions "Be terse.",
+  :reasoning {:summary "auto"},
+  :stream true,
+  :prompt_cache_key "agent-1",
+  :input
+  [{:type "message",
+    :role "user",
+    :content [{:type "input_text", :text "list files"}]}],
+  :parallel_tool_calls false,
+  :model "gpt-6-luna"},
+ :next-turn
+ {:tool_choice "auto",
+  :store false,
+  :include ["reasoning.encrypted_content"],
+  :tools
+  [{:type "function",
+    :name "ls",
+    :description "list",
+    :parameters {:type "object"},
+    :strict false}],
+  :instructions "Be terse.",
+  :reasoning {:summary "auto"},
+  :stream true,
+  :prompt_cache_key "agent-1",
+  :input
+  [{:type "message",
+    :role "user",
+    :content [{:type "input_text", :text "list files"}]}
+   {:type "function_call",
+    :call_id "c1",
+    :name "ls",
+    :arguments "{\"p\":\".\"}"}
+   {:type "function_call_output", :call_id "c1", :output "a.clj"}
+   {:type "message",
+    :role "assistant",
+    :content [{:type "output_text", :text "one file"}]}],
+  :parallel_tool_calls false,
+  :model "gpt-6-luna"}}

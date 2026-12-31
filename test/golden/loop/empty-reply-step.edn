@@ -1,0 +1,60 @@
+{:case-0
+ {:out
+  {:count 0, :last-tool-result "6Z0FI", :truncated 0, :last-empty nil},
+  :in
+  ({:count 0, :last-tool-result "6Z0FI"}
+   {:content "working on it", :reasoning nil})},
+ :case-1
+ {:out
+  {:count 0, :truncated 0, :last-tool-result nil, :last-empty nil},
+  :in
+  ({:count 0,
+    :truncated 1,
+    :last-tool-result nil,
+    :last-empty {:finish-reason "", :output-tokens -1}}
+   {:content "working on it",
+    :tool_calls nil,
+    :error nil,
+    :finish_reason nil})},
+ :case-2
+ {:out
+  {:count 0,
+   :truncated 0,
+   :last-tool-result "XbwuDivdO10Nt",
+   :last-empty nil},
+  :in
+  ({:count 1, :truncated 2, :last-tool-result "XbwuDivdO10Nt"}
+   {:content nil, :error "boom", :usage {:completion_tokens 0}})},
+ :case-3
+ {:out {:count 1, :truncated 0, :last-empty {:output-tokens 1}},
+  :in
+  ({:count 0, :truncated 0}
+   {:reasoning "", :usage {:completion_tokens 1}})},
+ :case-4
+ {:out {:count 3, :last-empty {}, :truncated 0},
+  :in
+  ({:count 2, :last-empty {:output-tokens 1}}
+   {:content nil, :error nil})},
+ :case-5
+ {:out {:count 0, :truncated 0, :last-empty nil},
+  :in
+  ({:count 3, :truncated 2}
+   {:content nil,
+    :error "boom",
+    :finish_reason nil,
+    :reasoning "",
+    :usage {:completion_tokens 3}})},
+ :case-6
+ {:out {:count 0, :truncated 0, :last-empty nil},
+  :in
+  ({:count 4}
+   {:tool_calls [{:id "qR"}],
+    :finish_reason nil,
+    :reasoning "",
+    :usage {:completion_tokens 3}})},
+ :case-7
+ {:out
+  {:count 0, :last-tool-result "q9JX", :truncated 0, :last-empty nil},
+  :in
+  ({:count 1, :last-tool-result "q9JX"}
+   {:tool_calls nil, :error "boom", :reasoning ""})}}

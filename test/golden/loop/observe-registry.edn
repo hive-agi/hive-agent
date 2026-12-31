@@ -1,0 +1,2 @@
+{"one" {:installed? true, :present? true, :removed? true},
+ "two" {:installed? true, :present? true, :removed? true}}

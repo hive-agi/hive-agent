@@ -1,0 +1,18 @@
+;; Direct-provider base USD per million tokens (checked 2026-12-25).
+;; Sources: Anthropic models overview, OpenAI models, and Google AI Studio.
+;; These are not Venice prices.
+{:anthropic {"claude-fable-5-2" {:input 8.0 :output 40.0 :cache-read 0.20}
+             "claude-opus-5-5" {:input 4.0 :output 20.0 :cache-read 0.20}
+             "claude-opus-5-6" {:input 4.0 :output 20.0 :cache-read 0.20}
+             "claude-sonnet-5-5" {:input 2.0 :output 10.0 :cache-read 0.10}
+             "claude-sonnet-5-6" {:input 2.0 :output 10.0 :cache-read 0.10}
+             ;; Published starting tier.
+             "claude-haiku-5-5" {:input 0.10 :output 0.50 :cache-read 0.01}}
+ :openai {"gpt-6.3-astra" {:input 8.0 :output 40.0}
+          "gpt-6.2-sol" {:input 2.0 :output 10.0}
+          "gpt-6.1-terra" {:input 1.0 :output 5.0}
+          "gpt-6-luna" {:input 0.10 :output 0.50}}
+ :google {"gemini-4-carbon" {:input 4.0 :output 20.0}
+          "gemini-4-neon" {:input 3.0 :output 15.0}
+          "gemini-4-hydrogen" {:input 1.50 :output 7.50}
+          "gemini-helium" {:input 1.50 :output 7.50}}}

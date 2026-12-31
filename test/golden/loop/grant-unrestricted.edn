@@ -1,0 +1,8 @@
+{:budget-usd "unbounded",
+ :enclaves "all",
+ :max-depth "unbounded",
+ :may-spawn? true,
+ :memory-read "all",
+ :memory-write "all",
+ :seal-kids "all",
+ :tools "all"}

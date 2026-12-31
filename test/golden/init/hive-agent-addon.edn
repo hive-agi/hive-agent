@@ -1,0 +1,8 @@
+{:type "hive_agent.addon.HiveAgentAddon",
+ :addon-id "hive.agent",
+ :addon-type :native,
+ :capabilities [:headless-backend :tools],
+ :health {:status :down, :details {:reason "not initialized"}},
+ :excluded [],
+ :hooks {},
+ :schema-exts []}

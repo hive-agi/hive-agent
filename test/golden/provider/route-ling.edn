@@ -1,0 +1,528 @@
+{"[{:id \"a\", :model \"claude\", :auth \"api-key\"} {:task \"t\", :api-key \"host-key\"} false]"
+ {:error :route/key-unavailable,
+  :vendor :anthropic,
+  :env "ANTHROPIC_API_KEY",
+  :secret :anthropic-api-key,
+  :fix "set ANTHROPIC_API_KEY or the hive secret anthropic-api-key"},
+ "[{:id \"a\", :model \"claude\", :auth \"api-key\"} {:task \"t\", :auth :api-key} true]"
+ {:ok
+  [{:id "a",
+    :model "claude-sonnet-5-6",
+    :provider/ref
+    #:provider{:vendor :anthropic, :substrate :substrate/key},
+    :provider :anthropic,
+    :auth-mode :api-key,
+    :requested-model "claude",
+    :fallback-models [],
+    :api-key "key-for-ANTHROPIC_API_KEY"}
+   {:task "t"}]},
+ "[{:id \"a\", :model \"mystery\"} {:task \"t\", :api-key \"host-key\"} false]"
+ {:error :route/unknown-vendor,
+  :provider nil,
+  :model "mystery",
+  :available
+  [:anthropic :google :groq :moonshot :openai :openrouter :venice]},
+ "[{:id \"a\", :provider \"moonshot:oauth\", :model \"kimi\"} {:task \"t\", :api-key \"host-key\"} true]"
+ {:ok
+  [{:id "a",
+    :provider :kimi,
+    :model "kimi-code/k3",
+    :provider/ref
+    #:provider{:vendor :moonshot, :substrate :substrate/oauth},
+    :auth-mode :oauth,
+    :requested-model "kimi",
+    :fallback-models []}
+   {:task "t"}]},
+ "[{:id \"a\", :provider [:groq :oauth]} {:task \"t\", :auth :api-key} false]"
+ {:error :route/auth-conflict,
+  :vendor :groq,
+  :pin :substrate/oauth,
+  :auth :api-key},
+ "[{:id \"a\", :model \"claude\", :auth \"api-key\"} {:task \"t\", :auth :api-key} false]"
+ {:error :route/key-unavailable,
+  :vendor :anthropic,
+  :env "ANTHROPIC_API_KEY",
+  :secret :anthropic-api-key,
+  :fix "set ANTHROPIC_API_KEY or the hive secret anthropic-api-key"},
+ "[{:id \"a\", :model \"mystery\"} {:task \"t\"} false]"
+ {:error :route/unknown-vendor,
+  :provider nil,
+  :model "mystery",
+  :available
+  [:anthropic :google :groq :moonshot :openai :openrouter :venice]},
+ "[{:id \"a\", :provider \"moonshot:oauth\", :model \"kimi\"} {:task \"t\", :auth :api-key} true]"
+ {:error :route/auth-conflict,
+  :vendor :moonshot,
+  :pin :substrate/oauth,
+  :auth :api-key},
+ "[{:id \"a\", :provider :claude, :api-key \"stale\"} {:task \"t\"} true]"
+ {:ok
+  [{:id "a",
+    :provider :anthropic,
+    :provider/ref
+    #:provider{:vendor :anthropic, :substrate :substrate/oauth-direct},
+    :auth-mode :oauth,
+    :model "claude-opus-5-6",
+    :fallback-models []}
+   {:task "t"}]},
+ "[{:id \"a\", :model \"chatgpt\"} {:task \"t\"} false]"
+ {:ok
+  [{:id "a",
+    :model "gpt-6.2-sol",
+    :provider/ref
+    #:provider{:vendor :openai, :substrate :substrate/oauth-direct},
+    :provider :chatgpt,
+    :auth-mode :oauth,
+    :requested-model "chatgpt",
+    :fallback-models []}
+   {:task "t"}]},
+ "[{:id \"a\", :provider :openrouter, :model \"deepseek/deepseek-v3.2\"} {:task \"t\", :api-key \"host-key\"} false]"
+ {:ok
+  [{:id "a",
+    :provider :openrouter,
+    :model "deepseek/deepseek-v3.2",
+    :provider/ref
+    #:provider{:vendor :openrouter, :substrate :substrate/key},
+    :auth-mode :api-key}
+   {:task "t", :api-key "host-key"}]},
+ "[{:id \"a\", :model \"mystery\"} {:task \"t\", :api-key \"host-key\"} true]"
+ {:error :route/unknown-vendor,
+  :provider nil,
+  :model "mystery",
+  :available
+  [:anthropic :google :groq :moonshot :openai :openrouter :venice]},
+ "[{:id \"a\", :provider [:groq :oauth]} {:task \"t\", :api-key \"host-key\"} true]"
+ {:error :route/substrate-unavailable,
+  :vendor :groq,
+  :wanted [:substrate/oauth],
+  :reachable [:substrate/key]},
+ "[{:id \"a\", :provider [:groq :oauth]} {:task \"t\", :auth :api-key} true]"
+ {:error :route/auth-conflict,
+  :vendor :groq,
+  :pin :substrate/oauth,
+  :auth :api-key},
+ "[{:id \"a\", :provider \"moonshot:oauth\", :model \"kimi\"} {:task \"t\"} true]"
+ {:ok
+  [{:id "a",
+    :provider :kimi,
+    :model "kimi-code/k3",
+    :provider/ref
+    #:provider{:vendor :moonshot, :substrate :substrate/oauth},
+    :auth-mode :oauth,
+    :requested-model "kimi",
+    :fallback-models []}
+   {:task "t"}]},
+ "[{:id \"a\", :provider :kimi, :model \"kimi-code/k3\"} {:task \"t\", :api-key \"host-key\"} false]"
+ {:ok
+  [{:id "a",
+    :provider :kimi,
+    :model "k3",
+    :provider/ref
+    #:provider{:vendor :moonshot, :substrate :substrate/oauth-direct},
+    :auth-mode :oauth,
+    :requested-model "kimi-code/k3",
+    :fallback-models ["kimi-k2.6" "k3"]}
+   {:task "t"}]},
+ "[{:id \"a\", :provider :claude, :api-key \"stale\"} {:task \"t\"} false]"
+ {:ok
+  [{:id "a",
+    :provider :anthropic,
+    :provider/ref
+    #:provider{:vendor :anthropic, :substrate :substrate/oauth-direct},
+    :auth-mode :oauth,
+    :model "claude-opus-5-6",
+    :fallback-models []}
+   {:task "t"}]},
+ "[{:id \"a\", :model \"opus\"} {:task \"t\", :api-key \"host-key\"} true]"
+ {:ok
+  [{:id "a",
+    :model "claude-opus-5-6",
+    :provider/ref
+    #:provider{:vendor :anthropic, :substrate :substrate/oauth-direct},
+    :provider :anthropic,
+    :auth-mode :oauth,
+    :requested-model "opus",
+    :fallback-models []}
+   {:task "t"}]},
+ "[{:id \"a\", :model \"chatgpt\"} {:task \"t\", :api-key \"host-key\"} true]"
+ {:ok
+  [{:id "a",
+    :model "gpt-6.2-sol",
+    :provider/ref
+    #:provider{:vendor :openai, :substrate :substrate/oauth-direct},
+    :provider :chatgpt,
+    :auth-mode :oauth,
+    :requested-model "chatgpt",
+    :fallback-models []}
+   {:task "t"}]},
+ "[{:id \"a\", :provider :kimi, :model \"kimi-code/k3\"} {:task \"t\"} false]"
+ {:ok
+  [{:id "a",
+    :provider :kimi,
+    :model "k3",
+    :provider/ref
+    #:provider{:vendor :moonshot, :substrate :substrate/oauth-direct},
+    :auth-mode :oauth,
+    :requested-model "kimi-code/k3",
+    :fallback-models ["kimi-k2.6" "k3"]}
+   {:task "t"}]},
+ "[{:id \"a\", :model \"chatgpt\"} {:task \"t\"} true]"
+ {:ok
+  [{:id "a",
+    :model "gpt-6.2-sol",
+    :provider/ref
+    #:provider{:vendor :openai, :substrate :substrate/oauth-direct},
+    :provider :chatgpt,
+    :auth-mode :oauth,
+    :requested-model "chatgpt",
+    :fallback-models []}
+   {:task "t"}]},
+ "[{:id \"a\", :provider :claude, :api-key \"stale\"} {:task \"t\", :auth :api-key} true]"
+ {:ok
+  [{:id "a",
+    :provider :anthropic,
+    :api-key "key-for-ANTHROPIC_API_KEY",
+    :provider/ref
+    #:provider{:vendor :anthropic, :substrate :substrate/key},
+    :auth-mode :api-key,
+    :model "claude-sonnet-5-6",
+    :fallback-models []}
+   {:task "t"}]},
+ "[{:id \"a\", :model \"mystery\"} {:task \"t\"} true]"
+ {:error :route/unknown-vendor,
+  :provider nil,
+  :model "mystery",
+  :available
+  [:anthropic :google :groq :moonshot :openai :openrouter :venice]},
+ "[{:id \"a\", :provider :kimi, :model \"kimi-code/k3\"} {:task \"t\"} true]"
+ {:ok
+  [{:id "a",
+    :provider :kimi,
+    :model "k3",
+    :provider/ref
+    #:provider{:vendor :moonshot, :substrate :substrate/oauth-direct},
+    :auth-mode :oauth,
+    :requested-model "kimi-code/k3",
+    :fallback-models ["kimi-k2.6" "k3"]}
+   {:task "t"}]},
+ "[{:id \"a\", :provider :kimi, :model \"kimi-code/k3\"} {:task \"t\", :api-key \"host-key\"} true]"
+ {:ok
+  [{:id "a",
+    :provider :kimi,
+    :model "k3",
+    :provider/ref
+    #:provider{:vendor :moonshot, :substrate :substrate/oauth-direct},
+    :auth-mode :oauth,
+    :requested-model "kimi-code/k3",
+    :fallback-models ["kimi-k2.6" "k3"]}
+   {:task "t"}]},
+ "[{:id \"a\"} {:task \"t\", :api-key \"host-key\"} false]"
+ {:ok
+  [{:id "a",
+    :provider/ref
+    #:provider{:vendor :anthropic, :substrate :substrate/oauth-direct},
+    :provider :anthropic,
+    :auth-mode :oauth,
+    :model "claude-opus-5-6",
+    :fallback-models []}
+   {:task "t"}]},
+ "[{:id \"a\", :model \"chatgpt\"} {:task \"t\", :auth :api-key} false]"
+ {:error :route/key-unavailable,
+  :vendor :openai,
+  :env "OPENAI_API_KEY",
+  :secret :openai-api-key,
+  :fix "set OPENAI_API_KEY or the hive secret openai-api-key"},
+ "[{:id \"a\", :provider [:groq :oauth]} {:task \"t\"} true]"
+ {:error :route/substrate-unavailable,
+  :vendor :groq,
+  :wanted [:substrate/oauth],
+  :reachable [:substrate/key]},
+ "[{:id \"a\", :provider :openrouter, :model \"deepseek/deepseek-v3.2\"} {:task \"t\", :auth :api-key} true]"
+ {:ok
+  [{:id "a",
+    :provider :openrouter,
+    :model "deepseek/deepseek-v3.2",
+    :provider/ref
+    #:provider{:vendor :openrouter, :substrate :substrate/key},
+    :auth-mode :api-key}
+   {:task "t"}]},
+ "[{:id \"a\", :model \"claude\", :auth \"api-key\"} {:task \"t\"} true]"
+ {:ok
+  [{:id "a",
+    :model "claude-sonnet-5-6",
+    :provider/ref
+    #:provider{:vendor :anthropic, :substrate :substrate/key},
+    :provider :anthropic,
+    :auth-mode :api-key,
+    :requested-model "claude",
+    :fallback-models [],
+    :api-key "key-for-ANTHROPIC_API_KEY"}
+   {:task "t"}]},
+ "[{:id \"a\", :provider \"moonshot:oauth\", :model \"kimi\"} {:task \"t\"} false]"
+ {:ok
+  [{:id "a",
+    :provider :kimi,
+    :model "kimi-code/k3",
+    :provider/ref
+    #:provider{:vendor :moonshot, :substrate :substrate/oauth},
+    :auth-mode :oauth,
+    :requested-model "kimi",
+    :fallback-models []}
+   {:task "t"}]},
+ "[{:id \"a\", :provider \"moonshot:oauth\", :model \"kimi\"} {:task \"t\", :auth :api-key} false]"
+ {:error :route/auth-conflict,
+  :vendor :moonshot,
+  :pin :substrate/oauth,
+  :auth :api-key},
+ "[{:id \"a\", :model \"mystery\"} {:task \"t\", :auth :api-key} true]"
+ {:error :route/unknown-vendor,
+  :provider nil,
+  :model "mystery",
+  :available
+  [:anthropic :google :groq :moonshot :openai :openrouter :venice]},
+ "[{:id \"a\", :provider :openrouter, :model \"deepseek/deepseek-v3.2\"} {:task \"t\", :auth :api-key} false]"
+ {:ok
+  [{:id "a",
+    :provider :openrouter,
+    :model "deepseek/deepseek-v3.2",
+    :provider/ref
+    #:provider{:vendor :openrouter, :substrate :substrate/key},
+    :auth-mode :api-key}
+   {:task "t"}]},
+ "[{:id \"a\", :model \"mystery\"} {:task \"t\", :auth :api-key} false]"
+ {:error :route/unknown-vendor,
+  :provider nil,
+  :model "mystery",
+  :available
+  [:anthropic :google :groq :moonshot :openai :openrouter :venice]},
+ "[{:id \"a\", :provider [:groq :oauth]} {:task \"t\", :api-key \"host-key\"} false]"
+ {:error :route/substrate-unavailable,
+  :vendor :groq,
+  :wanted [:substrate/oauth],
+  :reachable [:substrate/key]},
+ "[{:id \"a\", :model \"opus\"} {:task \"t\", :api-key \"host-key\"} false]"
+ {:ok
+  [{:id "a",
+    :model "claude-opus-5-6",
+    :provider/ref
+    #:provider{:vendor :anthropic, :substrate :substrate/oauth-direct},
+    :provider :anthropic,
+    :auth-mode :oauth,
+    :requested-model "opus",
+    :fallback-models []}
+   {:task "t"}]},
+ "[{:id \"a\", :provider :openrouter, :model \"deepseek/deepseek-v3.2\"} {:task \"t\", :api-key \"host-key\"} true]"
+ {:ok
+  [{:id "a",
+    :provider :openrouter,
+    :model "deepseek/deepseek-v3.2",
+    :provider/ref
+    #:provider{:vendor :openrouter, :substrate :substrate/key},
+    :auth-mode :api-key}
+   {:task "t", :api-key "host-key"}]},
+ "[{:id \"a\"} {:task \"t\"} true]"
+ {:ok
+  [{:id "a",
+    :provider/ref
+    #:provider{:vendor :anthropic, :substrate :substrate/oauth-direct},
+    :provider :anthropic,
+    :auth-mode :oauth,
+    :model "claude-opus-5-6",
+    :fallback-models []}
+   {:task "t"}]},
+ "[{:id \"a\", :model \"opus\"} {:task \"t\", :auth :api-key} false]"
+ {:error :route/key-unavailable,
+  :vendor :anthropic,
+  :env "ANTHROPIC_API_KEY",
+  :secret :anthropic-api-key,
+  :fix "set ANTHROPIC_API_KEY or the hive secret anthropic-api-key"},
+ "[{:id \"a\"} {:task \"t\", :api-key \"host-key\"} true]"
+ {:ok
+  [{:id "a",
+    :provider/ref
+    #:provider{:vendor :anthropic, :substrate :substrate/oauth-direct},
+    :provider :anthropic,
+    :auth-mode :oauth,
+    :model "claude-opus-5-6",
+    :fallback-models []}
+   {:task "t"}]},
+ "[{:id \"a\", :provider :claude, :api-key \"stale\"} {:task \"t\", :api-key \"host-key\"} false]"
+ {:ok
+  [{:id "a",
+    :provider :anthropic,
+    :provider/ref
+    #:provider{:vendor :anthropic, :substrate :substrate/oauth-direct},
+    :auth-mode :oauth,
+    :model "claude-opus-5-6",
+    :fallback-models []}
+   {:task "t"}]},
+ "[{:id \"a\", :model \"claude\", :auth \"api-key\"} {:task \"t\", :api-key \"host-key\"} true]"
+ {:ok
+  [{:id "a",
+    :model "claude-sonnet-5-6",
+    :provider/ref
+    #:provider{:vendor :anthropic, :substrate :substrate/key},
+    :provider :anthropic,
+    :auth-mode :api-key,
+    :requested-model "claude",
+    :fallback-models [],
+    :api-key "key-for-ANTHROPIC_API_KEY"}
+   {:task "t"}]},
+ "[{:id \"a\", :provider :kimi, :model \"kimi-code/k3\"} {:task \"t\", :auth :api-key} true]"
+ {:ok
+  [{:id "a",
+    :provider :moonshot,
+    :model "k3",
+    :provider/ref
+    #:provider{:vendor :moonshot, :substrate :substrate/key},
+    :auth-mode :api-key,
+    :requested-model "kimi-code/k3",
+    :fallback-models ["kimi-k2.6" "k3"],
+    :api-key "key-for-MOONSHOT_API_KEY"}
+   {:task "t"}]},
+ "[{:id \"a\", :provider :openrouter, :model \"deepseek/deepseek-v3.2\"} {:task \"t\"} true]"
+ {:ok
+  [{:id "a",
+    :provider :openrouter,
+    :model "deepseek/deepseek-v3.2",
+    :provider/ref
+    #:provider{:vendor :openrouter, :substrate :substrate/key},
+    :auth-mode :api-key}
+   {:task "t"}]},
+ "[{:id \"a\"} {:task \"t\", :auth :api-key} false]"
+ {:error :route/key-unavailable,
+  :vendor :anthropic,
+  :env "ANTHROPIC_API_KEY",
+  :secret :anthropic-api-key,
+  :fix "set ANTHROPIC_API_KEY or the hive secret anthropic-api-key"},
+ "[{:id \"a\", :model \"chatgpt\"} {:task \"t\", :api-key \"host-key\"} false]"
+ {:ok
+  [{:id "a",
+    :model "gpt-6.2-sol",
+    :provider/ref
+    #:provider{:vendor :openai, :substrate :substrate/oauth-direct},
+    :provider :chatgpt,
+    :auth-mode :oauth,
+    :requested-model "chatgpt",
+    :fallback-models []}
+   {:task "t"}]},
+ "[{:id \"a\", :provider :kimi, :model \"kimi-code/k3\"} {:task \"t\", :auth :api-key} false]"
+ {:error :route/key-unavailable,
+  :vendor :moonshot,
+  :env "MOONSHOT_API_KEY",
+  :secret :moonshot-api-key,
+  :fix "set MOONSHOT_API_KEY or the hive secret moonshot-api-key"},
+ "[{:id \"a\", :provider :openrouter, :model \"deepseek/deepseek-v3.2\"} {:task \"t\"} false]"
+ {:ok
+  [{:id "a",
+    :provider :openrouter,
+    :model "deepseek/deepseek-v3.2",
+    :provider/ref
+    #:provider{:vendor :openrouter, :substrate :substrate/key},
+    :auth-mode :api-key}
+   {:task "t"}]},
+ "[{:id \"a\", :model \"opus\"} {:task \"t\", :auth :api-key} true]"
+ {:ok
+  [{:id "a",
+    :model "claude-opus-5-6",
+    :provider/ref
+    #:provider{:vendor :anthropic, :substrate :substrate/key},
+    :provider :anthropic,
+    :auth-mode :api-key,
+    :requested-model "opus",
+    :fallback-models [],
+    :api-key "key-for-ANTHROPIC_API_KEY"}
+   {:task "t"}]},
+ "[{:id \"a\", :provider :claude, :api-key \"stale\"} {:task \"t\", :api-key \"host-key\"} true]"
+ {:ok
+  [{:id "a",
+    :provider :anthropic,
+    :provider/ref
+    #:provider{:vendor :anthropic, :substrate :substrate/oauth-direct},
+    :auth-mode :oauth,
+    :model "claude-opus-5-6",
+    :fallback-models []}
+   {:task "t"}]},
+ "[{:id \"a\", :provider :claude, :api-key \"stale\"} {:task \"t\", :auth :api-key} false]"
+ {:error :route/key-unavailable,
+  :vendor :anthropic,
+  :env "ANTHROPIC_API_KEY",
+  :secret :anthropic-api-key,
+  :fix "set ANTHROPIC_API_KEY or the hive secret anthropic-api-key"},
+ "[{:id \"a\"} {:task \"t\", :auth :api-key} true]"
+ {:ok
+  [{:id "a",
+    :provider/ref
+    #:provider{:vendor :anthropic, :substrate :substrate/key},
+    :provider :anthropic,
+    :auth-mode :api-key,
+    :model "claude-sonnet-5-6",
+    :fallback-models [],
+    :api-key "key-for-ANTHROPIC_API_KEY"}
+   {:task "t"}]},
+ "[{:id \"a\", :model \"chatgpt\"} {:task \"t\", :auth :api-key} true]"
+ {:ok
+  [{:id "a",
+    :model "gpt-6.2-sol",
+    :provider/ref
+    #:provider{:vendor :openai, :substrate :substrate/key},
+    :provider :openai,
+    :auth-mode :api-key,
+    :requested-model "chatgpt",
+    :fallback-models [],
+    :api-key "key-for-OPENAI_API_KEY"}
+   {:task "t"}]},
+ "[{:id \"a\", :model \"opus\"} {:task \"t\"} true]"
+ {:ok
+  [{:id "a",
+    :model "claude-opus-5-6",
+    :provider/ref
+    #:provider{:vendor :anthropic, :substrate :substrate/oauth-direct},
+    :provider :anthropic,
+    :auth-mode :oauth,
+    :requested-model "opus",
+    :fallback-models []}
+   {:task "t"}]},
+ "[{:id \"a\", :provider \"moonshot:oauth\", :model \"kimi\"} {:task \"t\", :api-key \"host-key\"} false]"
+ {:ok
+  [{:id "a",
+    :provider :kimi,
+    :model "kimi-code/k3",
+    :provider/ref
+    #:provider{:vendor :moonshot, :substrate :substrate/oauth},
+    :auth-mode :oauth,
+    :requested-model "kimi",
+    :fallback-models []}
+   {:task "t"}]},
+ "[{:id \"a\", :model \"opus\"} {:task \"t\"} false]"
+ {:ok
+  [{:id "a",
+    :model "claude-opus-5-6",
+    :provider/ref
+    #:provider{:vendor :anthropic, :substrate :substrate/oauth-direct},
+    :provider :anthropic,
+    :auth-mode :oauth,
+    :requested-model "opus",
+    :fallback-models []}
+   {:task "t"}]},
+ "[{:id \"a\"} {:task \"t\"} false]"
+ {:ok
+  [{:id "a",
+    :provider/ref
+    #:provider{:vendor :anthropic, :substrate :substrate/oauth-direct},
+    :provider :anthropic,
+    :auth-mode :oauth,
+    :model "claude-opus-5-6",
+    :fallback-models []}
+   {:task "t"}]},
+ "[{:id \"a\", :model \"claude\", :auth \"api-key\"} {:task \"t\"} false]"
+ {:error :route/key-unavailable,
+  :vendor :anthropic,
+  :env "ANTHROPIC_API_KEY",
+  :secret :anthropic-api-key,
+  :fix "set ANTHROPIC_API_KEY or the hive secret anthropic-api-key"},
+ "[{:id \"a\", :provider [:groq :oauth]} {:task \"t\"} false]"
+ {:error :route/substrate-unavailable,
+  :vendor :groq,
+  :wanted [:substrate/oauth],
+  :reachable [:substrate/key]}}

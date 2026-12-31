@@ -1,0 +1,6 @@
+{:empty
+ #:sandbox{:backend :bwrap, :backend-opts {}, :root "/tmp/sandbox"},
+ :opaque
+ #:sandbox{:backend :test/stub,
+           :backend-opts {:future "value"},
+           :root "/tmp/sandbox"}}

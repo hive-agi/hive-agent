@@ -1,0 +1,80 @@
+{:case-0
+ {:out
+  [{:adt/variant :outcome/completed,
+    :adt/type :LoopOutcome,
+    :result "THA9",
+    :turns 2,
+    :tool-calls-made 0,
+    :kg-path nil}
+   "[loop] Agent VBu completed in 2 turns, 0 tool calls"],
+  :in ("VBu" 2 0 nil "THA9")},
+ :case-1
+ {:out
+  [{:adt/variant :outcome/completed,
+    :adt/type :LoopOutcome,
+    :result "k367OXlr218w",
+    :turns 1,
+    :tool-calls-made 0,
+    :kg-path "/tmp/kg"}
+   "[loop] Agent Vu3H completed in 1 turns, 0 tool calls"],
+  :in ("Vu3H" 1 0 "/tmp/kg" "k367OXlr218w")},
+ :case-2
+ {:out
+  [{:adt/variant :outcome/completed,
+    :adt/type :LoopOutcome,
+    :result "XJn2",
+    :turns 3,
+    :tool-calls-made 0,
+    :kg-path "/tmp/k2"}
+   "[loop] Agent p completed in 3 turns, 0 tool calls"],
+  :in ("p" 3 0 "/tmp/k2" "XJn2")},
+ :case-3
+ {:out
+  [{:adt/variant :outcome/completed,
+    :adt/type :LoopOutcome,
+    :result "",
+    :turns 2,
+    :tool-calls-made 0,
+    :kg-path nil}
+   "[loop] Agent j8 completed in 2 turns, 0 tool calls"],
+  :in ("j8" 2 0 nil nil)},
+ :case-4
+ {:out
+  [{:adt/variant :outcome/completed,
+    :adt/type :LoopOutcome,
+    :result "",
+    :turns 3,
+    :tool-calls-made 3,
+    :kg-path "/tmp/kg"}
+   "[loop] Agent 24b607 completed in 3 turns, 3 tool calls"],
+  :in ("24b607" 3 3 "/tmp/kg" nil)},
+ :case-5
+ {:out
+  [{:adt/variant :outcome/completed,
+    :adt/type :LoopOutcome,
+    :result "3e6NP4kd8V3g",
+    :turns 1,
+    :tool-calls-made 13,
+    :kg-path "/tmp/k2"}
+   "[loop] Agent U7w completed in 1 turns, 13 tool calls"],
+  :in ("U7w" 1 13 "/tmp/k2" "3e6NP4kd8V3g")},
+ :case-6
+ {:out
+  [{:adt/variant :outcome/completed,
+    :adt/type :LoopOutcome,
+    :result "qDTHJnX23",
+    :turns 2,
+    :tool-calls-made 9,
+    :kg-path nil}
+   "[loop] Agent zy completed in 2 turns, 9 tool calls"],
+  :in ("zy" 2 9 nil "qDTHJnX23")},
+ :case-7
+ {:out
+  [{:adt/variant :outcome/completed,
+    :adt/type :LoopOutcome,
+    :result "",
+    :turns 15,
+    :tool-calls-made 0,
+    :kg-path "/tmp/k2"}
+   "[loop] Agent z5b completed in 15 turns, 0 tool calls"],
+  :in ("z5b" 15 0 "/tmp/k2" nil)}}

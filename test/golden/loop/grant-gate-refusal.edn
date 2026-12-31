@@ -1,0 +1,17 @@
+[{:grant/missing
+  {:capability :tool,
+   :dimension :tools,
+   :wanted "memory:add",
+   :held #{"memory:search"}},
+  :message
+  "Grant does not permit tool memory:add (tools held: [memory:search])."}
+ {:grant/missing
+  {:capability :may-spawn,
+   :dimension :may-spawn?,
+   :wanted true,
+   :held false},
+  :message
+  "Grant does not permit may-spawn true (may-spawn? held: false)."}
+ {:grant/missing
+  {:capability :depth, :dimension :max-depth, :wanted 2, :held 1},
+  :message "Grant does not permit depth 2 (max-depth held: 1)."}]

@@ -1,0 +1,14 @@
+#kaocha/v1
+{:tests [{:id           :unit
+          :test-paths   ["test"]
+          :source-paths ["src"]
+          ;; e2e tests start real processes in their own sandbox; never in
+          ;; the default run
+          :skip-meta    [:e2e]}
+         {:id           :e2e
+          :test-paths   ["test"]
+          :source-paths ["src"]
+          ;; the e2e deftests also refuse unless -Dhive-agent.e2e=true is set
+          ;; (a warm-REPL run-tests ignores :skip-meta), e.g.
+          ;;   hive-clj -J-Xmx2g -J-Dhive-agent.e2e=true -M:test e2e
+          :focus-meta   [:e2e]}]}

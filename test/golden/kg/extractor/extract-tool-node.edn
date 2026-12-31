@@ -1,0 +1,47 @@
+{:case-0
+ {:out
+  {:type :tool-result, :content "[] OK", :turn 0, :meta {:tool nil}},
+  :in (nil {} 0)},
+ :case-1
+ {:out
+  {:type :file-mutation,
+   :content "Wrote: \n",
+   :turn 0,
+   :meta {:path nil, :tool "file_write"}},
+  :in
+  ({:id "", :function {:name "file_write", :arguments nil}}
+   {:tool_call_id "", :content ""}
+   0)},
+ :case-2
+ {:out
+  {:type :tool-result, :content "[] OK", :turn -1, :meta {:tool nil}},
+  :in (nil {:content nil} -1)},
+ :case-3
+ {:out
+  {:type :tool-result, :content "[] OK", :turn -1, :meta {:tool nil}},
+  :in (nil nil -1)},
+ :case-4
+ {:out
+  {:type :tool-result,
+   :content "[memory] OK",
+   :turn -1,
+   :meta {:tool "memory"}},
+  :in
+  ({:id "", :function {:name "memory", :arguments ""}}
+   {:tool_call_id nil}
+   -1)},
+ :case-5
+ {:out
+  {:type :tool-result,
+   :content "[] one line",
+   :turn -7,
+   :meta {:tool nil}},
+  :in (nil {:tool_call_id "x", :content "one line"} -7)},
+ :case-6
+ {:out
+  {:type :tool-result, :content "[] OK", :turn -4, :meta {:tool nil}},
+  :in (nil nil -4)},
+ :case-7
+ {:out
+  {:type :tool-result, :content "[] OK", :turn 1, :meta {:tool nil}},
+  :in (nil nil 1)}}

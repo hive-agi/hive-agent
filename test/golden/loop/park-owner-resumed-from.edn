@@ -1,0 +1,8 @@
+{:case-0 {:out false, :in (nil "a-w-1234abcd-1")},
+ :case-1 {:out false, :in ("" "ab")},
+ :case-2 {:out false, :in ("a" "a-w-123456789-1")},
+ :case-3 {:out false, :in (:a "lander-r1")},
+ :case-4 {:out true, :in ("a" "a-r2-w-ab-3")},
+ :case-5 {:out true, :in ("a" "a-r2-w-ab-3")},
+ :case-6 {:out false, :in ("lander" "a-w")},
+ :case-7 {:out false, :in ("" "a-r2-w-ab-3")}}

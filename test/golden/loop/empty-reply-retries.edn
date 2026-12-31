@@ -1,0 +1,8 @@
+{:case-0 {:out 2, :in -1},
+ :case-1 {:out 2, :in :x},
+ :case-2 {:out 2, :in "2"},
+ :case-3 {:out 2, :in 1.5},
+ :case-4 {:out 1, :in 1},
+ :case-5 {:out 0, :in 0},
+ :case-6 {:out 7, :in 7},
+ :case-7 {:out 2, :in 2}}

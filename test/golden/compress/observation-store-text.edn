@@ -1,0 +1,14 @@
+{:first {:handles ["o1"], :texts {"o1" "abc"}, :chars 3},
+ :one-too-big
+ {:handles ["o2"], :texts {"o2" "zzzzzzzzzzzzzzz"}, :chars 15},
+ :over-chars
+ {:handles ["o2" "o3"], :texts {"o2" "bbbb", "o3" "cccc"}, :chars 8},
+ :over-handles
+ {:handles ["o2" "o3" "o4"],
+  :texts {"o2" "b", "o3" "c", "o4" "d"},
+  :chars 3},
+ :restore {:handles ["o1"], :texts {"o1" "a"}, :chars 1},
+ :within
+ {:handles ["o1" "o2" "o3"],
+  :texts {"o1" "ab", "o2" "cd", "o3" "ef"},
+  :chars 6}}

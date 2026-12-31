@@ -1,0 +1,9 @@
+{"()" {:spawned [], :member :wave/unroutable-member, :admits? false},
+ "(:anthropic :chatgpt :kimi)"
+ {:spawned [:substrate/oauth-direct],
+  :member :substrate/oauth-direct,
+  :admits? true},
+ "(:kimi)"
+ {:spawned [:substrate/oauth-direct],
+  :member :substrate/oauth-direct,
+  :admits? true}}

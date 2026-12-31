@@ -1,0 +1,41 @@
+### Profile for a WRITE-GRANTED Kimi subscription run.
+###
+### Identical to kimi-config.toml except for the two lines that decide what the
+### agent can do. Credential-free, like its sibling: OAuth lives in the files
+### the launch plan binds, never here.
+###
+### The tool list is the FOURTH place a subscription run's write access is
+### gated, after the bwrap workspace bind, the session sandbox and the ACP
+### client's answer to a permission request. A profile enabling only Read
+### produces an agent that reports it "has no write tool" and stops, which
+### reads like a model refusal and is really this file.
+###
+### Shell is deliberately absent: this client implements no ACP terminal, so a
+### run edits files and does not spawn processes. Verification belongs to the
+### tier that reviews the run, not to the run itself.
+default_model = "kimi-code/k3"
+default_permission_mode = "auto"
+merge_all_available_skills = false
+builtin_product_skills = false
+telemetry = false
+
+[tools]
+enabled = ["Read", "Write", "Edit", "Glob", "Grep"]
+
+[background]
+keep_alive_on_exit = false
+
+[providers."managed:kimi-code"]
+type = "kimi"
+base_url = "https://api.kimi.com/coding/v1"
+
+[providers."managed:kimi-code".oauth]
+storage = "file"
+key = "oauth/kimi-code"
+
+[models."kimi-code/k3"]
+provider = "managed:kimi-code"
+model = "k3"
+max_context_size = 1048576
+capabilities = ["thinking", "always_thinking", "image_in", "video_in", "tool_use"]
+support_efforts = ["low", "high", "max"]

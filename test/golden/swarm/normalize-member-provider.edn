@@ -1,0 +1,9 @@
+{"\"kimi\"" :kimi,
+ "\"moonshot:oauth\"" [:moonshot :oauth],
+ "\"openrouter\"" :openrouter,
+ ":claude" :claude,
+ "[\"a\" \"b\" \"c\"]" {:refused "provider"},
+ "[\"moonshot\" \"oauth\"]" [:moonshot :oauth],
+ "[:anthropic :any]" [:anthropic :any],
+ "nil" nil,
+ "{\"x\" 1}" {:refused "provider"}}

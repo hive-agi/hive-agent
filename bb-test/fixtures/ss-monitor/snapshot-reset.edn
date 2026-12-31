@@ -1,0 +1,1 @@
+{:log {:capacity 512, :next 2, :epoch "ep-2", :entries [[1 #:sense{:id "r1", :class :sense/blocked, :agent "cc-a", :parent "coordinator:6fe2d4c2", :project "hive-agent", :text "after restart", :at 9000}]]}, :cursors {}}

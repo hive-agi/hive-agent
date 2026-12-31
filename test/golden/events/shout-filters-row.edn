@@ -1,0 +1,17 @@
+{:bad-safe {:parent "coord", :status :working, :depth 1},
+ :chain
+ {:status :working,
+  :depth 1,
+  :parent "coord",
+  :tags [:seen :seen],
+  :task "dark"},
+ :identity
+ {:status :working,
+  :depth 1,
+  :parent "coord",
+  :cwd "/secret/dir",
+  :project-id "secret-proj",
+  :task "CANARY-dm-existence-91c4",
+  :kanban-task-id "kb-1"},
+ :opaque {:status :working, :depth 1, :parent "coord", :task "dark"},
+ :throw-safe {:parent "coord", :status :working, :depth 1}}

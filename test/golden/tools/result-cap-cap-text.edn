@@ -1,0 +1,14 @@
+{:case-0 {:out nil, :in (nil 1)},
+ :case-1
+ {:out
+  "1o\n\n[TRUNCATED: this tool result was 14 characters; only the first 2 are kept in history. Narrow the call (read_file offset/limit, a tighter grep, head/tail in bash) to see the rest.]",
+  :in ("1o2BjJ1578qr20" 2)},
+ :case-2 {:out nil, :in (nil 2)},
+ :case-3 {:out nil, :in (nil 2)},
+ :case-4
+ {:out
+  "3\n\n[TRUNCATED: this tool result was 47 characters; only the first 1 are kept in history. Narrow the call (read_file offset/limit, a tighter grep, head/tail in bash) to see the rest.]",
+  :in ("3qvkKpiwo0PnW3P5PP78J9YlwZMy728d7T8t41Dc37jJxH1" 1)},
+ :case-5 {:out nil, :in (nil 4)},
+ :case-6 {:out nil, :in (nil 2)},
+ :case-7 {:out nil, :in (nil 2)}}

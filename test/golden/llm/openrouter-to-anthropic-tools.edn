@@ -1,0 +1,41 @@
+;; Golden: openrouter->anthropic-tools
+;; Input: OpenRouter-format tool definitions
+;; Output: Anthropic-format tool definitions (with cache_control on last when enabled)
+{:input
+ [{:type "function"
+   :function {:name "read_file"
+              :description "Read a file from the filesystem"
+              :parameters {:type "object"
+                           :properties {:path {:type "string" :description "Absolute file path"}}
+                           :required ["path"]}}}
+  {:type "function"
+   :function {:name "bash"
+              :description "Execute a bash command"
+              :parameters {:type "object"
+                           :properties {:command {:type "string" :description "Command to run"}}
+                           :required ["command"]}}}]
+
+ :expected-no-cache
+ [{:name "read_file"
+   :description "Read a file from the filesystem"
+   :input_schema {:type "object"
+                  :properties {:path {:type "string" :description "Absolute file path"}}
+                  :required ["path"]}}
+  {:name "bash"
+   :description "Execute a bash command"
+   :input_schema {:type "object"
+                  :properties {:command {:type "string" :description "Command to run"}}
+                  :required ["command"]}}]
+
+ :expected-with-cache
+ [{:name "read_file"
+   :description "Read a file from the filesystem"
+   :input_schema {:type "object"
+                  :properties {:path {:type "string" :description "Absolute file path"}}
+                  :required ["path"]}}
+  {:name "bash"
+   :description "Execute a bash command"
+   :input_schema {:type "object"
+                  :properties {:command {:type "string" :description "Command to run"}}
+                  :required ["command"]}
+   :cache_control {:type "ephemeral"}}]}

@@ -1,0 +1,53 @@
+{:case-0
+ {:out
+  {:unproven
+   "no identity marker in its argv (repl type not launched by the clojure CLI)"},
+  :in
+  ({:id "r1",
+    :session "t",
+    :owner "ag",
+    :marked? false,
+    :proc-start "t2"}
+   nil)},
+ :case-1
+ {:out
+  {:unproven
+   "no identity marker in its argv (repl type not launched by the clojure CLI)"},
+  :in
+  ({:id "r2", :session "s", :owner "bg", :marked? false, :pid 2}
+   [{:pid 2, :argv ["-J-Dhive.owned-session=r2"], :started-at "t1"}
+    {:pid 2,
+     :argv
+     ["7002"
+      "-Dhive.owned-session=r1"
+      "-J-Dhive.owned-session=r2"
+      "-Dhive.owned-session=r1"],
+     :started-at "t2",
+     :argv-complete? true}])},
+ :case-2
+ {:out {:unproven "process table unreadable"},
+  :in
+  ({:id "r1", :session "s", :owner "bg", :marked? true, :pid 1} nil)},
+ :case-3
+ {:out {:gone true},
+  :in ({:id "r1", :session "s", :owner "bg", :marked? true} [])},
+ :case-4
+ {:out
+  {:unproven
+   "no identity marker in its argv (repl type not launched by the clojure CLI)"},
+  :in ({:id "r2", :session "s", :owner "ag", :marked? false} nil)},
+ :case-5
+ {:out {:unproven "process table unreadable"},
+  :in ({:id "r2", :session "s", :owner "bg", :marked? true} nil)},
+ :case-6
+ {:out {:unproven "process table unreadable"},
+  :in ({:id "r1", :session "t", :owner "bg", :marked? true} nil)},
+ :case-7
+ {:out {:unproven "process table unreadable"},
+  :in
+  ({:id "r2",
+    :session "t",
+    :owner "ag",
+    :marked? true,
+    :proc-start "t1"}
+   nil)}}

@@ -1,0 +1,8 @@
+{:anthropic-allowed nil,
+ :anthropic-no-profile
+ {:error :wave/anthropic-no-profile, :offenders [0]},
+ :anthropic-profile nil,
+ :anthropic-routed nil,
+ :claude-cli nil,
+ :kimi nil,
+ :mixed {:error :wave/anthropic-no-profile, :offenders [1 3]}}

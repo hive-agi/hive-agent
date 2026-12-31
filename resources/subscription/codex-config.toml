@@ -1,0 +1,31 @@
+model = "gpt-6-astra"
+model_reasoning_effort = "medium"
+model_provider = "openai"
+forced_login_method = "chatgpt"
+approval_policy = "never"
+sandbox_mode = "read-only"
+web_search = "disabled"
+
+[features]
+shell_tool = false
+unified_exec = false
+code_mode = false
+code_mode_host = false
+multi_agent = false
+multi_agent_v2 = false
+hooks = false
+plugins = false
+apps = false
+browser_use = false
+browser_use_external = false
+browser_use_full_cdp_access = false
+computer_use = false
+image_generation = false
+view_image = false
+memories = false
+shell_snapshot = false
+skill_search = false
+skill_mcp_dependency_install = false
+skip_host_skill_discovery = true
+
+[mcp_servers]

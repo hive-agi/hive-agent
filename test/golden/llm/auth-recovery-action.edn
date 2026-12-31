@@ -1,0 +1,11 @@
+{:evidence-only-status :reload,
+ :no-status :none,
+ :status-400-bad-request :none,
+ :status-400-names-oauth :reload,
+ :status-401 :reload,
+ :status-403 :reload,
+ :status-404 :none,
+ :status-422-quota :reload,
+ :status-429-bare :reload,
+ :status-429-seven-day :reload,
+ :status-500 :none}

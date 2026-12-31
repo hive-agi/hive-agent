@@ -1,0 +1,15 @@
+{:keyed
+ {:messages [{:role "user", :content "hi"}],
+  :model "chatgpt:gpt-6-luna",
+  :tools [{:type "function", :function {:name "bash"}}],
+  :agent-id "ling-42"},
+ :pinned
+ {:messages [{:role "user", :content "hi"}],
+  :model "venice:qwen3",
+  :provider :venice,
+  :api-key "k",
+  :agent-id "ling-42"},
+ :unkeyed
+ {:messages [{:role "user", :content "hi"}],
+  :model "chatgpt:gpt-6-luna",
+  :tools [{:type "function", :function {:name "bash"}}]}}

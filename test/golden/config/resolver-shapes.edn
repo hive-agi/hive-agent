@@ -1,0 +1,11 @@
+{:fallback-models ["moonshotai/kimi-k2.6" "minimax/minimax-m2.7"],
+ :transcript-backends
+ [:datahike
+  :jsonl-legacy
+  :split-qdrant-datalevin
+  :split-qdrant-datalevin
+  :datalevin],
+ :spawn-budget {:enabled? false},
+ :fingerprint-keys [],
+ :overrides {},
+ :reasoning nil}

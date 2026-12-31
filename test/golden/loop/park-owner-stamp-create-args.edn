@@ -1,0 +1,46 @@
+{:case-0
+ {:out {:command "await create", :ling_id "a-w-1234abcd-1"},
+  :in
+  ({:command "await create"}
+   {:ling-id "a-w-1234abcd-1",
+    :ling-ids #{"a-w-1234abcd-1" "a"},
+    :run-ids #{"run-1" "run-2"}}
+   nil)},
+ :case-1
+ {:out {:ling_id "a-r1"},
+  :in
+  ({:ling_id "a-r1"}
+   {:ling-id "a-w-1234abcd-1",
+    :ling-ids #{"a-w-1234abcd-1" "a"},
+    :run-ids #{"run-1" "run-2"}}
+   "/w")},
+ :case-2
+ {:out {:command "await create", :ling_id "a-r1", :cwd "/given"},
+  :in
+  ({:command "await create", :ling_id "a-r1", :cwd "/given"}
+   {:ling-id "a-w-1234abcd-1",
+    :ling-ids #{"a-w-1234abcd-1" "a"},
+    :run-ids #{"run-1" "run-2"}}
+   "/w")},
+ :case-3 {:out {:ling_id "a-r1"}, :in ({:ling_id "a-r1"} nil "/w")},
+ :case-4
+ {:out
+  {:command "await create", :cwd "/given", :ling_id "a-w-1234abcd-1"},
+  :in
+  ({:command "await create", :cwd "/given"}
+   {:ling-id "a-w-1234abcd-1",
+    :ling-ids #{"a-w-1234abcd-1" "a"},
+    :run-ids #{"run-1" "run-2"}}
+   nil)},
+ :case-5
+ {:out {:ling_id "a-w-1234abcd-1", :cwd "/given"},
+  :in
+  ({:ling_id "a-w-1234abcd-1", :cwd "/given"}
+   {:ling-id "a-w-1234abcd-1",
+    :ling-ids #{"a-w-1234abcd-1" "a"},
+    :run-ids #{"run-1" "run-2"}}
+   nil)},
+ :case-6 {:out {}, :in ({} nil nil)},
+ :case-7
+ {:out {:command "await create"},
+  :in ({:command "await create"} nil nil)}}

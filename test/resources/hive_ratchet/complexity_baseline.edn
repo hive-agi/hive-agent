@@ -1,0 +1,214 @@
+{:since "2026-12-07"
+ :thresholds {:arity 4, :body-loc 48, :cyclomatic 9, :nesting-depth 6, :rebinding 0}
+ :functions
+ {"src/hive_agent/auth/chatgpt.clj::access!" {:rebinding 1}
+  "src/hive_agent/auth/credential_source.clj::oauth-provider-key" {:cyclomatic 17}
+  "src/hive_agent/auth/gemini.clj::access!" {:rebinding 1}
+  "src/hive_agent/auth/login.clj::build-resources" {:cyclomatic 10, :rebinding 1}
+  "src/hive_agent/auth/oauth.clj::-single-flight" {:cyclomatic 10}
+  "src/hive_agent/compress/mask.clj::plan" {:cyclomatic 10}
+  "src/hive_agent/compress/observations.clj::render" {:cyclomatic 13}
+  "src/hive_agent/compress/prune.clj::step" {:cyclomatic 10}
+  "src/hive_agent/compress/tool_output.clj::compress" {:cyclomatic 12, :nesting-depth 8, :rebinding 1}
+  "src/hive_agent/compress/tool_output.clj::elide-middle" {:arity 6}
+  "src/hive_agent/compression/fsm.clj::compress-turn" {:arity 5}
+  "src/hive_agent/config.clj::config-edn-overrides" {:body-loc 50}
+  "src/hive_agent/config.clj::resolve-chat-point-gc" {:body-loc 54, :cyclomatic 16, :rebinding 1}
+  "src/hive_agent/config.clj::resolve-chat-point-store" {:rebinding 1}
+  "src/hive_agent/context/core.clj::build-context" {:body-loc 74}
+  "src/hive_agent/cost.clj::compute-anthropic-usd" {:arity 5}
+  "src/hive_agent/cost.clj::compute-listed-usd" {:arity 5}
+  "src/hive_agent/events/observers.clj::disable!" {:cyclomatic 12}
+  "src/hive_agent/events/observers.clj::enable!" {:cyclomatic 10}
+  "src/hive_agent/identity/credential.clj::parse-field" {:cyclomatic 13, :nesting-depth 7}
+  "src/hive_agent/identity/credential.clj::verify" {:cyclomatic 14, :nesting-depth 7}
+  "src/hive_agent/kg/edge_proposals.clj::flush-proposals!" {:nesting-depth 7}
+  "src/hive_agent/kg/global_bridge.clj::query-file-edges" {:nesting-depth 8}
+  "src/hive_agent/kg/priming.clj::traverse-from-seeds" {:body-loc 53, :cyclomatic 10, :nesting-depth 10}
+  "src/hive_agent/kg/reconstructor.clj::reconstruct-context" {:body-loc 124}
+  "src/hive_agent/kg/reconstructor/window.clj::transcript-entries->messages" {:body-loc 52, :cyclomatic 11}
+  "src/hive_agent/kg/seed_resolver.clj::query-entries-by-tags" {:nesting-depth 7}
+  "src/hive_agent/kg/store.clj::add-node!" {:arity 5}
+  "src/hive_agent/kg/store.clj::insert-node!" {:arity 5}
+  "src/hive_agent/kg/store.clj::legacy-add-node!" {:arity 5}
+  "src/hive_agent/llm/cache.clj::mark-openai-messages" {:body-loc 51}
+  "src/hive_agent/llm/chatgpt.clj::request!" {:arity 5}
+  "src/hive_agent/llm/codec/anthropic_body.clj::build-request-body" {:body-loc 50}
+  "src/hive_agent/llm/errors.clj::classify-by-custom-rules" {:cyclomatic 13}
+  "src/hive_agent/llm/errors.clj::rate-limit-guidance" {:body-loc 50}
+  "src/hive_agent/llm/format.clj::openrouter->anthropic-messages" {:body-loc 60, :nesting-depth 7}
+  "src/hive_agent/llm/gemini.clj::request!" {:arity 5}
+  "src/hive_agent/llm/openrouter.clj::build-request-body" {:body-loc 59, :rebinding 1}
+  "src/hive_agent/llm/openrouter.clj::do-request" {:arity 5}
+  "src/hive_agent/llm/openrouter.clj::do-request-with-retry" {:arity 6, :cyclomatic 10}
+  "src/hive_agent/llm/openrouter.clj::timed-request" {:arity 5}
+  "src/hive_agent/llm/openrouter.clj::venice-output-budget" {:cyclomatic 12}
+  "src/hive_agent/llm/provider/policy.clj::model-refusal" {:cyclomatic 10}
+  "src/hive_agent/llm/rate_limit_ledger.clj::record" {:arity 6}
+  "src/hive_agent/llm/request_fsm.clj::rate-limit-evidence" {:rebinding 1}
+  "src/hive_agent/llm/resilience.clj::recover-credential!" {:arity 6}
+  "src/hive_agent/llm/resilience.clj::recovery-decision" {:cyclomatic 10}
+  "src/hive_agent/llm/resilience.clj::retry-timing" {:rebinding 1}
+  "src/hive_agent/llm/vertex.clj::native-url" {:arity 5}
+  "src/hive_agent/loop/bb_agentic.clj::emit-exit!" {:arity 6}
+  "src/hive_agent/loop/bb_agentic.clj::emit-started!" {:arity 6}
+  "src/hive_agent/loop/bb_agentic.clj::record-exchange!" {:arity 6}
+  "src/hive_agent/loop/bb_agentic.clj::wrap-llm-fn" {:arity 6, :body-loc 51}
+  "src/hive_agent/loop/bb_ling.cljc::exit-outcome" {:arity 5}
+  "src/hive_agent/loop/bb_ling.cljc::max-turns-exit" {:arity 6}
+  "src/hive_agent/loop/bb_ling.cljc::run-bb-ling" {:body-loc 279, :cyclomatic 40, :nesting-depth 11, :rebinding 1}
+  "src/hive_agent/loop/bb_ling.cljc::time-budget-exit" {:arity 5}
+  "src/hive_agent/loop/budget/ask_port.clj::bridge!" {:arity 5}
+  "src/hive_agent/loop/budget/hivemind_judge.clj::answer->verdict" {:cyclomatic 12}
+  "src/hive_agent/loop/budget/llm_judge.clj::parse-verdict" {:cyclomatic 11}
+  "src/hive_agent/loop/budget/llm_judge.clj::render-tail" {:rebinding 1}
+  "src/hive_agent/loop/chat_point/datahike.clj::append-tx" {:arity 5}
+  "src/hive_agent/loop/chat_point/datahike.clj::message->tx" {:arity 5}
+  "src/hive_agent/loop/chat_point/datahike.clj::run-gc!" {:arity 5, :body-loc 67, :cyclomatic 20, :nesting-depth 7}
+  "src/hive_agent/loop/chat_point/datahike.clj::sweep-blobs!" {:rebinding 1}
+  "src/hive_agent/loop/context_acon.clj::next-messages-acon" {:cyclomatic 10, :nesting-depth 7}
+  "src/hive_agent/loop/context_strategy.clj::next-messages-compressed" {:arity 6}
+  "src/hive_agent/loop/context_strategy.clj::next-messages-epoch" {:arity 6}
+  "src/hive_agent/loop/core.clj::run-agent" {:body-loc 79}
+  "src/hive_agent/loop/core.clj::seed-kg!" {:arity 5}
+  "src/hive_agent/loop/exit_signal.clj::exit-data" {:cyclomatic 10}
+  "src/hive_agent/loop/exits/builders.clj::completed" {:arity 5}
+  "src/hive_agent/loop/exits/builders.clj::constraint-budget" {:arity 5}
+  "src/hive_agent/loop/exits/builders.clj::constraint-hit-via-strategy" {:arity 5}
+  "src/hive_agent/loop/exits/builders.clj::constraint-max-turns" {:arity 5}
+  "src/hive_agent/loop/exits/builders.clj::error" {:arity 5}
+  "src/hive_agent/loop/exits/builders.clj::executing-fallthrough" {:arity 5}
+  "src/hive_agent/loop/exits/builders.clj::illegal-transition" {:arity 5}
+  "src/hive_agent/loop/exits/builders.clj::max-turns-exceeded" {:arity 6}
+  "src/hive_agent/loop/exits/builders.clj::max-turns-via-strategy" {:arity 6}
+  "src/hive_agent/loop/exits/builders.clj::repeat-break" {:arity 6}
+  "src/hive_agent/loop/exits/builders.clj::unsupported-state" {:arity 5}
+  "src/hive_agent/loop/finished_runs.clj::start-run!" {:nesting-depth 7}
+  "src/hive_agent/loop/grant.clj::normalize-value" {:cyclomatic 10}
+  "src/hive_agent/loop/headless_adapter.clj::announce-dispatch-exit!" {:arity 5}
+  "src/hive_agent/loop/headless_adapter.clj::announce-exit!" {:arity 6}
+  "src/hive_agent/loop/headless_adapter.clj::announce-failed-step!" {:arity 5}
+  "src/hive_agent/loop/headless_adapter.clj::ended-run" {:cyclomatic 10}
+  "src/hive_agent/loop/headless_adapter.clj::first-turn-failure" {:cyclomatic 11, :nesting-depth 7}
+  "src/hive_agent/loop/headless_adapter.clj::monitor-spawn-completion!" {:arity 5}
+  "src/hive_agent/loop/headless_adapter.clj::pending-kill!" {:arity 6}
+  "src/hive_agent/loop/headless_adapter.clj::publish-dispatch-exit!" {:arity 5}
+  "src/hive_agent/loop/headless_adapter.clj::reject-ended-dispatch!" {:arity 5}
+  "src/hive_agent/loop/headless_adapter.clj::reject-failed-first-turn!" {:arity 5}
+  "src/hive_agent/loop/headless_adapter.clj::route-turn-result!" {:arity 5}
+  "src/hive_agent/loop/headless_adapter.clj::step-agentic-loop!" {:arity 9, :body-loc 77}
+  "src/hive_agent/loop/headless_adapter.clj::turn-step" {:arity 6}
+  "src/hive_agent/loop/init.clj::init-loop-context" {:body-loc 101, :cyclomatic 20}
+  "src/hive_agent/loop/init.clj::seed-kg!" {:arity 5}
+  "src/hive_agent/loop/observe.clj::call-record" {:cyclomatic 10}
+  "src/hive_agent/loop/outcomes.clj::outcome->result-map" {:body-loc 81}
+  "src/hive_agent/loop/retry.clj::classify-llm-error" {:body-loc 52, :cyclomatic 24}
+  "src/hive_agent/loop/spawn.clj::build-spawn-config" {:body-loc 91, :cyclomatic 17}
+  "src/hive_agent/loop/spawn_budget.clj::decision" {:cyclomatic 10}
+  "src/hive_agent/loop/transcript/claude_code_ingest.clj::ingest!" {:body-loc 71, :cyclomatic 17, :nesting-depth 11}
+  "src/hive_agent/loop/transcript/claude_code_ingest.clj::on-assistant" {:rebinding 1}
+  "src/hive_agent/loop/transcript/handlers.clj::make-store-from-config" {:cyclomatic 11}
+  "src/hive_agent/loop/transcript/qdrant_store.clj::entry->qdrant-entry" {:cyclomatic 11}
+  "src/hive_agent/loop/transcript/store.clj::normalize-entry" {:body-loc 54, :cyclomatic 13}
+  "src/hive_agent/loop/transcript/sweeper.clj::start!" {:body-loc 67}
+  "src/hive_agent/loop/transcript/sweeper.clj::sweep-once!" {:body-loc 56, :cyclomatic 11, :nesting-depth 7}
+  "src/hive_agent/loop/turn/llm.clj::attempt-step" {:arity 6, :body-loc 51, :rebinding 1}
+  "src/hive_agent/loop/turn/llm.clj::call-llm" {:arity 8}
+  "src/hive_agent/loop/turn/llm.clj::call-llm-once" {:arity 6}
+  "src/hive_agent/loop/turn/llm.clj::execute-tools" {:arity 6}
+  "src/hive_agent/loop/turn/llm.clj::handle-exhausted" {:arity 7}
+  "src/hive_agent/loop/turn/llm/boundary.clj::build-request" {:arity 7}
+  "src/hive_agent/loop/turn/llm/boundary.clj::call-once" {:arity 8}
+  "src/hive_agent/loop/turn/llm/events.clj::model-fallback!" {:arity 5}
+  "src/hive_agent/loop/turn/llm/events.clj::request-failed!" {:arity 5}
+  "src/hive_agent/loop/turn/llm/events.clj::retry-scheduled!" {:arity 6}
+  "src/hive_agent/loop/turn/tool_step.clj::next-messages" {:body-loc 75, :cyclomatic 12}
+  "src/hive_agent/loop/turn/tool_step.clj::process!" {:body-loc 74}
+  "src/hive_agent/loop/turn/transcript.clj::record-turn!" {:arity 9}
+  "src/hive_agent/loop/worked_trees.clj::observe!" {:arity 5}
+  "src/hive_agent/loop/worked_trees.clj::record!" {:cyclomatic 10}
+  "src/hive_agent/persona/convergence.clj::harvest" {:body-loc 59}
+  "src/hive_agent/persona/fork_live.clj::fork-and-persist!" {:arity 5}
+  "src/hive_agent/provider/ref.clj::pair-parts" {:cyclomatic 15}
+  "src/hive_agent/provider/route.clj::choose-vendor" {:arity 5, :cyclomatic 10}
+  "src/hive_agent/provider/route.clj::read-provider" {:cyclomatic 11}
+  "src/hive_agent/provider/route.clj::wanted" {:cyclomatic 12}
+  "src/hive_agent/provider/substrate.clj::oauth-backend" {:body-loc 78}
+  "src/hive_agent/provider/vendors.clj::native-model" {:cyclomatic 11, :rebinding 1}
+  "src/hive_agent/provider/wave.clj::door-call" {:arity 5}
+  "src/hive_agent/provider/wave.clj::single-ling-backend" {:nesting-depth 7}
+  "src/hive_agent/resume/budget.clj::cap-branches" {:nesting-depth 7}
+  "src/hive_agent/resume/budget.clj::trim" {:nesting-depth 8}
+  "src/hive_agent/resume/run.clj::await-one" {:arity 6, :cyclomatic 12, :nesting-depth 8}
+  "src/hive_agent/resume/run.clj::checked-result" {:cyclomatic 12}
+  "src/hive_agent/resume/run.clj::plain-data" {:cyclomatic 16, :nesting-depth 7}
+  "src/hive_agent/resume/run.clj::plain-leaf?" {:cyclomatic 11}
+  "src/hive_agent/resume/run.clj::run-sections" {:body-loc 54, :nesting-depth 7}
+  "src/hive_agent/resume/run.clj::task" {:arity 5}
+  "src/hive_agent/resume/sections.clj::check-section" {:cyclomatic 11}
+  "src/hive_agent/resume/tool.clj::parse-params" {:cyclomatic 17}
+  "src/hive_agent/router/pools.clj::pool-for" {:rebinding 1}
+  "src/hive_agent/runtime/checkpoint.clj::valid?" {:cyclomatic 17}
+  "src/hive_agent/runtime/claude.clj::public-update" {:cyclomatic 12}
+  "src/hive_agent/runtime/codex.clj::resume-thread!" {:arity 5}
+  "src/hive_agent/runtime/composed.clj::dispatch" {:arity 5}
+  "src/hive_agent/runtime/event_stream.clj::connect-process!" {:cyclomatic 11, :nesting-depth 8}
+  "src/hive_agent/runtime/native_control.clj::control" {:arity 5}
+  "src/hive_agent/runtime/rpc.clj::route-frame!" {:arity 5, :cyclomatic 14}
+  "src/hive_agent/runtime/rpc_driver.clj::failure" {:cyclomatic 10, :rebinding 2}
+  "src/hive_agent/runtime/worker.clj::start!" {:arity 6, :body-loc 72, :cyclomatic 17}
+  "src/hive_agent/sixth_sense/api.clj::await-job" {:cyclomatic 11}
+  "src/hive_agent/sixth_sense/api.clj::ensure-attached!" {:nesting-depth 7}
+  "src/hive_agent/sixth_sense/api.clj::expired-ask-reply" {:cyclomatic 11}
+  "src/hive_agent/sixth_sense/api.clj::grant-to-loop!" {:nesting-depth 7}
+  "src/hive_agent/sixth_sense/api.clj::host-reply-port" {:body-loc 56, :cyclomatic 17}
+  "src/hive_agent/sixth_sense/api.clj::reply!" {:cyclomatic 17}
+  "src/hive_agent/sixth_sense/api.clj::reply-route" {:arity 6, :cyclomatic 11}
+  "src/hive_agent/sixth_sense/api.clj::sense-port" {:body-loc 55}
+  "src/hive_agent/sixth_sense/collect.clj::lifecycle-exit" {:cyclomatic 15}
+  "src/hive_agent/sixth_sense/core.clj::wire->class" {:rebinding 1}
+  "src/hive_agent/sixth_sense/heavy_slot.clj::run!" {:nesting-depth 8}
+  "src/hive_agent/sixth_sense/liveness.clj::liveness-source" {:cyclomatic 10}
+  "src/hive_agent/sixth_sense/liveness.clj::step" {:arity 5, :rebinding 1}
+  "src/hive_agent/sixth_sense/log.clj::claim" {:arity 6}
+  "src/hive_agent/sixth_sense/mcp_tool.clj::handle-heavy" {:cyclomatic 11, :rebinding 1}
+  "src/hive_agent/sixth_sense/mcp_tool.clj::poll-wait" {:nesting-depth 7}
+  "src/hive_agent/sixth_sense/mcp_tool.clj::scoped-receptor" {:cyclomatic 14}
+  "src/hive_agent/sixth_sense/otel.clj::bounded-executor" {:body-loc 73, :cyclomatic 10}
+  "src/hive_agent/sixth_sense/otel.clj::invoke-agent-span" {:cyclomatic 11}
+  "src/hive_agent/sixth_sense/otel.clj::llm-call-span" {:cyclomatic 10}
+  "src/hive_agent/sixth_sense/otel.clj::span-observer" {:nesting-depth 9}
+  "src/hive_agent/sixth_sense/pulse.clj::beat" {:arity 6}
+  "src/hive_agent/sixth_sense/silence.clj::restore!" {:cyclomatic 10}
+  "src/hive_agent/sixth_sense/state.clj::drain-for!" {:arity 5}
+  "src/hive_agent/sixth_sense/worktree_collision.clj::units" {:cyclomatic 11}
+  "src/hive_agent/swarm/agora/schema.clj::add-turn!" {:body-loc 50}
+  "src/hive_agent/swarm/agora/signal.clj::signal-from-map" {:cyclomatic 10}
+  "src/hive_agent/swarm/claim/reason.clj::collision-map" {:rebinding 1}
+  "src/hive_agent/swarm/claim/schedule.clj::exact-waves" {:nesting-depth 7}
+  "src/hive_agent/swarm/claim/schedule.clj::held-conflicts" {:arity 5}
+  "src/hive_agent/swarm/claim/span.clj::assess" {:arity 5}
+  "src/hive_agent/swarm/claim/span.clj::collisions" {:arity 5}
+  "src/hive_agent/swarm/claim/span.clj::conflicts" {:arity 5}
+  "src/hive_agent/swarm/claim/span.clj::explain" {:cyclomatic 10}
+  "src/hive_agent/swarm/claim/span.clj::warnings" {:arity 5}
+  "src/hive_agent/swarm/digest.clj::roster" {:rebinding 1}
+  "src/hive_agent/swarm/hivemind/ask.clj::answer-shout" {:arity 5}
+  "src/hive_agent/swarm/hivemind/ask.clj::ask!" {:arity 5}
+  "src/hive_agent/swarm/hivemind/conversation.clj::remember!" {:arity 5}
+  "src/hive_agent/swarm/ling_wave.clj::slide-deadline" {:arity 5}
+  "src/hive_agent/swarm/owned_sessions.clj::observe-call!" {:arity 7}
+  "src/hive_agent/swarm/owned_sessions.clj::spawn-row" {:arity 5}
+  "src/hive_agent/swarm/owned_sessions_effect.clj::identify" {:cyclomatic 10}
+  "src/hive_agent/swarm/spawn_gate.clj::depth-and-fanout-verdict" {:arity 5}
+  "src/hive_agent/swarm/spawn_gate.clj::rate-limit-verdict" {:arity 5}
+  "src/hive_agent/swarm/spawn_gate.clj::unknown-params-refusal" {:cyclomatic 10}
+  "src/hive_agent/swarm/spawn_intents.clj::install!" {:body-loc 53}
+  "src/hive_agent/swarm/spawn_intents.clj::intent-row" {:arity 5}
+  "src/hive_agent/swarm/spawn_intents.clj::settled-state" {:arity 5}
+  "src/hive_agent/swarm/tools/agent/broadcast.clj::recipients" {:arity 5, :cyclomatic 10}
+  "src/hive_agent/swarm/tools/agent/kill.clj::after-failed-kill" {:arity 5}
+  "src/hive_agent/swarm/tools/jvm.clj::handle-resource-guard" {:cyclomatic 10}
+  "src/hive_agent/todo/kanban_store.clj::parse-list-response" {:cyclomatic 10}
+  "src/hive_agent/todo/recorder.clj::record-turn!" {:arity 6}
+  "src/hive_agent/tools/bridge.clj::run-batch" {:body-loc 54, :nesting-depth 7}}}

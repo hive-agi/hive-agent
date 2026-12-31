@@ -1,0 +1,9 @@
+{"\"OAuth\"" {:refused "auth"},
+ "\"api-key\"" :api-key,
+ "\"apikey\"" {:refused "auth"},
+ "\"key\"" {:refused "auth"},
+ "\"oauth\"" :oauth,
+ "3" {:refused "auth"},
+ ":api-key" :api-key,
+ ":oauth" :oauth,
+ "nil" nil}

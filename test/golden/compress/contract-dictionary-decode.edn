@@ -1,0 +1,16 @@
+{:case-0 {:out nil, :in (nil)},
+ :case-1 {:out "", :in ("")},
+ :case-2
+ {:out
+  "a long repeated line aaaaaaaa\na long repeated line aaaaaaaa\na long repeated line aaaaaaaa\nanother long repeated line bbbbbbbb\na long repeated line aaaaaaaa\nanother long repeated line bbbbbbbb\na long repeated line aaaaaaaa\nanother long repeated line bbbbbbbb\nanother long repeated line bbbbbbbb\na long repeated line aaaaaaaa\na long repeated line aaaaaaaa\na long repeated line aaaaaaaa\nanother long repeated line bbbbbbbb\na long repeated line aaaaaaaa\na long repeated line aaaaaaaa\nanother long repeated line bbbbbbbb\nanother long repeated line bbbbbbbb\nanother long repeated line bbbbbbbb\nanother long repeated line bbbbbbbb\nanother long repeated line bbbbbbbb\nanother long repeated line bbbbbbbb",
+  :in
+  ("HIVE-DICT-0:BODY;HIVE-DICT-0:1;\nHIVE-DICT-0:1;\nHIVE-DICT-0:1;\nHIVE-DICT-0:0;\nHIVE-DICT-0:1;\nHIVE-DICT-0:0;\nHIVE-DICT-0:1;\nHIVE-DICT-0:0;\nHIVE-DICT-0:0;\nHIVE-DICT-0:1;\nHIVE-DICT-0:1;\nHIVE-DICT-0:1;\nHIVE-DICT-0:0;\nHIVE-DICT-0:1;\nHIVE-DICT-0:1;\nHIVE-DICT-0:0;\nHIVE-DICT-0:0;\nHIVE-DICT-0:0;\nHIVE-DICT-0:0;\nHIVE-DICT-0:0;\nHIVE-DICT-0:0;HIVE-DICT-0:TABLE;[\"another long repeated line bbbbbbbb\" \"a long repeated line aaaaaaaa\"]")},
+ :case-3
+ {:out
+  "a long repeated line aaaaaaaa\nanother long repeated line bbbbbbbb\nanother long repeated line bbbbbbbb\nanother long repeated line bbbbbbbb\na long repeated line aaaaaaaa\nanother long repeated line bbbbbbbb\na long repeated line aaaaaaaa\na long repeated line aaaaaaaa\nanother long repeated line bbbbbbbb\nanother long repeated line bbbbbbbb\nanother long repeated line bbbbbbbb\na long repeated line aaaaaaaa",
+  :in
+  ("HIVE-DICT-0:BODY;HIVE-DICT-0:1;\nHIVE-DICT-0:0;\nHIVE-DICT-0:0;\nHIVE-DICT-0:0;\nHIVE-DICT-0:1;\nHIVE-DICT-0:0;\nHIVE-DICT-0:1;\nHIVE-DICT-0:1;\nHIVE-DICT-0:0;\nHIVE-DICT-0:0;\nHIVE-DICT-0:0;\nHIVE-DICT-0:1;HIVE-DICT-0:TABLE;[\"another long repeated line bbbbbbbb\" \"a long repeated line aaaaaaaa\"]")},
+ :case-4 {:out nil, :in (nil)},
+ :case-5 {:out nil, :in (nil)},
+ :case-6 {:out nil, :in (nil)},
+ :case-7 {:out nil, :in (nil)}}

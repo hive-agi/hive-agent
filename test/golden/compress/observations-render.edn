@@ -1,0 +1,7 @@
+{:both "[5 lines, 1 matching]\n4: delta fail y\n",
+ :empty "[1 lines]\n1: \n",
+ :past-end "[5 lines]\n",
+ :pattern "[5 lines, 2 matching]\n2: beta FAIL x\n4: delta fail y\n",
+ :range "[5 lines]\n2: beta FAIL x\n3: gamma\n",
+ :whole
+ "[5 lines]\n1: alpha\n2: beta FAIL x\n3: gamma\n4: delta fail y\n5: epsilon\n"}

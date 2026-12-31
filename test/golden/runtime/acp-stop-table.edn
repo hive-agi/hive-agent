@@ -1,0 +1,9 @@
+{:cancelled :cancelled,
+ :end-turn :succeeded,
+ :max-tokens :failed,
+ :max-turn-requests :failed,
+ :missing-reason :failed,
+ :nil :failed,
+ :not-a-map :failed,
+ :refusal :failed,
+ :unknown-reason :failed}

@@ -1,0 +1,9 @@
+{:case-0 {:out false, :in {:body ""}},
+ :case-1
+ {:out false, :in {:status nil, :body "", :message "nothing to see"}},
+ :case-2 {:out false, :in {:body nil, :message nil}},
+ :case-3 {:out false, :in {:message nil}},
+ :case-4 {:out true, :in {:status 429, :body nil}},
+ :case-5 {:out false, :in {:body nil}},
+ :case-6 {:out false, :in {}},
+ :case-7 {:out false, :in {}}}

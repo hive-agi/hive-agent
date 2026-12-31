@@ -1,0 +1,63 @@
+{:case-0
+ {:out
+  {:error "Missing signal type (provide :type or :signal)",
+   :input {:type nil, :strength -1, :evidence nil, :message ""}},
+  :in ({:type nil, :strength -1, :evidence nil, :message ""})},
+ :case-1
+ {:out
+  {:type :propose,
+   :strength 0.0,
+   :target nil,
+   :evidence [[]],
+   :message ""},
+  :in
+  ({:type :propose,
+    :strength -0.75,
+    :target nil,
+    :evidence [[]],
+    :message ""})},
+ :case-2
+ {:out
+  {:type :defer,
+   :strength 1.0,
+   :target #{0.5},
+   :evidence [nil],
+   :message "Ti"},
+  :in
+  ({:type :defer,
+    :strength 2.0,
+    :target #{0.5},
+    :evidence [nil],
+    :message "Ti"})},
+ :case-3
+ {:out
+  {:type :approve,
+   :strength 1.0,
+   :target nil,
+   :evidence [],
+   :message "moA"},
+  :in ({:type :approve, :strength 3, :evidence [], :message "moA"})},
+ :case-4
+ {:out
+  {:error "Missing signal type (provide :type or :signal)",
+   :input
+   {:type nil, :confidence nil, :evidence [#{} #{4/3} (:A/T) #{}]}},
+  :in
+  ({:type nil, :confidence nil, :evidence [#{} #{4/3} (:A/T) #{}]})},
+ :case-5
+ {:out
+  {:error
+   "Invalid signal type: :. Valid: approve, defer, propose, counter, no-change, lgtm",
+   :input {:signal ""}},
+  :in ({:signal ""})},
+ :case-6
+ {:out
+  {:error "Missing signal type (provide :type or :signal)",
+   :input {:confidence nil, :message "Xo"}},
+  :in ({:confidence nil, :message "Xo"})},
+ :case-7
+ {:out
+  {:error
+   "Invalid signal type: :. Valid: approve, defer, propose, counter, no-change, lgtm",
+   :input {:type "", :strength -19, :evidence nil}},
+  :in ({:type "", :strength -19, :evidence nil})}}

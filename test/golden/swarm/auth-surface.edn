@@ -1,0 +1,12 @@
+{"wave"
+ {:type "string",
+  :enum ["oauth" "api-key"],
+  :default "oauth",
+  :description
+  "[ling-wave dispatch] How a member's model is paid for. oauth (default, omit the param): the vendor's subscription login. anthropic, claude, fable, haiku, opus, sonnet, claude-* run on Claude; gemini, google, gemini-* run on Gemini; kimi, moonshot, kimi-*, k3* run on Kimi; chatgpt, codex, gpt, openai, gpt-*, chatgpt*, codex-*, o1*, o3*, o4* run on ChatGPT. It never falls back to an API key; a missing or rate-limited subscription fails the member and says so. api-key: bill that vendor's own key instead (ANTHROPIC_API_KEY, GEMINI_API_KEY, MOONSHOT_API_KEY, OPENAI_API_KEY or the hive secret anthropic-api-key, gemini-api-key, moonshot-api-key, openai-api-key); refused before start if no key is configured, never falls back to OAuth. Key-only providers (ai21, azure-openai, baseten, bedrock, cerebras, codestral, cohere-v2, dashscope, deepinfra, deepseek, fireworks, friendli, groq, hyperbolic, lambda, lepton, mistral, novita, nvidia, ollama-compat, openrouter, perplexity, runpod, sambanova, together, venice, vertex, xai, zai) always use their key when named. A subscription model is never sent through another vendor's key. A member's auth overrides the wave's. `agent spawn` takes no auth: a single ling runs on its vendor's subscription unless it names a key-only provider."},
+ "member"
+ {:type "string",
+  :enum ["oauth" "api-key"],
+  :default "oauth",
+  :description
+  "Overrides the wave's auth for this member (oauth | api-key)."}}

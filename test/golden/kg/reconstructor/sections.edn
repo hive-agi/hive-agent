@@ -1,0 +1,12 @@
+{:roomy
+ {:file-states
+  "## Known File States\n\nFile: a.clj (4 lines)\nnew\n\nFile: b.clj (1 lines)\nb\n",
+  :reasoning
+  "## Agent Reasoning & Decisions\n\n[Turn 3 DECISION] Rewrite the parser\n\n[Turn 2 FINDING] The bug is in a.clj\n",
+  :tools
+  "## Tool Results Summary\n\n[Turn 3] Wrote: a.clj\n\n[Turn 2] $ ls\nsrc test\n\n[Turn 1] Grep 'defn': 4 result lines\n"},
+ :tight
+ {:file-states "## Known File States\n\nFile: a.clj (4 lines)\nnew\n",
+  :reasoning "## Agent Reasoning & Decisions\n",
+  :tools "## Tool Results Summary\n\n[Turn 3] Wrote: a.clj\n"},
+ :empty {:file-states "", :reasoning "", :tools ""}}

@@ -1,0 +1,9 @@
+{:ok
+ {:budget-usd "unbounded",
+  :enclaves "all",
+  :max-depth 2,
+  :may-spawn? false,
+  :memory-read "all",
+  :memory-write "all",
+  :seal-kids "all",
+  :tools ["memory:search"]}}

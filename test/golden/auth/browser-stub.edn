@@ -1,0 +1,6 @@
+{:answers
+ [{:ok "https://example.invalid/authorize?state=a"}
+  {:ok "https://example.invalid/authorize?state=b"}],
+ :log
+ ["https://example.invalid/authorize?state=a"
+  "https://example.invalid/authorize?state=b"]}

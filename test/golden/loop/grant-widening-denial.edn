@@ -1,0 +1,14 @@
+{:error :grant/widening,
+ :grant/wider
+ [{:dimension :budget-usd, :granted 2, :requested 5}
+  {:dimension :may-spawn?, :granted false, :requested true}
+  {:dimension :memory-write,
+   :granted #{"hive"},
+   :requested :all,
+   :beyond :all}
+  {:dimension :tools,
+   :granted #{"kanban:list" "memory"},
+   :requested #{"memory:add" "agent"},
+   :beyond #{"agent"}}],
+ :message
+ "Requested grant is wider than the parent's on budget-usd: requested 5, parent holds 2; may-spawn?: requested true, parent holds false; memory-write: requested all, parent holds [hive]; tools: requested [agent], parent holds [kanban:list, memory]. A child's grant must be a subset of its parent's; ask the parent with `hivemind ask` for anything it does not hold."}

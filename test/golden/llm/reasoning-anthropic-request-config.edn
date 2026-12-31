@@ -1,0 +1,34 @@
+{:case-0
+ {:out {:thinking {:type "adaptive", :display "omitted"}},
+  :in {:display :omitted}},
+ :case-1
+ {:out
+  {:thinking
+   {:type "adaptive",
+    :display "updates",
+    :block_binding {:prefix_mismatch_behavior "error"}},
+   :output_config {:effort "max"}},
+  :in {:effort :max, :display :updates, :on-prefix-mismatch :error}},
+ :case-2
+ {:out
+  {:thinking
+   {:type "adaptive",
+    :display "updates",
+    :block_binding {:prefix_mismatch_behavior "error"}}},
+  :in {:display :updates, :on-prefix-mismatch :error}},
+ :case-3
+ {:out
+  {:thinking
+   {:type "adaptive",
+    :block_binding {:prefix_mismatch_behavior "error"}}},
+  :in {:on-prefix-mismatch :error}},
+ :case-4
+ {:out
+  {:thinking {:type "adaptive", :display "updates"},
+   :output_config {:effort "max"}},
+  :in {:effort :max, :display :updates}},
+ :case-5
+ {:out {:thinking {:type "adaptive", :display "updates"}},
+  :in {:display :updates}},
+ :case-6 {:out nil, :in {}},
+ :case-7 {:out nil, :in {}}}

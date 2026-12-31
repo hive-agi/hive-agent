@@ -1,0 +1,26 @@
+{:pools {:cheap    [{:provider "venice"   :model "deepseek-v4-flash"                     :weight 3}
+                  {:provider "venice"   :model "qwen3-coder-480b-a35b-instruct-turbo"   :weight 1}]
+          :mid      [{:provider "chatgpt"  :model "gpt"     :weight 1}
+                     {:provider "kimi"     :model "kimi"    :weight 1}]
+          :frontier [{:provider "anthropic" :model "claude"  :weight 1}]}
+ :tiers {:cheap    :grunt
+         :frontier :plan}
+ :tier-overrides-model #{}
+ :strategies {:cheap    :weighted
+              :mid      :round-robin
+              :frontier :round-robin}
+ :work-classes {:grunt      :cheap
+                :sweep      :cheap
+                :triage     :cheap
+                :read-only  :cheap
+                :review     :mid
+                :plan       :frontier
+                :design     :frontier
+                :money      :frontier
+                :auth       :frontier
+                :migration  :frontier
+                :production :frontier
+                :secrets    :frontier}
+ :families {"venice" :open-weights, "chatgpt" :openai, "kimi" :moonshot, "anthropic" :anthropic}
+ :review {:pool :mid}
+ :escalation [:cheap :mid :frontier]}

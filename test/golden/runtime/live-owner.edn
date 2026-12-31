@@ -1,0 +1,8 @@
+{:cancelled-same nil,
+ :empty nil,
+ :failed-same nil,
+ :queued-same "r1",
+ :running-other-agent nil,
+ :running-same "r1",
+ :succeeded-same nil,
+ :terminal-then-live "r2"}

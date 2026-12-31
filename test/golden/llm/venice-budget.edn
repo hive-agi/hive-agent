@@ -1,0 +1,5 @@
+{"long-prompt" 924,
+ "minimax-original-overflow" 16384,
+ "no-request" nil,
+ "other-provider" 512000,
+ "other-venice" 16384}

@@ -1,0 +1,125 @@
+{:case-0
+ {:out
+  [:llm/response-received
+   {:agent-id "",
+    :turn 1,
+    :model "",
+    :error? false,
+    :tool-calls 3,
+    :content-len 0,
+    :event/id :llm/response-received,
+    :event/context :llm}],
+  :in
+  {:agent-id "",
+   :turn 1,
+   :model "",
+   :response {:tool_calls [{} {} {}]}}},
+ :case-1
+ {:out
+  [:llm/response-received
+   {:agent-id "6",
+    :turn 0,
+    :model "6",
+    :error? true,
+    :tool-calls 0,
+    :content-len 0,
+    :event/id :llm/response-received,
+    :event/context :llm}],
+  :in
+  {:agent-id "6",
+   :turn 0,
+   :model "6",
+   :response {:content nil, :error true, :tool_calls []}}},
+ :case-2
+ {:out
+  [:llm/response-received
+   {:agent-id "",
+    :turn 2,
+    :model "",
+    :error? false,
+    :tool-calls 0,
+    :content-len 28,
+    :event/id :llm/response-received,
+    :event/context :llm}],
+  :in
+  {:agent-id "",
+   :turn 2,
+   :model "",
+   :response
+   {:content "aO7Eh31tEZoqqQJKqd7LtcublD6O", :tool_calls []}}},
+ :case-3
+ {:out
+  [:llm/response-received
+   {:agent-id "4",
+    :turn 1,
+    :model "0",
+    :error? false,
+    :tool-calls 0,
+    :content-len 0,
+    :event/id :llm/response-received,
+    :event/context :llm}],
+  :in {:agent-id "4", :turn 1, :model "0", :response {}}},
+ :case-4
+ {:out
+  [:llm/response-received
+   {:agent-id "24b7",
+    :turn 2,
+    :model "",
+    :error? false,
+    :tool-calls 0,
+    :content-len 0,
+    :event/id :llm/response-received,
+    :event/context :llm}],
+  :in
+  {:agent-id "24b7", :turn 2, :model "", :response {:content nil}}},
+ :case-5
+ {:out
+  [:llm/response-received
+   {:agent-id "Uo",
+    :turn 0,
+    :model "Sb",
+    :error? false,
+    :tool-calls 3,
+    :content-len 22,
+    :event/id :llm/response-received,
+    :event/context :llm}],
+  :in
+  {:agent-id "Uo",
+   :turn 0,
+   :model "Sb",
+   :response
+   {:content "25fpvglCW8Kv3594AoLPOu",
+    :error false,
+    :tool_calls [{} {} {}]}}},
+ :case-6
+ {:out
+  [:llm/response-received
+   {:agent-id "8",
+    :turn 1,
+    :model "Bfv33",
+    :error? false,
+    :tool-calls 2,
+    :content-len 0,
+    :event/id :llm/response-received,
+    :event/context :llm}],
+  :in
+  {:agent-id "8",
+   :turn 1,
+   :model "Bfv33",
+   :response {:error false, :tool_calls [{} {}]}}},
+ :case-7
+ {:out
+  [:llm/response-received
+   {:agent-id "z5b",
+    :turn 14,
+    :model "hLM4T",
+    :error? false,
+    :tool-calls 2,
+    :content-len 3,
+    :event/id :llm/response-received,
+    :event/context :llm}],
+  :in
+  {:agent-id "z5b",
+   :turn 14,
+   :model "hLM4T",
+   :response {:content "Xfc", :tool_calls [{} {}]}}}}

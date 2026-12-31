@@ -1,0 +1,5 @@
+{:addon-id "hive.agent",
+ :addon-type :native,
+ :capabilities [:headless-backend :tools],
+ :health {:status :down, :details {:reason "not initialized"}},
+ :tool-names ["auth" "ling-wave" "transcript"]}

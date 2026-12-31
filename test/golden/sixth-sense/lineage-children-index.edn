@@ -1,0 +1,8 @@
+{:case-0 {:out {}, :in {}},
+ :case-1 {:out {"a" #{"b"}}, :in {"b" :a}},
+ :case-2 {:out {"a" #{"c"}, "d" #{"a"}}, :in {"c" :a, "a" "d"}},
+ :case-3 {:out {"d" #{"a"}}, :in {:a "a", "a" "d"}},
+ :case-4 {:out {"c" #{"d"}}, :in {"d" "c"}},
+ :case-5 {:out {"e" #{"d"}}, :in {"d" "e", "a" "a"}},
+ :case-6 {:out {"d" #{"a"}, "a" #{"c"}}, :in {:a "d", "c" :a, :b :b}},
+ :case-7 {:out {"a" #{"d"}}, :in {"b" "b", "d" "a"}}}

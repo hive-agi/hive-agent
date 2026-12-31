@@ -1,0 +1,467 @@
+{"[:ollama-compat \"o3\" nil]" nil,
+ "[:deepseek \"openai/gpt-oss-120b\" nil]" nil,
+ "[:deepseek \"anthropic/claude-opus-4-7\" :api-key]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:moonshot \"Claude-Opus-5-5\" nil]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:deepseek \"qwen3-coder-480b-a35b-instruct-turbo\" nil]" nil,
+ "[:venice \"opus\" :api-key]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:azure-openai \"z-ai/glm-5.1\" nil]" nil,
+ "[:openrouter \"kimi-k3\" :api-key]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:deepseek \"Claude-Opus-5-5\" :api-key]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:azure-openai \"openai/gpt-oss-120b\" nil]" nil,
+ "[:moonshot \"k3\" :api-key]" nil,
+ "[:venice \"kimi-k3\" nil]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:moonshot \"claude-sonnet-5\" :api-key]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:openrouter \"openai-gpt-oss-120b\" nil]" nil,
+ "[:openrouter \"minimax/minimax-m2.7\" nil]" nil,
+ "[:moonshot \"o3\" :api-key]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:moonshot \"deepseek-v4-1-flash\" :api-key]" nil,
+ "[:openai \"moonshot-v1-8k\" nil]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:moonshot \"kimi-k3\" nil]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:moonshot \"moonshot-v1-8k\" nil]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:openrouter \"Claude-Opus-5-5\" :api-key]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:openrouter \"openai/gpt-oss-120b\" nil]" nil,
+ "[:venice \"minimax/minimax-m2.7\" :api-key]" nil,
+ "[:moonshot \"gpt-5.5\" :api-key]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:moonshot \"o3\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:ollama-compat \"openai/gpt-oss-120b\" nil]" nil,
+ "[:venice \"anthropic/claude-opus-4-7\" :api-key]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:venice \"moonshotai/kimi-k2.6\" :api-key]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:openai \"claude-sonnet-5\" nil]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:ollama-compat \"moonshot-v1-8k\" :api-key]" nil,
+ "[:ollama-compat \"anthropic/claude-opus-4-7\" nil]" nil,
+ "[:azure-openai \"o3\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:venice \"claude-sonnet-5\" :api-key]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:openai \"o3\" :api-key]" nil,
+ "[:azure-openai \"anthropic/claude-opus-4-7\" :api-key]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:ollama-compat \"openai-o4-mini\" :api-key]" nil,
+ "[:venice \"openai-gpt-oss-120b\" nil]" nil,
+ "[:azure-openai \"openai-gpt-6-sol\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:ollama-compat \"claude-sonnet-5\" nil]" nil,
+ "[:openai \"deepseek-v4-1-flash\" :api-key]" nil,
+ "[:deepseek \"kimi-k3\" nil]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:openai \"openai-o4-mini\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:venice \"qwen3-coder-480b-a35b-instruct-turbo\" nil]" nil,
+ "[:ollama-compat \"k3\" nil]" nil,
+ "[:openai \"claude-sonnet-5\" :api-key]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:azure-openai \"opus\" :api-key]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:openai \"openai-gpt-6-sol\" :api-key]" nil,
+ "[:moonshot \"moonshotai/kimi-k2.6\" :api-key]" nil,
+ "[:openrouter \"openai/gpt-5.5\" :api-key]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:deepseek \"moonshotai/kimi-k2.6\" nil]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:azure-openai \"gemini-2.5-pro\" nil]"
+ {:type :provider/model-denied, :vendor :google},
+ "[:ollama-compat \"openai-gpt-oss-120b\" nil]" nil,
+ "[:azure-openai \"gemini-2.5-pro\" :api-key]"
+ {:type :provider/model-denied, :vendor :google},
+ "[:openrouter \"z-ai/glm-5.1\" nil]" nil,
+ "[:openrouter \"deepseek-v4-1-flash\" :api-key]" nil,
+ "[:deepseek \"minimax/minimax-m2.7\" nil]" nil,
+ "[:moonshot \"openai/gpt-oss-120b\" :api-key]" nil,
+ "[:deepseek \"k3\" :api-key]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:venice \"k3\" nil]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:venice \"z-ai/glm-5.1\" :api-key]" nil,
+ "[:azure-openai \"gemini-3-8-flash\" nil]"
+ {:type :provider/model-denied, :vendor :google},
+ "[:moonshot \"openai-o4-mini\" :api-key]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:deepseek \"openai-gpt-oss-120b\" :api-key]" nil,
+ "[:openrouter \"openai/gpt-5.5\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:moonshot \"qwen3-coder-480b-a35b-instruct-turbo\" nil]" nil,
+ "[:openrouter \"claude-sonnet-5\" nil]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:venice \"z-ai/glm-5.1\" nil]" nil,
+ "[:openai \"kimi-k3\" :api-key]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:azure-openai \"openai/gpt-5.5\" :api-key]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:moonshot \"deepseek-v4-1-flash\" nil]" nil,
+ "[:ollama-compat \"gpt-5.5\" nil]" nil,
+ "[:deepseek \"z-ai/glm-5.1\" :api-key]" nil,
+ "[:azure-openai \"k3\" :api-key]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:venice \"o3\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:venice \"openai-gpt-6-sol\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:ollama-compat \"k3\" :api-key]" nil,
+ "[:ollama-compat \"moonshot-v1-8k\" nil]" nil,
+ "[:openrouter \"gemini-3-8-flash\" :api-key]"
+ {:type :provider/model-denied, :vendor :google},
+ "[:openai \"moonshot-v1-8k\" :api-key]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:openai \"openai/gpt-oss-120b\" :api-key]" nil,
+ "[:deepseek \"o3\" :api-key]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:ollama-compat \"openai/gpt-5.5\" :api-key]" nil,
+ "[:deepseek \"openai-gpt-6-sol\" :api-key]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:deepseek \"z-ai/glm-5.1\" nil]" nil,
+ "[:ollama-compat \"z-ai/glm-5.1\" :api-key]" nil,
+ "[:venice \"qwen3-coder-480b-a35b-instruct-turbo\" :api-key]" nil,
+ "[:azure-openai \"moonshotai/kimi-k2.6\" :api-key]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:openrouter \"opus\" :api-key]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:deepseek \"moonshot-v1-8k\" nil]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:azure-openai \"claude-sonnet-5\" nil]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:venice \"openai/gpt-5.5\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:deepseek \"anthropic/claude-opus-4-7\" nil]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:venice \"k3\" :api-key]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:openai \"gemini-2.5-pro\" :api-key]"
+ {:type :provider/model-denied, :vendor :google},
+ "[:openai \"gpt-5.5\" :api-key]" nil,
+ "[:moonshot \"moonshot-v1-8k\" :api-key]" nil,
+ "[:ollama-compat \"openai/gpt-5.5\" nil]" nil,
+ "[:moonshot \"kimi-k3\" :api-key]" nil,
+ "[:azure-openai \"deepseek-v4-1-flash\" :api-key]" nil,
+ "[:azure-openai \"minimax/minimax-m2.7\" nil]" nil,
+ "[:azure-openai \"k3\" nil]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:deepseek \"gpt-5.5\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:openrouter \"openai-o4-mini\" :api-key]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:moonshot \"qwen3-coder-480b-a35b-instruct-turbo\" :api-key]" nil,
+ "[:deepseek \"moonshot-v1-8k\" :api-key]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:openai \"moonshotai/kimi-k2.6\" nil]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:deepseek \"openai/gpt-5.5\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:openrouter \"gemini-2.5-pro\" nil]"
+ {:type :provider/model-denied, :vendor :google},
+ "[:moonshot \"openai-gpt-oss-120b\" nil]" nil,
+ "[:ollama-compat \"gpt-5.5\" :api-key]" nil,
+ "[:venice \"gpt-5.5\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:deepseek \"claude-sonnet-5\" nil]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:azure-openai \"openai-gpt-6-sol\" :api-key]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:moonshot \"openai/gpt-5.5\" :api-key]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:moonshot \"anthropic/claude-opus-4-7\" :api-key]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:ollama-compat \"deepseek-v4-1-flash\" nil]" nil,
+ "[:deepseek \"Claude-Opus-5-5\" nil]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:openrouter \"minimax/minimax-m2.7\" :api-key]" nil,
+ "[:deepseek \"deepseek-v4-1-flash\" nil]" nil,
+ "[:venice \"gemini-3-8-flash\" nil]"
+ {:type :provider/model-denied, :vendor :google},
+ "[:openrouter \"opus\" nil]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:azure-openai \"anthropic/claude-opus-4-7\" nil]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:deepseek \"openai/gpt-oss-120b\" :api-key]" nil,
+ "[:openrouter \"anthropic/claude-opus-4-7\" nil]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:deepseek \"gemini-3-8-flash\" nil]"
+ {:type :provider/model-denied, :vendor :google},
+ "[:venice \"openai-o4-mini\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:venice \"gpt-5.5\" :api-key]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:openai \"k3\" :api-key]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:openai \"qwen3-coder-480b-a35b-instruct-turbo\" nil]" nil,
+ "[:openrouter \"o3\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:moonshot \"opus\" nil]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:openrouter \"openai-gpt-6-sol\" :api-key]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:ollama-compat \"gemini-3-8-flash\" nil]" nil,
+ "[:moonshot \"gemini-2.5-pro\" nil]"
+ {:type :provider/model-denied, :vendor :google},
+ "[:azure-openai \"kimi-k3\" nil]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:openrouter \"openai-o4-mini\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:azure-openai \"deepseek-v4-1-flash\" nil]" nil,
+ "[:openai \"gemini-2.5-pro\" nil]"
+ {:type :provider/model-denied, :vendor :google},
+ "[:azure-openai \"openai-gpt-oss-120b\" nil]" nil,
+ "[:deepseek \"opus\" nil]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:venice \"openai-gpt-6-sol\" :api-key]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:azure-openai \"moonshotai/kimi-k2.6\" nil]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:openrouter \"qwen3-coder-480b-a35b-instruct-turbo\" nil]" nil,
+ "[:ollama-compat \"minimax/minimax-m2.7\" nil]" nil,
+ "[:azure-openai \"o3\" :api-key]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:ollama-compat \"deepseek-v4-1-flash\" :api-key]" nil,
+ "[:ollama-compat \"kimi-k3\" :api-key]" nil,
+ "[:ollama-compat \"moonshotai/kimi-k2.6\" nil]" nil,
+ "[:ollama-compat \"openai-gpt-oss-120b\" :api-key]" nil,
+ "[:openrouter \"z-ai/glm-5.1\" :api-key]" nil,
+ "[:venice \"opus\" nil]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:openai \"openai/gpt-5.5\" :api-key]" nil,
+ "[:openai \"deepseek-v4-1-flash\" nil]" nil,
+ "[:venice \"moonshot-v1-8k\" nil]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:openai \"openai-gpt-oss-120b\" :api-key]" nil,
+ "[:ollama-compat \"z-ai/glm-5.1\" nil]" nil,
+ "[:openai \"minimax/minimax-m2.7\" :api-key]" nil,
+ "[:azure-openai \"openai-o4-mini\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:ollama-compat \"anthropic/claude-opus-4-7\" :api-key]" nil,
+ "[:ollama-compat \"kimi-k3\" nil]" nil,
+ "[:openrouter \"k3\" nil]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:venice \"Claude-Opus-5-5\" nil]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:openai \"kimi-k3\" nil]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:azure-openai \"Claude-Opus-5-5\" nil]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:moonshot \"minimax/minimax-m2.7\" :api-key]" nil,
+ "[:openai \"gemini-3-8-flash\" :api-key]"
+ {:type :provider/model-denied, :vendor :google},
+ "[:openrouter \"openai/gpt-oss-120b\" :api-key]" nil,
+ "[:venice \"openai/gpt-5.5\" :api-key]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:deepseek \"gemini-3-8-flash\" :api-key]"
+ {:type :provider/model-denied, :vendor :google},
+ "[:deepseek \"k3\" nil]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:venice \"gemini-2.5-pro\" :api-key]"
+ {:type :provider/model-denied, :vendor :google},
+ "[:openai \"openai-o4-mini\" :api-key]" nil,
+ "[:openai \"openai/gpt-5.5\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:azure-openai \"openai-gpt-oss-120b\" :api-key]" nil,
+ "[:openrouter \"k3\" :api-key]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:openrouter \"qwen3-coder-480b-a35b-instruct-turbo\" :api-key]" nil,
+ "[:venice \"moonshotai/kimi-k2.6\" nil]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:venice \"deepseek-v4-1-flash\" nil]" nil,
+ "[:moonshot \"openai-gpt-6-sol\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:openai \"Claude-Opus-5-5\" nil]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:azure-openai \"openai/gpt-5.5\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:moonshot \"openai/gpt-5.5\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:venice \"openai-o4-mini\" :api-key]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:deepseek \"qwen3-coder-480b-a35b-instruct-turbo\" :api-key]" nil,
+ "[:ollama-compat \"opus\" :api-key]" nil,
+ "[:openai \"moonshotai/kimi-k2.6\" :api-key]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:ollama-compat \"gemini-3-8-flash\" :api-key]" nil,
+ "[:deepseek \"openai-gpt-oss-120b\" nil]" nil,
+ "[:ollama-compat \"gemini-2.5-pro\" nil]" nil,
+ "[:deepseek \"deepseek-v4-1-flash\" :api-key]" nil,
+ "[:openrouter \"gpt-5.5\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:azure-openai \"openai-o4-mini\" :api-key]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:openai \"opus\" :api-key]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:openrouter \"deepseek-v4-1-flash\" nil]" nil,
+ "[:azure-openai \"gemini-3-8-flash\" :api-key]"
+ {:type :provider/model-denied, :vendor :google},
+ "[:openrouter \"claude-sonnet-5\" :api-key]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:venice \"moonshot-v1-8k\" :api-key]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:deepseek \"openai-o4-mini\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:azure-openai \"claude-sonnet-5\" :api-key]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:venice \"openai/gpt-oss-120b\" nil]" nil,
+ "[:venice \"claude-sonnet-5\" nil]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:openai \"Claude-Opus-5-5\" :api-key]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:deepseek \"o3\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:azure-openai \"gpt-5.5\" :api-key]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:moonshot \"openai-gpt-oss-120b\" :api-key]" nil,
+ "[:ollama-compat \"Claude-Opus-5-5\" :api-key]" nil,
+ "[:azure-openai \"z-ai/glm-5.1\" :api-key]" nil,
+ "[:azure-openai \"qwen3-coder-480b-a35b-instruct-turbo\" :api-key]"
+ nil,
+ "[:venice \"anthropic/claude-opus-4-7\" nil]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:deepseek \"gpt-5.5\" :api-key]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:openrouter \"anthropic/claude-opus-4-7\" :api-key]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:ollama-compat \"moonshotai/kimi-k2.6\" :api-key]" nil,
+ "[:openrouter \"kimi-k3\" nil]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:moonshot \"anthropic/claude-opus-4-7\" nil]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:ollama-compat \"openai-o4-mini\" nil]" nil,
+ "[:moonshot \"gpt-5.5\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:azure-openai \"kimi-k3\" :api-key]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:venice \"openai-gpt-oss-120b\" :api-key]" nil,
+ "[:moonshot \"gemini-3-8-flash\" nil]"
+ {:type :provider/model-denied, :vendor :google},
+ "[:azure-openai \"minimax/minimax-m2.7\" :api-key]" nil,
+ "[:venice \"openai/gpt-oss-120b\" :api-key]" nil,
+ "[:azure-openai \"Claude-Opus-5-5\" :api-key]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:ollama-compat \"gemini-2.5-pro\" :api-key]" nil,
+ "[:moonshot \"minimax/minimax-m2.7\" nil]" nil,
+ "[:deepseek \"openai-o4-mini\" :api-key]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:deepseek \"claude-sonnet-5\" :api-key]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:openrouter \"openai-gpt-6-sol\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:azure-openai \"qwen3-coder-480b-a35b-instruct-turbo\" nil]" nil,
+ "[:openai \"k3\" nil]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:openai \"opus\" nil]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:openai \"openai/gpt-oss-120b\" nil]" nil,
+ "[:openrouter \"Claude-Opus-5-5\" nil]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:azure-openai \"openai/gpt-oss-120b\" :api-key]" nil,
+ "[:moonshot \"z-ai/glm-5.1\" nil]" nil,
+ "[:moonshot \"claude-sonnet-5\" nil]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:deepseek \"moonshotai/kimi-k2.6\" :api-key]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:ollama-compat \"openai-gpt-6-sol\" :api-key]" nil,
+ "[:ollama-compat \"openai-gpt-6-sol\" nil]" nil,
+ "[:ollama-compat \"qwen3-coder-480b-a35b-instruct-turbo\" :api-key]"
+ nil,
+ "[:openrouter \"gemini-3-8-flash\" nil]"
+ {:type :provider/model-denied, :vendor :google},
+ "[:moonshot \"openai-o4-mini\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:openrouter \"moonshot-v1-8k\" nil]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:venice \"o3\" :api-key]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:deepseek \"openai/gpt-5.5\" :api-key]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:azure-openai \"moonshot-v1-8k\" :api-key]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:ollama-compat \"Claude-Opus-5-5\" nil]" nil,
+ "[:moonshot \"moonshotai/kimi-k2.6\" nil]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:openai \"gpt-5.5\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:openrouter \"gemini-2.5-pro\" :api-key]"
+ {:type :provider/model-denied, :vendor :google},
+ "[:openai \"qwen3-coder-480b-a35b-instruct-turbo\" :api-key]" nil,
+ "[:openrouter \"o3\" :api-key]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:deepseek \"openai-gpt-6-sol\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:venice \"gemini-2.5-pro\" nil]"
+ {:type :provider/model-denied, :vendor :google},
+ "[:openrouter \"openai-gpt-oss-120b\" :api-key]" nil,
+ "[:moonshot \"gemini-3-8-flash\" :api-key]"
+ {:type :provider/model-denied, :vendor :google},
+ "[:openai \"openai-gpt-6-sol\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:deepseek \"kimi-k3\" :api-key]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:deepseek \"minimax/minimax-m2.7\" :api-key]" nil,
+ "[:ollama-compat \"minimax/minimax-m2.7\" :api-key]" nil,
+ "[:moonshot \"Claude-Opus-5-5\" :api-key]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:venice \"kimi-k3\" :api-key]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:ollama-compat \"claude-sonnet-5\" :api-key]" nil,
+ "[:venice \"deepseek-v4-1-flash\" :api-key]" nil,
+ "[:openai \"z-ai/glm-5.1\" :api-key]" nil,
+ "[:venice \"gemini-3-8-flash\" :api-key]"
+ {:type :provider/model-denied, :vendor :google},
+ "[:venice \"Claude-Opus-5-5\" :api-key]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:openrouter \"gpt-5.5\" :api-key]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:deepseek \"gemini-2.5-pro\" :api-key]"
+ {:type :provider/model-denied, :vendor :google},
+ "[:azure-openai \"opus\" nil]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:venice \"minimax/minimax-m2.7\" nil]" nil,
+ "[:ollama-compat \"o3\" :api-key]" nil,
+ "[:openai \"o3\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:moonshot \"k3\" nil]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:openrouter \"moonshotai/kimi-k2.6\" nil]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:openai \"anthropic/claude-opus-4-7\" :api-key]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:openrouter \"moonshot-v1-8k\" :api-key]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:openai \"anthropic/claude-opus-4-7\" nil]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:azure-openai \"moonshot-v1-8k\" nil]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:moonshot \"z-ai/glm-5.1\" :api-key]" nil,
+ "[:openai \"openai-gpt-oss-120b\" nil]" nil,
+ "[:azure-openai \"gpt-5.5\" nil]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:moonshot \"opus\" :api-key]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:moonshot \"openai-gpt-6-sol\" :api-key]"
+ {:type :provider/model-denied, :vendor :openai},
+ "[:ollama-compat \"openai/gpt-oss-120b\" :api-key]" nil,
+ "[:openai \"gemini-3-8-flash\" nil]"
+ {:type :provider/model-denied, :vendor :google},
+ "[:ollama-compat \"qwen3-coder-480b-a35b-instruct-turbo\" nil]" nil,
+ "[:openai \"minimax/minimax-m2.7\" nil]" nil,
+ "[:moonshot \"gemini-2.5-pro\" :api-key]"
+ {:type :provider/model-denied, :vendor :google},
+ "[:moonshot \"openai/gpt-oss-120b\" nil]" nil,
+ "[:deepseek \"gemini-2.5-pro\" nil]"
+ {:type :provider/model-denied, :vendor :google},
+ "[:openrouter \"moonshotai/kimi-k2.6\" :api-key]"
+ {:type :provider/model-denied, :vendor :moonshot},
+ "[:ollama-compat \"opus\" nil]" nil,
+ "[:deepseek \"opus\" :api-key]"
+ {:type :provider/model-denied, :vendor :anthropic},
+ "[:openai \"z-ai/glm-5.1\" nil]" nil}

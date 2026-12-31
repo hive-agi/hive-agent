@@ -1,0 +1,12 @@
+{:auth
+ {:error/type :auth,
+  :recovery/rail :auth,
+  :provider :kimi,
+  :status 401,
+  :message "Kimi token refused"},
+ :not-found
+ {:error/type :not-found,
+  :recovery/rail :permanent,
+  :provider :kimi,
+  :status 404,
+  :message "Kimi route not found"}}

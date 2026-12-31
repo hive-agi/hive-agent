@@ -1,0 +1,99 @@
+{:case-0
+ {:out
+  [{:seq 1,
+    :turn 1,
+    :message {:role :tool, :tool_call_id "b", :content "r"}}
+   {:seq 2, :turn 1, :message {:role "user", :content "go on"}}],
+  :in
+  (1
+   1
+   [{:role :tool, :tool_call_id "b", :content "r"}
+    {:role "user", :content "go on"}])},
+ :case-1
+ {:out
+  [{:seq 1, :turn 0, :message {:role "user", :content "hi"}}
+   {:seq 2,
+    :turn 0,
+    :message
+    {:role "assistant",
+     :content "",
+     :tool_calls [{:id "b"} {:id "a"}]}}
+   {:seq 3,
+    :turn 0,
+    :message {:role "tool", :tool_call_id "b", :content "r"}}
+   {:seq 4, :turn 0, :message {:role "assistant", :content "ok"}}
+   {:seq 5, :turn 0, :message {:role "user", :content "hi"}}
+   {:seq 6,
+    :turn 0,
+    :message {:role :tool, :tool_call_id "b", :content "r"}}],
+  :in
+  (1
+   0
+   [{:role "user", :content "hi"}
+    {:role "assistant", :content "", :tool_calls [{:id "b"} {:id "a"}]}
+    {:role "tool", :tool_call_id "b", :content "r"}
+    {:role "assistant", :content "ok"}
+    {:role "user", :content "hi"}
+    {:role :tool, :tool_call_id "b", :content "r"}])},
+ :case-2
+ {:out
+  [{:seq 0,
+    :turn 2,
+    :message
+    {:role "assistant",
+     :content "",
+     :tool_calls [{:id "a"} {:id "a"}]}}
+   {:seq 1,
+    :turn 2,
+    :message {:role :tool, :tool_call_id "b", :content "r"}}
+   {:seq 2,
+    :turn 2,
+    :message {:role "tool", :tool_call_id "a", :content "r"}}
+   {:seq 3, :turn 2, :message {:role "assistant", :content ""}}
+   {:seq 4,
+    :turn 2,
+    :message
+    {:role "assistant", :content "", :tool_calls [{:id "a"}]}}],
+  :in
+  (0
+   2
+   [{:role "assistant", :content "", :tool_calls [{:id "a"} {:id "a"}]}
+    {:role :tool, :tool_call_id "b", :content "r"}
+    {:role "tool", :tool_call_id "a", :content "r"}
+    {:role "assistant", :content ""}
+    {:role "assistant", :content "", :tool_calls [{:id "a"}]}])},
+ :case-3
+ {:out
+  [{:seq 1, :turn 1, :message {:role "user", :content "hi"}}
+   {:seq 2, :turn 1, :message {:role "assistant", :content "ok"}}
+   {:seq 3, :turn 1, :message {:role "user", :content "hi"}}
+   {:seq 4, :turn 1, :message {:role "user", :content "go on"}}
+   {:seq 5, :turn 1, :message {:role "user", :content "go on"}}
+   {:seq 6, :turn 1, :message {:role "assistant", :content ""}}],
+  :in
+  (1
+   1
+   [{:role "user", :content "hi"}
+    {:role "assistant", :content "ok"}
+    {:role "user", :content "hi"}
+    {:role "user", :content "go on"}
+    {:role "user", :content "go on"}
+    {:role "assistant", :content ""}])},
+ :case-4
+ {:out [{:seq 1, :turn 2, :message {:role "user", :content "go on"}}],
+  :in (1 2 [{:role "user", :content "go on"}])},
+ :case-5 {:out [], :in (0 0 [])},
+ :case-6
+ {:out
+  [{:seq 14,
+    :turn 1,
+    :message {:role "tool", :tool_call_id "a", :content "r"}}
+   {:seq 15,
+    :turn 1,
+    :message {:role :tool, :tool_call_id "a", :content "r"}}],
+  :in
+  (14
+   1
+   [{:role "tool", :tool_call_id "a", :content "r"}
+    {:role :tool, :tool_call_id "a", :content "r"}])},
+ :case-7 {:out [], :in (2 7 [])}}

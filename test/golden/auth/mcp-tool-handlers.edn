@@ -1,0 +1,33 @@
+{:flows
+ {:default :claude-ai,
+  :flows
+  {:claude-ai
+   {:authorize-url "https://claude.ai/oauth/authorize",
+    :description
+    "Claude.ai consumer (Pro/Max) — subscription billing"},
+   :claude-ai-inference-only
+   {:authorize-url "https://claude.ai/oauth/authorize",
+    :description
+    "Claude.ai consumer (Pro/Max) — subscription billing — inference-only narrowed scope (long-TTL precedent)"},
+   :console
+   {:authorize-url "https://console.anthropic.com/oauth/authorize",
+    :description "console.anthropic.com developer/API tier"},
+   :console-inference-only
+   {:authorize-url "https://console.anthropic.com/oauth/authorize",
+    :description
+    "console.anthropic.com developer/API tier — inference-only narrowed scope (long-TTL precedent)"}}},
+ :forget-blank
+ {:type "text",
+  :text
+  "{:error :auth/missing-profile, :details {:hint \"Pass :profile <name>.\"}}",
+  :isError true},
+ :forget-default
+ {:error :auth/forget-failed,
+  :details
+  {:hint
+   "Use auth.login/logout! to wipe :claudeAiOauth from ~/.claude/.credentials.json without deleting the file."}},
+ :switch-blank
+ {:type "text",
+  :text
+  "{:error :auth/missing-profile, :details {:hint \"Pass :profile <name>.\"}}",
+  :isError true}}

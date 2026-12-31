@@ -1,0 +1,80 @@
+{:case-0
+ {:out
+  [{:adt/variant :outcome/max-turns,
+    :adt/type :LoopOutcome,
+    :result "WLfswU98B3\n\n[WARNING: Max turns (1) exceeded]",
+    :turns 1,
+    :tool-calls-made 0,
+    :kg-path nil}
+   "[loop] Max turns (1) exceeded for agent VBu"],
+  :in ("VBu" 2 0 nil 1 "WLfswU98B3")},
+ :case-1
+ {:out
+  [{:adt/variant :outcome/max-turns,
+    :adt/type :LoopOutcome,
+    :result "4D\n\n[WARNING: Max turns (1) exceeded]",
+    :turns 0,
+    :tool-calls-made 0,
+    :kg-path "/tmp/kg"}
+   "[loop] Max turns (1) exceeded for agent Vu3H"],
+  :in ("Vu3H" 1 0 "/tmp/kg" 1 "4D")},
+ :case-2
+ {:out
+  [{:adt/variant :outcome/max-turns,
+    :adt/type :LoopOutcome,
+    :result "\n\n[WARNING: Max turns (1) exceeded]",
+    :turns 2,
+    :tool-calls-made 0,
+    :kg-path "/tmp/k2"}
+   "[loop] Max turns (1) exceeded for agent p"],
+  :in ("p" 3 0 "/tmp/k2" 1 "")},
+ :case-3
+ {:out
+  [{:adt/variant :outcome/max-turns,
+    :adt/type :LoopOutcome,
+    :result "\n\n[WARNING: Max turns (1) exceeded]",
+    :turns 1,
+    :tool-calls-made 0,
+    :kg-path nil}
+   "[loop] Max turns (1) exceeded for agent j8"],
+  :in ("j8" 2 0 nil 1 nil)},
+ :case-4
+ {:out
+  [{:adt/variant :outcome/max-turns,
+    :adt/type :LoopOutcome,
+    :result "\n\n[WARNING: Max turns (1) exceeded]",
+    :turns 2,
+    :tool-calls-made 3,
+    :kg-path "/tmp/kg"}
+   "[loop] Max turns (1) exceeded for agent 24b607"],
+  :in ("24b607" 3 3 "/tmp/kg" 1 nil)},
+ :case-5
+ {:out
+  [{:adt/variant :outcome/max-turns,
+    :adt/type :LoopOutcome,
+    :result "468ogOhX1c6\n\n[WARNING: Max turns (7) exceeded]",
+    :turns 0,
+    :tool-calls-made 13,
+    :kg-path "/tmp/k2"}
+   "[loop] Max turns (7) exceeded for agent U7w"],
+  :in ("U7w" 1 13 "/tmp/k2" 7 "468ogOhX1c6")},
+ :case-6
+ {:out
+  [{:adt/variant :outcome/max-turns,
+    :adt/type :LoopOutcome,
+    :result "s64M0sB\n\n[WARNING: Max turns (3) exceeded]",
+    :turns 1,
+    :tool-calls-made 9,
+    :kg-path nil}
+   "[loop] Max turns (3) exceeded for agent zy"],
+  :in ("zy" 2 9 nil 3 "s64M0sB")},
+ :case-7
+ {:out
+  [{:adt/variant :outcome/max-turns,
+    :adt/type :LoopOutcome,
+    :result "9HLl3Ka\n\n[WARNING: Max turns (0) exceeded]",
+    :turns 14,
+    :tool-calls-made 0,
+    :kg-path "/tmp/k2"}
+   "[loop] Max turns (0) exceeded for agent z5b"],
+  :in ("z5b" 15 0 "/tmp/k2" 0 "9HLl3Ka")}}

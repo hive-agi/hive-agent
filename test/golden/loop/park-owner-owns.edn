@@ -1,0 +1,44 @@
+{:case-0
+ {:out true,
+  :in
+  ({:ling-id "a-w-1234abcd-1",
+    :ling-ids #{"a-w-1234abcd-1" "a"},
+    :run-ids #{"run-1" "run-2"}}
+   nil)},
+ :case-1 {:out false, :in (nil {:ling-id ""})},
+ :case-2
+ {:out true,
+  :in
+  ({:ling-id "a-w-1234abcd-1",
+    :ling-ids #{"a-w-1234abcd-1" "a"},
+    :run-ids #{"run-1" "run-2"}}
+   nil)},
+ :case-3
+ {:out true,
+  :in
+  ({:ling-id "a-w-1234abcd-1",
+    :ling-ids #{"a-w-1234abcd-1" "a"},
+    :run-ids #{"run-1" "run-2"}}
+   {:ling-id nil, :run-id nil})},
+ :case-4 {:out false, :in (nil nil)},
+ :case-5
+ {:out true,
+  :in
+  ({:ling-id "a-w-1234abcd-1",
+    :ling-ids #{"a-w-1234abcd-1" "a"},
+    :run-ids #{"run-1" "run-2"}}
+   nil)},
+ :case-6
+ {:out true,
+  :in
+  ({:ling-id "a-w-1234abcd-1",
+    :ling-ids #{"a-w-1234abcd-1" "a"},
+    :run-ids #{"run-1" "run-2"}}
+   nil)},
+ :case-7
+ {:out true,
+  :in
+  ({:ling-id "a-w-1234abcd-1",
+    :ling-ids #{"a-w-1234abcd-1" "a"},
+    :run-ids #{"run-1" "run-2"}}
+   nil)}}

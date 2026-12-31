@@ -1,0 +1,4 @@
+{:register :hive-agent,
+ :reregister :hive-agent,
+ :unregister :hive-agent,
+ :unregister-2 :hive-agent}

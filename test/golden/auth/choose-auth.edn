@@ -1,0 +1,44 @@
+{"[:api-key \"explicit-key\" \"env-key\" \"oauth-token\"]"
+ {:auth/kind :api-key, :value "explicit-key"},
+ "[:api-key \"explicit-key\" \"env-key\" nil]"
+ {:auth/kind :api-key, :value "explicit-key"},
+ "[:api-key \"explicit-key\" nil \"oauth-token\"]"
+ {:auth/kind :api-key, :value "explicit-key"},
+ "[:api-key \"explicit-key\" nil nil]"
+ {:auth/kind :api-key, :value "explicit-key"},
+ "[:api-key nil \"env-key\" \"oauth-token\"]"
+ {:auth/kind :api-key, :value "env-key"},
+ "[:api-key nil \"env-key\" nil]"
+ {:auth/kind :api-key, :value "env-key"},
+ "[:api-key nil nil \"oauth-token\"]"
+ #:auth{:unavailable :auth/no-api-key},
+ "[:api-key nil nil nil]" #:auth{:unavailable :auth/no-api-key},
+ "[:oauth \"explicit-key\" \"env-key\" \"oauth-token\"]"
+ {:auth/kind :oauth, :value "oauth-token"},
+ "[:oauth \"explicit-key\" \"env-key\" nil]"
+ #:auth{:unavailable :auth/no-oauth-token},
+ "[:oauth \"explicit-key\" nil \"oauth-token\"]"
+ {:auth/kind :oauth, :value "oauth-token"},
+ "[:oauth \"explicit-key\" nil nil]"
+ #:auth{:unavailable :auth/no-oauth-token},
+ "[:oauth nil \"env-key\" \"oauth-token\"]"
+ {:auth/kind :oauth, :value "oauth-token"},
+ "[:oauth nil \"env-key\" nil]"
+ #:auth{:unavailable :auth/no-oauth-token},
+ "[:oauth nil nil \"oauth-token\"]"
+ {:auth/kind :oauth, :value "oauth-token"},
+ "[:oauth nil nil nil]" #:auth{:unavailable :auth/no-oauth-token},
+ "[nil \"explicit-key\" \"env-key\" \"oauth-token\"]"
+ {:auth/kind :api-key, :value "explicit-key"},
+ "[nil \"explicit-key\" \"env-key\" nil]"
+ {:auth/kind :api-key, :value "explicit-key"},
+ "[nil \"explicit-key\" nil \"oauth-token\"]"
+ {:auth/kind :api-key, :value "explicit-key"},
+ "[nil \"explicit-key\" nil nil]"
+ {:auth/kind :api-key, :value "explicit-key"},
+ "[nil nil \"env-key\" \"oauth-token\"]"
+ {:auth/kind :oauth, :value "oauth-token"},
+ "[nil nil \"env-key\" nil]" {:auth/kind :api-key, :value "env-key"},
+ "[nil nil nil \"oauth-token\"]"
+ {:auth/kind :oauth, :value "oauth-token"},
+ "[nil nil nil nil]" #:auth{:unavailable :auth/no-credential}}

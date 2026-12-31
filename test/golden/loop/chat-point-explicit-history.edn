@@ -1,0 +1,15 @@
+{:bare nil,
+ :error nil,
+ :text
+ [[{:role "user", :content "task"}
+   {:role "assistant", :content "done"}]
+  1],
+ :tool-call
+ [[{:role "user", :content "task"}
+   {:role "assistant",
+    :tool_calls
+    [{:id "t1",
+      :type "function",
+      :function {:name "bash", :arguments "{}"}}]}
+   {:role "tool", :tool_call_id "t1", :content "ok"}]
+  2]}

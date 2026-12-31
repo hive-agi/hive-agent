@@ -1,0 +1,18 @@
+{"bogus" nil,
+ "cancelled" {:stopReason "cancelled"},
+ "cancelled-meta"
+ {:stopReason "cancelled", :_meta {"a" 1, "b" [2 {"c" 3}]}},
+ "cancelled-meta-nil" {:stopReason "cancelled"},
+ "end-turn" {:stopReason "end_turn"},
+ "end-turn-meta" {:stopReason "end_turn", :_meta {"k" "v"}},
+ "end-turn-meta-deep"
+ {:stopReason "end_turn", :_meta {"hermes" {"sessionId" "h-1"}}},
+ "end-turn-meta-nil" {:stopReason "end_turn"},
+ "end-turn-meta-nsis"
+ {:stopReason "end_turn", :_meta {"a/b" 1, "b" 2}},
+ "end-turn-meta-str" {:stopReason "end_turn", :_meta {"k" "v"}},
+ "end-turn-meta-string" {:stopReason "end_turn"},
+ "end-turn-meta-vec" {:stopReason "end_turn"},
+ "missing" nil,
+ "nil" nil,
+ "refusal" {:stopReason "refusal"}}

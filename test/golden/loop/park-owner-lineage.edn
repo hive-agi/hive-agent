@@ -1,0 +1,22 @@
+{:case-0
+ {:out {:ling-id nil, :ling-ids #{}, :run-ids #{"run-9"}},
+  :in (nil "run-9" nil)},
+ :case-1
+ {:out {:ling-id "k", :ling-ids #{"k"}, :run-ids #{"run-1"}},
+  :in (:k "run-1" [#:run{:meta nil} #:run{:id nil}])},
+ :case-2
+ {:out {:ling-id nil, :ling-ids #{}, :run-ids #{"run-1"}},
+  :in (nil "run-1" [#:run{:id "run-1"}])},
+ :case-3
+ {:out {:ling-id nil, :ling-ids #{}, :run-ids #{"run-3"}},
+  :in (nil nil [#:run{:id :run-3, :meta {:agent-id nil}} {}])},
+ :case-4
+ {:out {:ling-id "k", :ling-ids #{"k"}, :run-ids #{"run-1"}},
+  :in (:k "run-1" nil)},
+ :case-5
+ {:out {:ling-id nil, :ling-ids #{}, :run-ids #{"run-1"}},
+  :in (nil "run-1" nil)},
+ :case-6
+ {:out {:ling-id nil, :ling-ids #{}, :run-ids #{}}, :in (nil nil nil)},
+ :case-7
+ {:out {:ling-id nil, :ling-ids #{}, :run-ids #{}}, :in (nil nil nil)}}

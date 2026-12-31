@@ -1,0 +1,34 @@
+{:bad-flow
+ {:adt/variant :login/error,
+  :adt/type :LoginOutcome,
+  :reason :auth.flow/unknown,
+  :details
+  {:flow :no-such-flow,
+   :available
+   [:claude-ai
+    :claude-ai-inference-only
+    :console
+    :console-inference-only]}},
+ :cancelled
+ {:adt/variant :login/cancelled,
+  :adt/type :LoginOutcome,
+  :reason "access_denied"},
+ :exchange
+ {:adt/variant :login/error,
+  :adt/type :LoginOutcome,
+  :reason :token/http-failed,
+  :details {:status 400}},
+ :mismatch
+ {:adt/variant :login/error,
+  :adt/type :LoginOutcome,
+  :reason :auth.callback/state-mismatch,
+  :details
+  {:source :fsm-defense-in-depth,
+   :received-prefix "other-st",
+   :expected-prefix "state-fi"}},
+ :ok
+ {:adt/variant :login/ok,
+  :adt/type :LoginOutcome,
+  :credentials {:accessToken "access-fixture", :expiresAt 2000}},
+ :timeout
+ {:adt/variant :login/timeout, :adt/type :LoginOutcome, :after-ms 5}}

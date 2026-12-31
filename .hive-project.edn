@@ -1,0 +1,5 @@
+{:project-id "hive-agent"
+ :parent "hive"
+ :description "Agent SDK and runtime for Claude Code agents"
+ :language :clojure
+ :tags ["agent" "sdk"] :carto {:source-roots ["dev" "resources" "src" "test"]}}

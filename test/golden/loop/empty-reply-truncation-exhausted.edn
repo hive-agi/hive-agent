@@ -1,0 +1,17 @@
+{:case-0 {:out false, :in {:count 1, :truncated 0}},
+ :case-1
+ {:out false, :in {:count 1, :truncated 1, :last-tool-result nil}},
+ :case-2
+ {:out false,
+  :in {:count 0, :truncated 2, :last-empty {:finish-reason ""}}},
+ :case-3 {:out false, :in {:count 1, :last-empty nil}},
+ :case-4
+ {:out false,
+  :in {:count 1, :truncated 2, :last-empty {:reasoning-chars 1}}},
+ :case-5
+ {:out true,
+  :in {:count 0, :truncated 7, :last-empty {:finish-reason "0vr0"}}},
+ :case-6
+ {:out false,
+  :in {:count 3, :last-tool-result "dMeY5Wb6", :last-empty nil}},
+ :case-7 {:out false, :in {:count 2, :last-tool-result nil}}}

@@ -1,0 +1,35 @@
+(ns hive-agent.loop.exits
+  "Compatibility facade for `hive-agent.loop.exits.builders`."
+  (:require [hive-agent.loop.exits.builders :as builders]
+            [malli.core :as m]))
+
+(defn unsupported-state [& args] (apply builders/unsupported-state args))
+(defn aborted [& args] (apply builders/aborted args))
+(defn constraint-max-turns [& args] (apply builders/constraint-max-turns args))
+(defn constraint-budget [& args] (apply builders/constraint-budget args))
+(defn max-turns-exceeded [& args] (apply builders/max-turns-exceeded args))
+(defn time-budget [& args] (apply builders/time-budget args))
+(defn illegal-transition [& args] (apply builders/illegal-transition args))
+(defn completed [& args] (apply builders/completed args))
+(defn aborted-via-strategy [& args] (apply builders/aborted-via-strategy args))
+(defn max-turns-via-strategy [& args] (apply builders/max-turns-via-strategy args))
+(defn constraint-hit-via-strategy [& args] (apply builders/constraint-hit-via-strategy args))
+(defn repeat-break [& args] (apply builders/repeat-break args))
+(defn executing-fallthrough [& args] (apply builders/executing-fallthrough args))
+(defn error [& args] (apply builders/error args))
+
+;; The facade forwards verbatim, so each delegate carries its builder's contract.
+(m/=> unsupported-state (get builders/contracts 'unsupported-state))
+(m/=> aborted (get builders/contracts 'aborted))
+(m/=> constraint-max-turns (get builders/contracts 'constraint-max-turns))
+(m/=> constraint-budget (get builders/contracts 'constraint-budget))
+(m/=> max-turns-exceeded (get builders/contracts 'max-turns-exceeded))
+(m/=> time-budget (get builders/contracts 'time-budget))
+(m/=> illegal-transition (get builders/contracts 'illegal-transition))
+(m/=> completed (get builders/contracts 'completed))
+(m/=> aborted-via-strategy (get builders/contracts 'aborted-via-strategy))
+(m/=> max-turns-via-strategy (get builders/contracts 'max-turns-via-strategy))
+(m/=> constraint-hit-via-strategy (get builders/contracts 'constraint-hit-via-strategy))
+(m/=> repeat-break (get builders/contracts 'repeat-break))
+(m/=> executing-fallthrough (get builders/contracts 'executing-fallthrough))
+(m/=> error (get builders/contracts 'error))

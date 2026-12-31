@@ -1,0 +1,12 @@
+{:continue-nil "Subscription continue refused",
+ :continue-owned
+ "Subscription continue refused: :run/agent-already-owned (this ling id already has a live run; kill it or spawn under another name)",
+ :submit-alias
+ "Subscription submit refused: :run/model-is-alias (model names a vendor, not a model id; pass a model id or omit model)",
+ :submit-missing
+ "Subscription submit refused: :runtime/missing-path (a configured workspace path no longer exists; fix or recreate it)",
+ :submit-owned
+ "Subscription submit refused: :run/agent-already-owned (this ling id already has a live run; kill it or spawn under another name)",
+ :submit-stopped
+ "Subscription submit refused: :run/stopped (the subscription runtime is shutting down; retry after it restarts)",
+ :submit-unhinted "Subscription submit refused: :run/unknown-cause"}

@@ -1,0 +1,53 @@
+{:case-0 {:out 0, :in []},
+ :case-1
+ {:out 2,
+  :in
+  [{:role "user", :content "hi"}
+   {:role "tool", :tool_call_id "b", :content "r"}
+   {:role "assistant", :content "", :tool_calls [{:id "c"}]}
+   {:role "tool", :tool_call_id "a", :content "r"}]},
+ :case-2
+ {:out 1,
+  :in
+  [{:role "tool", :tool_call_id "b", :content "r"}
+   {:role "assistant", :content "", :tool_calls [{:id "a"}]}
+   {:role "assistant", :content "", :tool_calls [{:id "a"} {:id "c"}]}
+   {:role :tool, :tool_call_id "b", :content "r"}
+   {:role "assistant", :content "", :tool_calls [{:id "b"}]}
+   {:role "user", :content "hi"}
+   {:role "assistant", :content "ok"}
+   {:role "user", :content "hi"}]},
+ :case-3
+ {:out 3,
+  :in
+  [{:role "user", :content "go on"}
+   {:role :tool, :tool_call_id "b", :content "r"}
+   {:role "user", :content "hi"}
+   {:role "assistant", :content "", :tool_calls [{:id "b"}]}
+   {:role "user", :content "go on"}
+   {:role "assistant", :content "ok"}]},
+ :case-4
+ {:out 2,
+  :in
+  [{:role "tool", :tool_call_id "b", :content "r"}
+   {:role "assistant", :content ""}
+   {:role "assistant",
+    :content "",
+    :tool_calls [{:id "b"} {:id "c"}]}]},
+ :case-5
+ {:out 3,
+  :in
+  [{:role "user", :content "go on"}
+   {:role :tool, :tool_call_id "a", :content "r"}
+   {:role "tool", :tool_call_id "a", :content "r"}]},
+ :case-6
+ {:out 3,
+  :in
+  [{:role "user", :content "go on"}
+   {:role "assistant", :content ""}
+   {:role "assistant", :content "ok"}]},
+ :case-7
+ {:out 0,
+  :in
+  [{:role "assistant", :content "", :tool_calls [{:id "a"} {:id "c"}]}
+   {:role "user", :content "hi"}]}}

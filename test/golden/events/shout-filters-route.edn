@@ -1,0 +1,12 @@
+{:all-pass {:route :pass},
+ :bad-route
+ {:route :drop, :filter :bad-route, :cause :shout-filter/bad-route},
+ :divert {:route :divert, :filter :divert},
+ :drop {:route :drop, :filter :drop},
+ :empty {:route :pass},
+ :err-drops {:route :drop, :filter :err, :cause :shout-filter/err},
+ :first-wins {:route :divert, :filter :divert},
+ :non-result
+ {:route :drop, :filter :non-result, :cause :shout-filter/non-result},
+ :throw-drops
+ {:route :drop, :filter :throw, :cause :shout-filter/threw}}

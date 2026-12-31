@@ -1,0 +1,5 @@
+{:at-trigger [],
+ :below-trigger [],
+ :no-tool-results [],
+ :tail-protects [],
+ :tight-window [3 5 7]}

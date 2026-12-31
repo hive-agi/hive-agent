@@ -1,0 +1,24 @@
+{:empty {:ok "s"},
+ :non-result
+ {:error :transcript/decorator-refused,
+  :decorator :non-result,
+  :agent-id "agent-t",
+  :cause :transcript/decorator-non-result},
+ :pass-through {:ok "s"},
+ :refuse
+ {:error :transcript/decorator-refused,
+  :decorator :refuse,
+  :agent-id "agent-t",
+  :cause :enclave/not-a-member},
+ :refuse-after-wrap
+ {:error :transcript/decorator-refused,
+  :decorator :refuse,
+  :agent-id "agent-t",
+  :cause :enclave/not-a-member},
+ :throw-refuses
+ {:error :transcript/decorator-refused,
+  :decorator :throw,
+  :agent-id "agent-t",
+  :cause :transcript/decorator-threw},
+ :wrap {:ok [:wrapped "s"]},
+ :wrap-in-order {:ok [:wrapped [:wrapped "s"]]}}

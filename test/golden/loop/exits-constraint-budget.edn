@@ -1,0 +1,88 @@
+{:case-0
+ {:out
+  [{:adt/variant :outcome/constraint-hit,
+    :adt/type :LoopOutcome,
+    :constraint :budget-exceeded,
+    :turns 1,
+    :tool-calls-made 0,
+    :kg-path nil,
+    :detail {:cost-at-hit 2.0, :budget-limit 0.5}}
+   "[loop] Agent VBu constraint hit: budget-exceeded at turn 2"],
+  :in ("VBu" 2 0 nil {:limit 0.5, :cost-usd 2.0})},
+ :case-1
+ {:out
+  [{:adt/variant :outcome/constraint-hit,
+    :adt/type :LoopOutcome,
+    :constraint :budget-exceeded,
+    :turns 0,
+    :tool-calls-made 0,
+    :kg-path "/tmp/kg",
+    :detail {:cost-at-hit 2.0, :budget-limit 0.0}}
+   "[loop] Agent Vu3H constraint hit: budget-exceeded at turn 1"],
+  :in ("Vu3H" 1 0 "/tmp/kg" {:limit 0.0, :cost-usd 2.0})},
+ :case-2
+ {:out
+  [{:adt/variant :outcome/constraint-hit,
+    :adt/type :LoopOutcome,
+    :constraint :budget-exceeded,
+    :turns 2,
+    :tool-calls-made 0,
+    :kg-path "/tmp/k2",
+    :detail {:cost-at-hit 1.0, :budget-limit 1.0}}
+   "[loop] Agent p constraint hit: budget-exceeded at turn 3"],
+  :in ("p" 3 0 "/tmp/k2" {:limit 1.0, :cost-usd 1.0})},
+ :case-3
+ {:out
+  [{:adt/variant :outcome/constraint-hit,
+    :adt/type :LoopOutcome,
+    :constraint :budget-exceeded,
+    :turns 1,
+    :tool-calls-made 0,
+    :kg-path nil,
+    :detail {:cost-at-hit 0.75, :budget-limit 2.5}}
+   "[loop] Agent j8 constraint hit: budget-exceeded at turn 2"],
+  :in ("j8" 2 0 nil {:limit 2.5, :cost-usd 0.75})},
+ :case-4
+ {:out
+  [{:adt/variant :outcome/constraint-hit,
+    :adt/type :LoopOutcome,
+    :constraint :budget-exceeded,
+    :turns 2,
+    :tool-calls-made 3,
+    :kg-path "/tmp/kg",
+    :detail {:cost-at-hit 1.5, :budget-limit 1.0625}}
+   "[loop] Agent 24b607 constraint hit: budget-exceeded at turn 3"],
+  :in ("24b607" 3 3 "/tmp/kg" {:limit 1.0625, :cost-usd 1.5})},
+ :case-5
+ {:out
+  [{:adt/variant :outcome/constraint-hit,
+    :adt/type :LoopOutcome,
+    :constraint :budget-exceeded,
+    :turns 0,
+    :tool-calls-made 13,
+    :kg-path "/tmp/k2",
+    :detail {:cost-at-hit 1.1875, :budget-limit 0.5}}
+   "[loop] Agent U7w constraint hit: budget-exceeded at turn 1"],
+  :in ("U7w" 1 13 "/tmp/k2" {:limit 0.5, :cost-usd 1.1875})},
+ :case-6
+ {:out
+  [{:adt/variant :outcome/constraint-hit,
+    :adt/type :LoopOutcome,
+    :constraint :budget-exceeded,
+    :turns 1,
+    :tool-calls-made 9,
+    :kg-path nil,
+    :detail {:cost-at-hit 0.5, :budget-limit 0.78125}}
+   "[loop] Agent zy constraint hit: budget-exceeded at turn 2"],
+  :in ("zy" 2 9 nil {:limit 0.78125, :cost-usd 0.5})},
+ :case-7
+ {:out
+  [{:adt/variant :outcome/constraint-hit,
+    :adt/type :LoopOutcome,
+    :constraint :budget-exceeded,
+    :turns 14,
+    :tool-calls-made 0,
+    :kg-path "/tmp/k2",
+    :detail {:cost-at-hit 1.53125, :budget-limit 1.0}}
+   "[loop] Agent z5b constraint hit: budget-exceeded at turn 15"],
+  :in ("z5b" 15 0 "/tmp/k2" {:limit 1.0, :cost-usd 1.53125})}}

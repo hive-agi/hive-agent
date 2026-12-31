@@ -1,0 +1,17 @@
+{:case-0 {:out {}, :in ({} {})},
+ :case-1 {:out {:c -1, :a -1}, :in ({:c -1} {:a -1})},
+ :case-2 {:out {:d -1}, :in ({} {:d -1})},
+ :case-3 {:out {:c -1, :b 0, :d 0}, :in ({:c -1} {:b 0, :d 0})},
+ :case-4
+ {:out {:b 1, :a 0, :c 0, :d -1},
+  :in ({:b 1, :a -1, :c 0} {:d -1, :a 0})},
+ :case-5
+ {:out {:a -1, :b 0, :d -4}, :in ({:a -1, :b 0} {:d -4, :b 0})},
+ :case-6
+ {:out {:c 0},
+  :in ({:c 0} {:a :hive-agent.sixth-sense.classes/removed})},
+ :case-7
+ {:out {:c -32, :a -6, :b -3},
+  :in
+  ({:c -32, :a -4, :b -3}
+   {:a -6, :d :hive-agent.sixth-sense.classes/removed})}}

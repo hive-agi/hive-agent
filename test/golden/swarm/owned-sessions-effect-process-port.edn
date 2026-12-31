@@ -1,0 +1,37 @@
+{:case-0
+ {:out nil,
+  :in
+  {:pid 2,
+   :argv ["x" "x" "-Dhive.owned-session=r1" "7002"],
+   :started-at "t2"}},
+ :case-1
+ {:out nil, :in {:pid 2, :argv ["x" "7001"], :started-at "t1"}},
+ :case-2
+ {:out nil,
+  :in
+  {:pid 1,
+   :argv ["-J-Dhive.owned-session=r2" "x" "--port"],
+   :started-at "t1",
+   :argv-complete? true}},
+ :case-3
+ {:out nil,
+  :in {:pid 2, :argv [], :started-at "t1", :argv-complete? false}},
+ :case-4
+ {:out nil,
+  :in
+  {:pid 2,
+   :argv ["x" "7002" "-J-Dhive.owned-session=r2" "java"],
+   :started-at "t1",
+   :argv-complete? false}},
+ :case-5
+ {:out nil,
+  :in
+  {:pid 1,
+   :argv ["-J-Dhive.owned-session=r2" "x" "7001"],
+   :started-at "t2",
+   :argv-complete? true}},
+ :case-6
+ {:out nil,
+  :in
+  {:pid 4, :argv ["--port"], :started-at "t1", :argv-complete? true}},
+ :case-7 {:out nil, :in {:pid 3, :argv [], :started-at "t2"}}}

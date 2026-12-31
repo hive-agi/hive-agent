@@ -1,0 +1,8 @@
+{:deleted-worktree [],
+ :descendant [{:pid 12 :started-at :jvm :signal :term :reason :child-descendant}],
+ :recorded [{:pid 30 :started-at :owned-a :signal :term :reason :recorded-child} {:pid 31 :started-at :owned-b :signal :term :reason :recorded-child}],
+ :unrelated []
+ :in-process-sibling [{:pid 30 :started-at :owned :signal :term :reason :recorded-child}]
+ :shared-checkout []
+ :recycled []
+ :spoofed-command []}

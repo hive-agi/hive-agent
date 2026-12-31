@@ -1,0 +1,22 @@
+{:case-0
+ {:out :datalevin,
+  :in ({:config-value :mongo, :env-value "datahike"})},
+ :case-1
+ {:out :datalevin,
+  :in ({:config-value :mongo, :env-value "Datalevin"})},
+ :case-2
+ {:out :datahike, :in ({:config-value :datahike, :env-value "x"})},
+ :case-3
+ {:out :datahike, :in ({:config-value "datahike", :env-value "x"})},
+ :case-4
+ {:out :datahike,
+  :in ({:config-value :datahike, :env-value "Datalevin"})},
+ :case-5
+ {:out :datahike,
+  :in ({:config-value :datahike, :env-value "Datalevin"})},
+ :case-6
+ {:out :datahike,
+  :in ({:config-value "datahike", :env-value "Datalevin"})},
+ :case-7
+ {:out :datalevin,
+  :in ({:config-value "bogus", :env-value "datahike"})}}

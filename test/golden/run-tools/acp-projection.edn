@@ -1,0 +1,12 @@
+{:single
+ {:type "http",
+  :name "hive",
+  :url "http://127.0.0.1:41234/mcp",
+  :headers [{:name "Authorization", :value "Bearer golden-fixed-token-value"}]},
+ :mcp-servers-present
+ [{:type "http",
+   :name "hive",
+   :url "http://127.0.0.1:41234/mcp",
+   :headers [{:name "Authorization", :value "Bearer golden-fixed-token-value"}]}],
+ :mcp-servers-nil [],
+ :http-supported [true false false]}

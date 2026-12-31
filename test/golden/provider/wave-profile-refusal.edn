@@ -1,0 +1,16 @@
+{:cli nil,
+ :direct-allowed nil,
+ :direct-no-profile
+ {:error :wave/anthropic-no-profile,
+  :offenders [0],
+  :hint
+  "give each Claude member a profile, or pass allow_shared_profile=true"},
+ :direct-profile nil,
+ :empty nil,
+ :key nil,
+ :kimi-direct nil,
+ :mixed
+ {:error :wave/anthropic-no-profile,
+  :offenders [1 3],
+  :hint
+  "give each Claude member a profile, or pass allow_shared_profile=true"}}

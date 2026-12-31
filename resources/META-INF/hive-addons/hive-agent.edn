@@ -1,0 +1,27 @@
+{:addon/id           "hive.agent"
+ :addon/kind         :addon
+ :addon/type         :native
+ :addon/init-ns      "hive-agent.init"
+ ;; Step-4 fallback constructor (1-arg (ctor config) -> IAddon record).
+ ;; Step-3 primary path keys off :addon/init-ns + the init-as-addon! convention.
+ :addon/init-fn      "->hive-agent-addon"
+ :addon/capabilities #{:tools :headless-backend}
+ :addon/dependencies #{"hive.knowledge"}
+ ;; :provides is a summary of the vendor families the :hive-agent door serves.
+ ;; The authoritative set is computed at registration
+ ;; (hive-agent.provider.wave/headless-registration: every addressable vendor,
+ ;; alias, route source and key-only provider); headless_provides_test pins
+ ;; this summary as a subset of it. It used to read #{:claude :openrouter},
+ ;; which hid that the door runs Codex/ChatGPT, Gemini/agy and Kimi too
+ ;; (feedback 2026-12-15 item 1, an earlier bug report).
+ :addon/headless-backend {:registers-as #{:hive-agent :openrouter}
+                          :provides     #{:anthropic :claude :openai :chatgpt :codex
+                                          :google :gemini :agy :moonshot :kimi
+                                          :openrouter :venice}
+                          :primary-key  :hive-agent}
+ :addon/description  "Agent loop, tools, and context building for hive-mcp.
+                      Contributes the :hive-agent and :openrouter headless
+                      backend keys to hive-mcp.agent.ling.headless-registry
+                      via init.clj's TransparentAgenticLoop registration."
+ :addon/maturity :stable
+ :addon/trust-class :foss}

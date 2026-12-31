@@ -1,0 +1,19 @@
+## Hive tool primer
+Use these first; they are what your tools are for.
+- Clojure source: read_form {file, name} reads one form; carto_search {query} finds a definition. Not read_file/grep/bash cat on .clj.
+- Change Clojure by form: write_form (replace), insert_form (add after/before), delete_form, ns_edit (requires/imports). Never edit/file_write/sed an existing .clj.
+- Other files: read_file, grep, glob_files (or fs read/grep/glob).
+- Git: the git tool with directory=<your worktree> (status, diff, log, commit, push); open PRs with git ship land.
+- REPL: one per worktree: code command="cider spawn" directory=<worktree> name=<you>, then clojure_eval with port=<that port> on EVERY call. No port means 7910, the operator's shared runtime: forbidden. Never stop, signal or reload into 7910.
+- Cards: project command="kanban get" task_id=<id> first; it is the spec.
+- Knowledge: memory search query=... before guessing; memory add what you learned.
+- Turns: request_turns early (turns, minutes, reason, progress). At the lease bound it is a plea to your supervisor: keep working, the answer comes on a later turn. borrow_from=parent or sibling id.
+- bash only for what no tool covers; never `cd X && cat/sed/grep`. Run the repo's CI gates before pushing. Kill your cider session when done.
+- New to hive: run workflow catchup, search memory before guessing, keep each task on a kanban card
+- Start with workflow catchup; read with fs/carto, edit Clojure with carto, eval on your own REPL port, git via the git tool, track work in kanban+memory
+- Clojure source - read_form/write_form/insert_form/delete_form/ns_edit/carto_search; never edit, sed or file_write a .clj
+- Run code cider spawn in your worktree, then always pass port= to clojure_eval; no port means 7910, the shared runtime, which is forbidden
+- Work in your own worktree, git via the git tool (directory=worktree), run the repo CI gates before pushing, PR into staging, never push main or force-push
+- Read your card (project kanban get), put mid-task facts as workspace claims (memory workspace put), report in one memory, then move the card to inreview
+- As a ling, work only your card in your worktree, ask request_turns early, report in one memory; coordinators spawn with kanban_task_id and review before land
+- A guard refusal is an instruction - run the call it names instead; never switch to another tool to get around it

@@ -1,0 +1,27 @@
+{:agent_message_chunk
+ {:public {:role :assistant, :content "agent_message_chunk text"},
+  :tool-step? false,
+  :role :public-text},
+ :agent_thought_chunk {:public nil, :tool-step? false, :role :private},
+ :available_commands_update
+ {:public nil, :tool-step? false, :role :private},
+ :compaction_summary_chunk
+ {:public nil, :tool-step? false, :role :private},
+ :compaction_update {:public nil, :tool-step? false, :role :private},
+ :config_option_update
+ {:public nil, :tool-step? false, :role :private},
+ :current_mode_update {:public nil, :tool-step? false, :role :private},
+ :notice {:public nil, :tool-step? false, :role :private},
+ :plan {:public nil, :tool-step? false, :role :private},
+ :plan_removed {:public nil, :tool-step? false, :role :private},
+ :plan_update {:public nil, :tool-step? false, :role :private},
+ :session_info_update {:public nil, :tool-step? false, :role :private},
+ :session_message {:public nil, :tool-step? false, :role :private},
+ :session_message_chunk
+ {:public nil, :tool-step? false, :role :private},
+ :subagent_update {:public nil, :tool-step? false, :role :private},
+ :tool_call {:public nil, :tool-step? true, :role :tool-step},
+ :tool_call_update {:public nil, :tool-step? false, :role :private},
+ :unknown-future-kind {:public nil, :tool-step? false, :role :ignored},
+ :usage_update {:public nil, :tool-step? false, :role :private},
+ :user_message_chunk {:public nil, :tool-step? false, :role :private}}

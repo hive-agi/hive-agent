@@ -1,0 +1,8 @@
+{:case-0 {:out false, :in (nil nil)},
+ :case-1 {:out false, :in ("memory" {:command ""})},
+ :case-2 {:out false, :in (nil nil)},
+ :case-3 {:out false, :in (nil {})},
+ :case-4 {:out false, :in ("memory" nil)},
+ :case-5 {:out false, :in (nil nil)},
+ :case-6 {:out false, :in (nil nil)},
+ :case-7 {:out false, :in (nil nil)}}

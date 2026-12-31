@@ -1,0 +1,31 @@
+{:cli
+ [{:ref #:provider{:vendor :anthropic, :substrate :substrate/oauth},
+   :source :claude}],
+ :empty [],
+ :full
+ [{:ref
+   #:provider{:vendor :anthropic, :substrate :substrate/oauth-direct},
+   :source :anthropic}
+  {:ref #:provider{:vendor :anthropic, :substrate :substrate/oauth},
+   :source :claude}
+  {:ref #:provider{:vendor :anthropic, :substrate :substrate/key},
+   :source :anthropic}
+  {:ref
+   #:provider{:vendor :moonshot, :substrate :substrate/oauth-direct},
+   :source :kimi}
+  {:ref #:provider{:vendor :moonshot, :substrate :substrate/oauth},
+   :source :kimi}
+  {:ref
+   #:provider{:vendor :openai, :substrate :substrate/oauth-direct},
+   :source :chatgpt}
+  {:ref #:provider{:vendor :openai, :substrate :substrate/oauth},
+   :source :codex}
+  {:ref #:provider{:vendor :bedrock, :substrate :substrate/key},
+   :source :bedrock}
+  {:ref #:provider{:vendor :openrouter, :substrate :substrate/key},
+   :source :openrouter}],
+ :keyed
+ [{:ref #:provider{:vendor :openai, :substrate :substrate/key},
+   :source :openai}
+  {:ref #:provider{:vendor :groq, :substrate :substrate/key},
+   :source :groq}]}

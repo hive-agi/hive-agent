@@ -1,0 +1,25 @@
+{:case-0
+ {:out "[TIME_BUDGET] wall-clock budget of 1 ms exhausted",
+  :in (nil 1)},
+ :case-1
+ {:out "1o2BjJS\n\n[TIME_BUDGET] wall-clock budget of 2 ms exhausted",
+  :in ("1o2BjJS" 2)},
+ :case-2
+ {:out "[TIME_BUDGET] wall-clock budget of 2 ms exhausted",
+  :in (nil 2)},
+ :case-3
+ {:out "[TIME_BUDGET] wall-clock budget of 2 ms exhausted",
+  :in (nil 2)},
+ :case-4
+ {:out
+  "3qvkKpiwo0PnW3P5PP78J9Y9\n\n[TIME_BUDGET] wall-clock budget of 1 ms exhausted",
+  :in ("3qvkKpiwo0PnW3P5PP78J9Y9" 1)},
+ :case-5
+ {:out "[TIME_BUDGET] wall-clock budget of 4 ms exhausted",
+  :in (nil 4)},
+ :case-6
+ {:out "[TIME_BUDGET] wall-clock budget of 2 ms exhausted",
+  :in (nil 2)},
+ :case-7
+ {:out "[TIME_BUDGET] wall-clock budget of 2 ms exhausted",
+  :in (nil 2)}}

@@ -1,0 +1,28 @@
+{:case-0
+ {:out {:mask-firings 0, :mask-evicted 0, :mask-reclaimed-tokens 0},
+  :in (nil {:masked 0})},
+ :case-1
+ {:out {:mask-firings 1, :mask-evicted 3, :mask-reclaimed-tokens 1},
+  :in
+  ({:mask-firings 0, :mask-evicted 1, :mask-reclaimed-tokens 1}
+   {:masked 2, :before 0, :after 1})},
+ :case-2
+ {:out {:mask-firings 0, :mask-evicted 0, :mask-reclaimed-tokens 0},
+  :in (nil {:masked 0})},
+ :case-3
+ {:out {:mask-firings 1, :mask-evicted 1, :mask-reclaimed-tokens 4},
+  :in (nil {:masked 1, :before 4, :after 0})},
+ :case-4
+ {:out {:mask-firings 2, :mask-evicted 2, :mask-reclaimed-tokens 0},
+  :in
+  ({:mask-firings 2, :mask-evicted 2, :mask-reclaimed-tokens 0}
+   {:masked 0})},
+ :case-5
+ {:out {:mask-firings 0, :mask-evicted 0, :mask-reclaimed-tokens 0},
+  :in (nil {:masked 0})},
+ :case-6
+ {:out {:mask-firings 0, :mask-evicted 0, :mask-reclaimed-tokens 0},
+  :in (nil {:masked 0})},
+ :case-7
+ {:out {:mask-firings 0, :mask-evicted 0, :mask-reclaimed-tokens 0},
+  :in (nil {:masked 0})}}

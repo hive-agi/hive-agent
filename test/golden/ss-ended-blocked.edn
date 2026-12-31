@@ -1,0 +1,8 @@
+{:ask-answered nil,
+ :ask-unanswered {:suspect :ended-blocked},
+ :blocked-answered nil,
+ :blocked-unanswered {:suspect :ended-blocked},
+ :error-blocked nil,
+ :json-completed {:suspect :ended-blocked},
+ :no-attention nil,
+ :truncated-blocked nil}

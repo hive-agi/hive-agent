@@ -1,0 +1,20 @@
+{:bare-lane nil,
+ :blank nil,
+ :ling
+ {:hint
+  "run swarm ss tune parent=ling-swarm-42, then between planning steps ss drain parent=ling-swarm-42 limit=20",
+  :parent "ling-swarm-42"},
+ :nil nil,
+ :padded
+ {:hint
+  "run swarm ss tune parent=coordinator:515727, then between planning steps ss drain parent=coordinator:515727 limit=20",
+  :parent "coordinator:515727"},
+ :project-lane nil,
+ :session-lane
+ {:hint
+  "run swarm ss tune parent=coordinator:33787, then between planning steps ss drain parent=coordinator:33787 limit=20",
+  :parent "coordinator:33787"},
+ :session-project
+ {:hint
+  "run swarm ss tune parent=coordinator:33787-hive, then between planning steps ss drain parent=coordinator:33787-hive limit=20",
+  :parent "coordinator:33787-hive"}}
