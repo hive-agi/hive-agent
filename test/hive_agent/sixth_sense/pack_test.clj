@@ -471,8 +471,8 @@
   (row! "by-row" "lead" :slave/kanban-task-id "20261222194218-731059a4")
   (shout! 1 "by-sense" :completed "merged" :kanban-task-id "20261222194217-6f1bd5dc")
   (let [answer (pack)]
-    (is (str/includes? (line answer "by-row") "an earlier bug report"))
-    (is (str/includes? (line answer "by-sense") "an earlier bug report"))
+    (is (str/includes? (line answer "by-row") "card 20261222194218-731059a4"))
+    (is (str/includes? (line answer "by-sense") "card 20261222194217-6f1bd5dc"))
     (is (= #{"20261222194218-731059a4" "20261222194217-6f1bd5dc"} (set (map :card (:children answer)))))))
 
 (deftest a-queued-spawn-has-not-started
