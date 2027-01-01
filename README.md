@@ -2,6 +2,15 @@
 
 # hive-agent
 
+<!-- hive-badges -->
+
+[![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-agent.svg)](https://clojars.org/io.github.hive-agi/hive-agent)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-agent)](https://cljdoc.org/d/io.github.hive-agi/hive-agent/CURRENT)
+[![CI](https://github.com/hive-agi/hive-agent/actions/workflows/staging-gate.yml/badge.svg)](https://github.com/hive-agi/hive-agent/actions/workflows/staging-gate.yml)
+[![License: MIT + No Capture License 1.1](https://img.shields.io/badge/License-MITNC--1.1-blue.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
+<!-- /hive-badges -->
+
 Provider-agnostic, headless **agentic-loop runtime** for the hive ecosystem — the
 engine behind *lings* (agentic-loop instances).
 [hive-mcp](https://github.com/hive-agi/hive-mcp) defines the protocols and thin
